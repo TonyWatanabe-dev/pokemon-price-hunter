@@ -37,7 +37,8 @@ jobs:
           ML_CLIENT_SECRET: ${{ secrets.ML_CLIENT_SECRET }}
           ML_CODE: ${{ inputs.code }}
           # Tem que ser o mesmo endereço de retorno usado no pedido do código (botão do site). Diferente = invalid_grant.
-          ML_REDIRECT_URI: https://tcgpricehunter.com.br/ml/callback
+          # O padrão é o do site; a variável ML_REDIRECT_URI do repositório manda mais, para o dia em que o app mudar.
+          ML_REDIRECT_URI: ${{ vars.ML_REDIRECT_URI || 'https://tcgpricehunter.com.br/ml/callback' }}
         run: node tools/ml-token.mjs exchange "$ML_CODE"
       - name: Guardar (criptografado) no ramo data
         env:
