@@ -33,7 +33,9 @@ import { processInbox } from './inbox.js';
 import { redact } from './redact.js';
 import { verificarPistas, ofertaDuplicada, registroDeOferta, SOURCE_TYPE as PISTA_SOURCE } from './pistas-ofertas.js';
 import { destinosPistas } from './pistas-destino.js';
-import { accessToken as mlAccessToken } from './mlauth.js';
+import { accessToken as mlAccessToken, authorizedAt as mlAuthorizedAt } from './mlauth.js';
+// id do anúncio do ML (MLB…) numa URL de oferta: item_id do pdp_filters ou o MLB-<n> do caminho.
+const mlIdDe = (u) => { const m = /item_id(?:%3A|:)MLB-?(\d+)/i.exec(u || '') || /MLB-?(\d{6,})/.exec(u || ''); return m ? `MLB${m[1]}` : null; };
 import * as parceiros from './parceiros.js'; // site só com parceiros (SITE_SO_PARCEIROS): único ponto de src/ que fala com affiliates.mjs
 
 const hash = (s) => crypto.createHash('sha1').update(s).digest('hex').slice(0, 12);
@@ -261,7 +263,7 @@ export async function runOnce({ log = console.log, send = transports, now = new 
       let token = null;
       try { token = (await mlAccessToken()).token || null; } catch (e) { log(`[pistas] token do ML indisponível: ${redact(e.message, { max: 120 })}`); }
       if (!token) log('[pistas] sem token do Mercado Livre: pistas do ML não conferidas nesta rodada');
-      else pistasOk = await verificarPistas(tipStore, { token, catalog, now, max: positiveEnv('PISTAS_VERIFICAR_MAX', 10), log });
+      else pistasOk = await verificarPistas(tipStore, { token, catalog, now, max: positiveEnv('PISTAS_VERIFICAR_MAX', 10), log, catalogoML: readJson(dataPath('ml-catalog.json'), {}).products || null });
       if (pistasOk.length) log(`[pistas] ${pistasOk.length} pista(s) do ML conferida(s) na API: viram oferta`);
     } catch (e) { log(`[pistas] verificação: ${redact(e?.message || e, { max: 160 })}`); }
   }
@@ -284,7 +286,9 @@ export async function runOnce({ log = console.log, send = transports, now = new 
     if (FREQ && adiar(src, store)) { skipped.add(store.id); adiadas.add(store.id); return; }
     // Loja que bloqueou ou falhou: espera cada vez mais antes de tentar de novo (backoffMs: 429 tem curva própria).
     if (['BLOCKED', 'ERROR'].includes(src.status) && src.fails > 0 && src.lastCheck) {
-      if (Date.now() - Date.parse(src.lastCheck) < backoffMs(src)) return;
+      // Mercado Livre reautorizado pelo dono depois do último bloqueio: tenta já, sem cumprir a espera (uma vez: a tentativa atualiza lastCheck).
+      const reautorizado = store.platform === 'mercadolivre' && (() => { const a = Date.parse(mlAuthorizedAt() || ''); return a > Date.parse(src.lastCheck); })();
+      if (!reautorizado && Date.now() - Date.parse(src.lastCheck) < backoffMs(src)) return;
     }
     src.checks++; src.lastCheck = T;
     const t0 = Date.now();
@@ -523,7 +527,10 @@ export async function runOnce({ log = console.log, send = transports, now = new 
   // Leituras manuais do dono (Amazon/Shopee) entram como ofertas do conjunto publicado e vencem sozinhas (48 h). Já são confirmadas
   // (leitura humana); o frete fica desconhecido. Entram depois dos blocos que carregam ofertas antigas: nunca viram stale.
   if (SO) {
+    // Anúncio do ML que o robô já leu nesta rodada não repete pela leitura manual (vale a do robô).
+    const mlDoRobo = new Set(Object.values(offers).filter((o) => o.storeId === 'mercadolivre' && !o.manual && !o.stale).map((o) => mlIdDe(o.url)).filter(Boolean));
     for (const m of parceiros.manuais(par, { now, products: registry })) {
+      if (m.storeId === 'mercadolivre' && mlDoRobo.has(m.sku)) continue;
       const bo = registry[m.productId]?.boosters;
       offers[m.id] = { ...m, firstSeen: prev[m.id]?.firstSeen || m.firstSeen, perBooster: bo ? round2(m.total / bo) : null };
     }
