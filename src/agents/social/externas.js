@@ -7,13 +7,30 @@
 // O robô não lê Shopee nem Amazon: os preços vêm das leituras manuais com link de afiliado do dono
 // (leituras de Shopee e Amazon carregadas por api/_lib/affiliates.mjs). Por isso, diferente das ofertas do ML
 // (frescor de 30 min), aqui vale:
-//   • só leitura das últimas `maxHoras` (24 h), e o post diz quando o preço foi lido;
+//   • só leitura das últimas `maxHoras` (24 h, ou 48 h na janela em que a API do ML está barrada — veja
+//     JANELA_ML_BARRADO abaixo), e o post diz quando o preço foi lido;
 //   • só promoção: preço efetivo (com cupom da Shopee, quando houver) até o preço sugerido da Copag (msrp) ou até o
 //     menor preço em estoque do site para o mesmo produto;
 //   • Amazon "Não disponível" fica de fora; um anúncio por produto e loja (o mais barato).
 import { montarLegenda, reais } from './legenda.js';
 
 const H = 3600e3;
+
+// Janela das leituras manuais no grupo (29/11/2026, decisão do dono): enquanto a API do ML está barrada (403
+// PolicyAgent desde 23/11), o preço do ML só chega pela captura manual do dono. Com 24 h o grupo ficava mudo por
+// meio dia a cada captura. Dentro da janela abaixo valem 48 h, que é o mesmo frescor que o site já usa para leitura
+// manual de parceiro (src/parceiros.js). O post continua dizendo a hora da leitura, que é o que protege o leitor.
+// Fora da janela volta sozinho para 24 h; SOCIAL_EXTERNAS_HORAS manda mais que ela, nos dois sentidos.
+export const JANELA_ML_BARRADO = { de: '2026-11-29T00:00:00-03:00', ate: '2026-12-20T23:59:59-03:00' };
+export const HORAS_PADRAO = 24;
+export const HORAS_ML_BARRADO = 48;
+
+/** Quantas horas de leitura manual valem no grupo em `now`. */
+export function horasExternas(now = Date.now(), { janela = JANELA_ML_BARRADO } = {}) {
+  const de = Date.parse(janela?.de); const ate = Date.parse(janela?.ate); const t = Number(now);
+  const dentro = Number.isFinite(de) && Number.isFinite(ate) && Number.isFinite(t) && t >= de && t <= ate;
+  return dentro ? HORAS_ML_BARRADO : HORAS_PADRAO;
+}
 const pos = (v) => (typeof v === 'number' && Number.isFinite(v) && v > 0 ? v : null);
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const quando = (iso) => {
@@ -33,7 +50,7 @@ export function melhoresDoSite(offers) {
 }
 
 /** Leituras manuais → ofertas de promoção { loja, ofertaId, titulo, preco, precoCupom, efetivo, desconto, link, productId, capturedAt }. */
-export function ofertasExternas({ shopee = [], amazon = [], ml = [], products = [], offers = [], now = Date.now(), maxHoras = 24 } = {}) {
+export function ofertasExternas({ shopee = [], amazon = [], ml = [], products = [], offers = [], now = Date.now(), maxHoras = HORAS_PADRAO } = {}) {
   const prod = new Map((Array.isArray(products) ? products : []).map((p) => [p.id, p]));
   const site = melhoresDoSite(offers);
   const brutas = [
