@@ -5,11 +5,11 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { spawnSync } from 'node:child_process';
 
-let n = 0; const t = (nome, fn) => { try { fn(); n++; } catch (e) { e.message = `[${nome}] ${e.message}`; throw e; } };
+let n = 0; const t = async (nome, fn) => { try { await fn(); n++; } catch (e) { e.message = `[${nome}] ${e.message}`; throw e; } };
 const raiz = new URL('..', import.meta.url);
 const ler = (p) => fs.readFileSync(new URL(p, raiz), 'utf8');
 
-t('appId e REDIRECT seguem as variáveis do ambiente', async () => {
+await t('appId e REDIRECT seguem as variáveis do ambiente', async () => {
   const mod = new URL('../src/mlauth.js', import.meta.url).href;
   const antes = { id: process.env.ML_CLIENT_ID, uri: process.env.ML_REDIRECT_URI };
   try {
@@ -26,16 +26,18 @@ t('appId e REDIRECT seguem as variáveis do ambiente', async () => {
   }
 });
 
-t('os workflows passam ML_REDIRECT_URI junto do app e da secret', () => {
+await t('os workflows passam ML_REDIRECT_URI junto do app e da secret', () => {
   for (const wf of ['.github/workflows/ml-auth.yml', '.github/workflows/hunter.yml']) {
     const y = ler(wf);
     const ids = (y.match(/ML_CLIENT_ID: \$\{\{ vars\.ML_CLIENT_ID \}\}/g) || []).length;
-    const uris = (y.match(/ML_REDIRECT_URI: \$\{\{ vars\.ML_REDIRECT_URI \}\}/g) || []).length;
+    // o retorno pode vir só da variável ou da variável com o padrão do site atrás (ml-auth.yml)
+    const uris = (y.match(/ML_REDIRECT_URI: \$\{\{ vars\.ML_REDIRECT_URI(?: \|\| '[^']+')? \}\}/g) || []).length;
     assert.ok(ids > 0 && uris === ids, `${wf}: ${ids} app x ${uris} retorno`);
+    assert.ok(!/ML_REDIRECT_URI: https?:\/\//.test(y), `${wf}: retorno fixo sem passar pela variável`);
   }
 });
 
-t('ml-token diz qual app e qual retorno usou, e explica o invalid_grant; nunca imprime token', () => {
+await t('ml-token diz qual app e qual retorno usou, e explica o invalid_grant; nunca imprime token', () => {
   const src = ler('tools/ml-token.mjs');
   assert.match(src, /appId\(\)/); assert.match(src, /REDIRECT\(\)/);
   assert.match(src, /invalid_grant/); assert.match(src, /invalid_client/);
@@ -47,6 +49,22 @@ t('ml-token diz qual app e qual retorno usou, e explica o invalid_grant; nunca i
   const r = spawnSync(process.execPath, ['tools/ml-token.mjs'], { cwd: new URL('.', raiz).pathname, encoding: 'utf8' });
   assert.equal(r.status, 2, 'sem comando: uso e saída 2');
   assert.match(r.stdout.trim(), /^uso: ml-token\.mjs/);
+});
+
+await t('nenhuma chave de env repetida nos workflows do ML', () => {
+  for (const arq of ['.github/workflows/ml-auth.yml', '.github/workflows/hunter.yml']) {
+    const linhas = ler(arq).split('\n');
+    let bloco = null; let indent = 0; const vistas = new Map();
+    for (const l of linhas) {
+      const mEnv = l.match(/^(\s*)env:\s*$/);
+      if (mEnv) { bloco = new Set(); indent = mEnv[1].length; vistas.set(l + Math.random(), bloco); continue; }
+      if (bloco == null) continue;
+      const mChave = l.match(/^(\s*)([A-Z_][A-Z0-9_]*):\s/);
+      if (!mChave || mChave[1].length <= indent) { if (l.trim() && !l.trim().startsWith('#') && (!mChave || mChave[1].length <= indent)) bloco = null; continue; }
+      assert.ok(!bloco.has(mChave[2]), `${arq}: ${mChave[2]} repetida no mesmo env`);
+      bloco.add(mChave[2]);
+    }
+  }
 });
 
 console.log(`✓ ml-oauth-config: ${n} grupos passaram`);
