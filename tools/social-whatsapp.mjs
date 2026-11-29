@@ -18,7 +18,7 @@ import { fileURLToPath } from 'node:url';
 import { candidatos, gerarCard, carregarCupons } from './social-telegram-piloto.mjs';
 import { linhaCupomComPreco } from '../src/agents/social/cupons.js';
 import { loadAffiliates, mlListingId } from '../api/_lib/affiliates.mjs';
-import { ofertasExternas, candidatoExterno, intercalar, lerLeituras } from '../src/agents/social/externas.js';
+import { ofertasExternas, candidatoExterno, intercalar, lerLeituras, horasExternas } from '../src/agents/social/externas.js';
 import { focoEconomia, ordenarPorEconomia, padroesFoco } from '../src/agents/social/economia.js';
 import { comLinksSociais } from '../src/agents/social/afiliados-links.js';
 import { candidatosCampanha, fotoDoAnuncio, lerCampanha } from '../src/agents/social/blackfriday.js';
@@ -65,7 +65,11 @@ function filaWhatsApp(state, { now, env = {}, afiliados = {}, leituras = { shope
   if (env.SOCIAL_EXTERNAS === '0') return [...bf, ...intercalar(mlSemDup, campResto)];
   // produto que a campanha já leva naquela loja não sai de novo pela leitura manual (06/11: campanha com Shopee/Amazon)
   const campLoja = new Set(camp.map((c) => `${c.loja}|${c.oferta?.productId}`));
-  const ext = ofertasExternas({ ...leituras, products: state.products, offers: state.offers, now: now ?? Date.now() }).map(candidatoExterno)
+  // Janela das leituras manuais: 48 h enquanto a API do ML está barrada (JANELA_ML_BARRADO), 24 h fora disso.
+  const agoraExt = now ?? Date.now();
+  const hEnv = Number(env.SOCIAL_EXTERNAS_HORAS);
+  const maxHoras = Number.isFinite(hEnv) && hEnv > 0 ? hEnv : horasExternas(agoraExt);
+  const ext = ofertasExternas({ ...leituras, products: state.products, offers: state.offers, now: agoraExt, maxHoras }).map(candidatoExterno)
     .filter((c) => !campLoja.has(`${c.loja}|${c.oferta?.productId}`));
   const doRobo = new Set([...naCampanha, ...ml.map((c) => mlListingId(c.oferta?.url))]);
   const mlPlanilha = ext.filter((c) => c.loja === 'mercadolivre' && !doRobo.has(c.itemMl));
