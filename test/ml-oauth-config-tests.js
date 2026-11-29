@@ -39,7 +39,11 @@ t('ml-token diz qual app e qual retorno usou, e explica o invalid_grant; nunca i
   const src = ler('tools/ml-token.mjs');
   assert.match(src, /appId\(\)/); assert.match(src, /REDIRECT\(\)/);
   assert.match(src, /invalid_grant/); assert.match(src, /invalid_client/);
-  assert.ok(!/\bt\.access\b|\baccess_token\b|r\.token/.test(src), 'não imprime token');
+  // O que importa é não IMPRIMIR token: passar r.token para probe() é uso legítimo (entrou na main em 28/11).
+  // Por isso o teste olha o que está DENTRO do console.log, não a linha inteira.
+  for (const m of src.matchAll(/console\.log\(([\s\S]*?)\);/g)) {
+    assert.ok(!/\bt\.access\b|\baccess_token\b|\br\.token\b|refreshToken/.test(m[1]), `imprime token: ${m[1].trim().slice(0, 80)}`);
+  }
   const r = spawnSync(process.execPath, ['tools/ml-token.mjs'], { cwd: new URL('.', raiz).pathname, encoding: 'utf8' });
   assert.equal(r.status, 2, 'sem comando: uso e saída 2');
   assert.match(r.stdout.trim(), /^uso: ml-token\.mjs/);
