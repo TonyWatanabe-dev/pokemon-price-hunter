@@ -3,8 +3,8 @@
 // "PISTA (NÃO VERIFICADA)", fora do site e do ranking. Esta ferramenta lê a prévia pública do canal, identifica o
 // produto no catálogo, segue o link curto do post só até descobrir o anúncio de destino (URL limpa, sem nenhum
 // parâmetro — mesma regra de src/pistas-destino.js, decisão do dono de 17/10/2026) e devolve a fila de anúncios para
-// leitura manual de preço/estoque no navegador. O link de afiliado de quem postou NUNCA é guardado nem publicado;
-// a coluna "link" só diz se o anúncio já tem link do dono em config/affiliates.json.
+// leitura manual de preço/estoque no navegador. O link de afiliado de quem postou NUNCA é guardado nem publicado.
+// A ferramenta não lê configuração de afiliados: esse ponto é só api/_lib/affiliates.mjs (test/affiliate-isolation-tests.js).
 // SOMENTE LEITURA: não grava no banco, não altera config e não publica nada. A gravação segue pelo fluxo normal
 // (config/afiliados/ml-leituras.json + tools/captura-importar.mjs).
 // Uso: node tools/pistas-fila-leitura.mjs [--canal anjostcg] [--horas 72] [--loja mercadolivre] [--json] [--out fila.json]
@@ -66,22 +66,13 @@ export async function resolverFila(pistas, { fetch = globalThis.fetch, lojas = n
   return fila;
 }
 
-/** Marca quais anúncios já têm link de afiliado do dono (config/affiliates.json). Sem rede. */
-export function marcarLinkDoDono(fila, afiliados) {
-  const anuncios = afiliados?.mercadolivre?.anuncios || {};
-  return fila.map((f) => ({ ...f, linkDono: f.loja === 'mercadolivre' && f.anuncioId ? !!anuncios[f.anuncioId] : null }));
-}
-
 export function markdown(rep) {
   const l = [`# Fila de leitura — pistas (${rep.geradoEm})`, '', `Canais: ${rep.canais.join(', ') || '—'} · janela: ${rep.horas} h · pistas na janela: ${rep.pistas} · na fila: ${rep.fila.length}`, ''];
   if (rep.falhas.length) l.push('Canais com falha: ' + rep.falhas.map((f) => `${f.source} (${f.reason})`).join('; '), '');
   if (!rep.fila.length) l.push('Nada para ler.');
   else {
-    l.push('| h | loja | anúncio | preço postado | produto | link do dono | url |', '|--:|---|---|--:|---|---|---|');
-    for (const f of rep.fila) {
-      const link = f.linkDono === null ? '—' : f.linkDono ? 'tem' : '**FALTA**';
-      l.push(`| ${f.horas} | ${f.loja || '?'} | ${f.anuncioId || (f.erro ? 'erro: ' + f.erro : '?')} | ${brl(f.precoPostado)} | ${f.produto || '**sem match**'} | ${link} | ${f.url || ''} |`);
-    }
+    l.push('| h | loja | anúncio | preço postado | produto | url |', '|--:|---|---|--:|---|---|');
+    for (const f of rep.fila) l.push(`| ${f.horas} | ${f.loja || '?'} | ${f.anuncioId || (f.erro ? 'erro: ' + f.erro : '?')} | ${brl(f.precoPostado)} | ${f.produto || '**sem match**'} | ${f.url || ''} |`);
   }
   return l.join('\n') + '\n';
 }
@@ -115,7 +106,7 @@ export async function main(argv = process.argv.slice(2), { fetch = globalThis.fe
     catch (e) { falhas.push({ source: '@' + ch, reason: String(e?.message || e).slice(0, 120) }); }
   }
   const pistas = prepararPistas(tips, catalog, { now, horas });
-  const fila = marcarLinkDoDono(await resolverFila(pistas, { fetch, lojas }), readJson('../config/affiliates.json', {}));
+  const fila = await resolverFila(pistas, { fetch, lojas });
   const rep = { geradoEm: new Date(now).toISOString(), canais, horas, pistas: pistas.length, falhas, fila };
   const out = valores('--out')[0];
   if (out) fs.writeFileSync(out, JSON.stringify(rep, null, 2) + '\n');

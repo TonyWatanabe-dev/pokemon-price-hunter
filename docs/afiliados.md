@@ -94,7 +94,7 @@ Com a API do ML barrada, a pista do ML não pode ser conferida (`src/pistas-ofer
 node tools/pistas-fila-leitura.mjs --canal anjostcg --loja mercadolivre
 ```
 
-A ferramenta lê a prévia pública do canal, identifica o produto no catálogo, resolve o destino de cada link curto (mesma regra de `src/pistas-destino.js`) e devolve a fila de anúncios com preço postado, produto e se o anúncio **já tem link do dono** no mapa. É somente leitura: não grava no banco nem na config. A partir da fila, o preço/estoque é lido no navegador e gravado pelo fluxo normal (`config/afiliados/ml-leituras.json` + `tools/captura-importar.mjs`), e os links que faltam são gerados no linkbuilder com a conta `contato.tcgpricehunter`.
+A ferramenta lê a prévia pública do canal, identifica o produto no catálogo, resolve o destino de cada link curto (mesma regra de `src/pistas-destino.js`) e devolve a fila de anúncios com preço postado, produto, loja e id do anúncio. É somente leitura: não grava no banco nem na config, e **não lê configuração de afiliados** — esse ponto é só `api/_lib/affiliates.mjs` (`test/affiliate-isolation-tests.js`), então quais anúncios ainda precisam de link se confere no fluxo normal do mapa. A partir da fila, o preço/estoque é lido no navegador e gravado pelo fluxo normal (`config/afiliados/ml-leituras.json` + `tools/captura-importar.mjs`), e os links que faltam são gerados no linkbuilder com a conta `contato.tcgpricehunter`.
 
 Opções: `--canal` (repetível; sem nenhum, usa `config/pistas.json`), `--horas` (padrão: `horasMaximas` da config), `--loja` (`mercadolivre`, `amazon`, `shopee`), `--json`, `--out`.
 

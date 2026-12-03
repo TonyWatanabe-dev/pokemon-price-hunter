@@ -2,7 +2,7 @@
 // destino limpo sem link de afiliado de terceiro e marcação de quem já tem link do dono. Sem rede e sem banco.
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { prepararPistas, resolverFila, marcarLinkDoDono, horasDoPost, main } from '../tools/pistas-fila-leitura.mjs';
+import { prepararPistas, resolverFila, horasDoPost, main } from '../tools/pistas-fila-leitura.mjs';
 
 const t = (name, fn) => { try { fn(); } catch (e) { e.message = `${name}: ${e.message}`; throw e; } };
 const ta = async (name, fn) => { try { await fn(); } catch (e) { e.message = `${name}: ${e.message}`; throw e; } };
@@ -68,12 +68,6 @@ await ta('resolverFila: com --loja, destino não resolvido fica fora', async () 
   const fetch = async () => { throw new Error('bloqueado'); };
   const fila = await resolverFila(prepararPistas([pista()], catalog, { now: AGORA }), { fetch, lojas: new Set(['mercadolivre']) });
   assert.equal(fila.length, 0);
-});
-
-t('marcarLinkDoDono: diz quem já tem link no mapa de afiliados', () => {
-  const afiliados = { mercadolivre: { anuncios: { MLB111: 'https://meli.la/dono' } } };
-  const r = marcarLinkDoDono([{ loja: 'mercadolivre', anuncioId: 'MLB111' }, { loja: 'mercadolivre', anuncioId: 'MLB222' }, { loja: 'amazon', anuncioId: 'B0X' }], afiliados);
-  assert.deepEqual(r.map((x) => x.linkDono), [true, false, null]);
 });
 
 await ta('main: argumento desconhecido falha fechado', async () => {
