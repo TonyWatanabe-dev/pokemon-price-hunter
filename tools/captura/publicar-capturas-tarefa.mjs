@@ -77,12 +77,28 @@ export function rodar({
   try {
     if (!prepararBranch({ git, log, branch })) return 1;
     log(`Rodada ${legivel}: ${validos.length} arquivo(s) novo(s) na branch ${branch}`);
+    let lidosTotal = 0;
     for (const v of validos) {
       const imp = run(process.execPath, [path.join('tools', 'captura-importar.mjs'), v.arquivo]);
-      for (const l of imp.stdout.split(/\r?\n/).filter(Boolean).slice(-8)) log(`  importar ${v.nome}: ${l}`);
+      for (const l of imp.stdout.split(/\r?\n/).filter(Boolean).slice(-12)) log(`  importar ${v.nome}: ${l}`);
+      const err = (imp.stderr || '').trim();
+      if (err) log(`  importar ${v.nome} [stderr]: ${err.slice(-300)}`);
+      // O importador sempre imprime um JSON com `lidos`. Silêncio aqui já significou importador que nem rodou
+      // (02/12/2026: no Windows o `main()` ficava atrás de uma comparação de caminho que nunca batia), e a rodada
+      // marcava a captura como publicada sem ter importado nada. Sem resposta legível, a rodada falha e não marca.
+      let resumo = null; try { resumo = JSON.parse(imp.stdout); } catch { resumo = null; }
+      if (!resumo || typeof resumo.lidos !== 'number') {
+        log(`ABORTADO: o importador não respondeu o resumo de ${v.nome}; nada foi marcado como publicado.`);
+        return 1;
+      }
+      lidosTotal += resumo.lidos;
     }
     if (!mudouConfig(git)) {
-      log('Importação sem mudança na config de afiliados; arquivos marcados como publicados.');
+      if (!lidosTotal) {
+        log('ABORTADO: os arquivos não tinham nenhum item lido; nada foi marcado como publicado.');
+        return 1;
+      }
+      log(`Importação sem mudança na config de afiliados (${lidosTotal} itens lidos, nenhum novo); arquivos marcados como publicados.`);
       marcar();
       return 0;
     }

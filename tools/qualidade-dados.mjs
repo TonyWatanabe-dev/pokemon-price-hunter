@@ -12,6 +12,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { canonicalizeUrl } from '../src/core/offer-key.js';
 import { RULES } from '../src/ops-watch.js';
+import { pathToFileURL } from 'node:url';
 
 export const LIMITES = { REF_BAIXO: 0.5, REF_ALTO: 2.5, VIVA_VELHA_H: 6 };
 export const viva = (o) => !!o && o.stock === 'IN_STOCK' && !o.stale && !o.anomalous && o.total > 0;
@@ -145,6 +146,6 @@ export function main(argv = process.argv.slice(2), { log = (s) => process.stdout
   return rep;
 }
 
-if (import.meta.url === `file://${process.argv[1]}`) {
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   try { main(); } catch (e) { console.error(`Relatório não gerado: ${String(e?.message || e).slice(0, 200)}`); process.exitCode = 1; }
 }

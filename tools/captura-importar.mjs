@@ -14,7 +14,7 @@
 // programa; depois de gravar os links, rode o importador de novo com o mesmo arquivo.
 import fs from 'node:fs';
 import path from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 import { matchProduct } from '../src/match.js';
 import { loadCatalog } from '../src/run.js';
 import { cartaAvulsa } from '../src/agents/social/blackfriday.js';
@@ -109,4 +109,4 @@ async function main() {
   console.log(JSON.stringify({ lidos: itens.length, selecionados: sel.length, gravados, semLink: Object.fromEntries(Object.entries(semLink).map(([k, v]) => [k, v.length])), semVendedor: { amazon: (semVendedor?.amazon || []).length, shopee: (semVendedor?.shopee || []).length }, fora, seco, diagnostico: cap?.diagnostico ? 'há diagnóstico no arquivo (página sem leitura)' : null }, null, 1));
 }
 
-if (import.meta.url === `file://${process.argv[1]}`) main();
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) main();

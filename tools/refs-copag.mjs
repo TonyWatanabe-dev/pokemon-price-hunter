@@ -4,6 +4,7 @@
 // 90%+ apontando para o mesmo produto, sem variante (Mega X ex dividem o mesmo código). Uso: node tools/refs-copag.mjs [pasta-data]
 import fs from 'node:fs';
 import path from 'node:path';
+import { pathToFileURL } from 'node:url';
 
 export const REF = /(?<!\d)(3\d{4})(?!\d)/g;
 export const refsDe = (s) => [...new Set(String(s || '').match(REF) || [])];
@@ -24,7 +25,7 @@ export function minerar(offers, products, { min = 2, acordo = 0.9 } = {}) {
   return out;
 }
 
-if (import.meta.url === `file://${process.argv[1]}`) {
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const dir = process.argv[2] || 'data';
   const offers = JSON.parse(fs.readFileSync(path.join(dir, 'offers.json'), 'utf8'));
   const products = JSON.parse(fs.readFileSync(path.join(dir, 'products.json'), 'utf8'));
