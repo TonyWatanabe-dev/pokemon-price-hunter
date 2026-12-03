@@ -114,15 +114,34 @@ const pastaTemp = () => fs.mkdtempSync(path.join(os.tmpdir(), 'wa-'));
 function despejar(arquivos, dir) { for (const [n, c] of Object.entries(arquivos)) if (!n.includes('/') && !n.startsWith('.')) fs.writeFileSync(path.join(dir, n), c); }
 function recolher(dir) { return Object.fromEntries(fs.readdirSync(dir).map((n) => [n, fs.readFileSync(path.join(dir, n), 'utf8')])); }
 
+/**
+ * Versão do WhatsApp Web que o cliente vai anunciar. O Baileys traz uma versão fixa embutida, e quando o WhatsApp para de
+ * aceitá-la toda conexão morre com "conexão fechada (código 405)" — foi o que derrubou o grupo em 02/12/2026, inclusive o
+ * pareamento. Buscar a versão atual na hora resolve sem depender de a biblioteca ser republicada. Se a busca falhar,
+ * seguimos com a versão embutida: melhor tentar do que não enviar.
+ */
+export async function versaoWA(b, { log = () => {} } = {}) {
+  try {
+    const { version, isLatest } = await b.fetchLatestBaileysVersion();
+    if (!Array.isArray(version)) return {};
+    log(`WhatsApp Web ${version.join('.')}${isLatest ? '' : ' (a biblioteca conhece uma mais nova)'}`);
+    return { version };
+  } catch (e) {
+    log(`não deu para buscar a versão do WhatsApp Web (${e?.message || e}); usando a embutida no Baileys`);
+    return {};
+  }
+}
+
 /** Conexão real (Baileys). Devolve { sock, aberta: Promise, fechar() }. Reconecta uma vez em "restart required". */
-export async function conectarBaileys(dir, { aoCodigo, numero, timeoutMs = 90000 } = {}) {
+export async function conectarBaileys(dir, { aoCodigo, numero, timeoutMs = 90000, log = () => {} } = {}) {
   const b = await import('@whiskeysockets/baileys');
   const pino = (await import('pino')).default;
   const makeWASocket = b.default || b.makeWASocket;
+  const { version } = await versaoWA(b, { log });
   const { state, saveCreds } = await b.useMultiFileAuthState(dir);
   let sock; let pediuCodigo = false;
   const abrir = () => new Promise((resolve, reject) => {
-    sock = makeWASocket({ auth: state, logger: pino({ level: 'silent' }), browser: b.Browsers.ubuntu('Chrome'), markOnlineOnConnect: false, syncFullHistory: false });
+    sock = makeWASocket({ auth: state, logger: pino({ level: 'silent' }), browser: b.Browsers.ubuntu('Chrome'), markOnlineOnConnect: false, syncFullHistory: false, ...(version ? { version } : {}) });
     sock.ev.on('creds.update', saveCreds);
     const t = setTimeout(() => reject(new Error('tempo esgotado esperando a conexão com o WhatsApp')), timeoutMs);
     sock.ev.on('connection.update', async (u) => {
