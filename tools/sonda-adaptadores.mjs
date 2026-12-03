@@ -11,6 +11,7 @@ import { validateListing } from '../src/adapters/contract.js';
 import { matchProduct } from '../src/match.js';
 import { readJson, configPath } from '../src/db.js';
 import { jsonLdNodes } from '../src/adapters/parse-limits.js';
+import { pathToFileURL } from 'node:url';
 
 const loadCatalog = () => { const c = readJson(configPath('catalog.json')); c.products ||= []; c.copag ||= {}; return c; };
 
@@ -145,4 +146,4 @@ async function main() {
   }
   if (opt('--json')) fs.writeFileSync(opt('--json'), JSON.stringify(out, null, 2) + '\n');
 }
-if (import.meta.url === `file://${process.argv[1]}`) await main();
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) await main();

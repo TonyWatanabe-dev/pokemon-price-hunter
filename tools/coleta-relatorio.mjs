@@ -5,6 +5,7 @@
 // decidir o que pausar, retirar ou pedir liberação ao lojista — nunca para contornar WAF, CAPTCHA ou limite.
 import fs from 'node:fs';
 import { dataPath } from '../src/db.js';
+import { pathToFileURL } from 'node:url';
 
 const WAF_ORDER = ['cloudflare', 'akamai', 'datadome', 'perimeterx', 'imperva', 'sucuri', 'aws-waf', 'generic-403', 'timeout', 'dns', 'tls', 'unknown', '—'];
 const esc = (s) => String(s ?? '').replace(/\|/g, '\\|').replace(/\s+/g, ' ').trim();
@@ -35,7 +36,7 @@ export function markdown(sources, agora = new Date().toISOString()) {
   return out.join('\n');
 }
 
-if (import.meta.url === `file://${process.argv[1]}`) {
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const args = process.argv.slice(2); const asJson = args.includes('--json');
   const file = args.find((a) => !a.startsWith('--')) || dataPath('sources.json');
   let sources; try { sources = JSON.parse(fs.readFileSync(file, 'utf8')); } catch (e) { console.error(`não consegui ler ${file}: ${e.message}`); process.exit(2); }

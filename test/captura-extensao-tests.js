@@ -178,7 +178,7 @@ function simular(cfg = {}) {
     if (cmd === 'gh' && a.startsWith('pr checks')) return { status: cfg.checksVermelho ? 1 : 0, stdout: '', stderr: '' };
     if (cmd === 'gh' && a.startsWith('pr view')) return ok(cfg.estado || 'MERGED');
     if (cmd === 'git' && a.startsWith('checkout -B')) { if (cfg.falhaCheckout) throw new Error('checkout falhou'); }
-    if (cmd !== 'git' && cmd !== 'gh') { if (cfg.falhaImportar) throw new Error('importar falhou'); return ok('importado\n'); }
+    if (cmd !== 'git' && cmd !== 'gh') { if (cfg.falhaImportar) throw new Error('importar falhou'); return ok(cfg.saidaImportador !== undefined ? cfg.saidaImportador : JSON.stringify({ lidos: 3, selecionados: 2, gravados: { mercadolivre: 2 } })); }
     return ok();
   };
   return { run, chamadas };
@@ -250,5 +250,32 @@ fs.writeFileSync(path.join(dir, 'captura-amazon-2026-11-27.json'), 'não é json
     assert.ok(!f.chamadas.some((c) => /--force|push -f|reset --hard|clean/.test(c)));
   }
 }
+// importador mudo (o caso do Windows em 02/12/2026: main() não rodava) → rodada falha e NÃO marca como publicado
+{
+  gravar('captura-mercadolivre-2026-12-02.json', 'mercadolivre', 4);
+  const antes = JSON.stringify(estadoDe());
+  const s = simular({ saidaImportador: '' }); const logs = [];
+  assert.equal(P.rodar({ dir, autoDir, run: s.run, agora: quando, log: (m) => logs.push(m) }), 1);
+  assert.match(logs.join('\n'), /ABORTADO: o importador não respondeu o resumo/);
+  assert.equal(JSON.stringify(estadoDe()), antes, 'captura não pode ser marcada como publicada');
+  assert.ok(!s.chamadas.some((c) => c.startsWith('gh pr create')), 'nenhuma PR aberta');
+}
+// importador respondeu, mas sem item lido e sem mudança na config → também falha e não marca
+{
+  const antes = JSON.stringify(estadoDe());
+  const s = simular({ saidaImportador: JSON.stringify({ lidos: 0, gravados: {} }), mudou: false }); const logs = [];
+  assert.equal(P.rodar({ dir, autoDir, run: s.run, agora: quando, log: (m) => logs.push(m) }), 1);
+  assert.match(logs.join('\n'), /ABORTADO: os arquivos não tinham nenhum item lido/);
+  assert.equal(JSON.stringify(estadoDe()), antes);
+}
+// importador leu itens e nada era novo → aí sim marca como publicado, dizendo quantos leu
+{
+  gravar('captura-shopee-2026-12-03.json', 'shopee', 2, 'z');
+  const s = simular({ saidaImportador: JSON.stringify({ lidos: 9, gravados: {} }), mudou: false }); const logs = [];
+  assert.equal(P.rodar({ dir, autoDir, run: s.run, agora: quando, log: (m) => logs.push(m) }), 0);
+  assert.match(logs.join('\n'), /itens lidos, nenhum novo/);
+  assert.ok(estadoDe().arquivos['captura-shopee-2026-12-03.json'], 'agora marca');
+}
+
 fs.rmSync(tmp, { recursive: true, force: true });
 console.log('captura-extensao-tests: ok');

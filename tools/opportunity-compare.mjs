@@ -5,6 +5,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { pool, close } from '../src/db/pg.js';
 import { bandOf } from '../src/core/opportunity-engine.js';
+import { pathToFileURL } from 'node:url';
 
 /** correlação de Spearman (postos médios em empates) */
 export function spearman(xs, ys) {
@@ -55,7 +56,7 @@ export function compareLegacy(state, rows) {
   };
 }
 
-if (import.meta.url === `file://${process.argv[1]}`) {
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const dir = process.argv[2] || 'data'; const out = process.argv[3] || null;
   if (!process.env.DATABASE_URL) { console.log('Sem banco: nada a comparar.'); process.exit(0); }
   const state = JSON.parse(fs.readFileSync(path.join(dir, 'state.json'), 'utf8'));

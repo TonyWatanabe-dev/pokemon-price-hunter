@@ -1,6 +1,7 @@
 // Compara duas fotografias do Opportunity Engine (tools/opportunity-snapshot.mjs), oferta a oferta e produto a produto.
 // Uso: node tools/opportunity-diff.mjs <antes.json> <depois.json> [saida.json]
 import fs from 'node:fs';
+import { pathToFileURL } from 'node:url';
 
 const W = { reference: 0.30, historical: 0.20, market: 0.20, price: 0.10, freight: 0.10, reliability: 0.10 };
 const contrib = (r, k) => (r[`s_${k}`] == null ? null : +(W[k] * (100 * r[`s_${k}`] - 50)).toFixed(1));   // pontos sobre 50 (antes das travas)
@@ -61,7 +62,7 @@ export function diffSnapshots(A, B) {
   };
 }
 
-if (import.meta.url === `file://${process.argv[1]}`) {
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const [fa, fb, out] = process.argv.slice(2);
   const r = diffSnapshots(JSON.parse(fs.readFileSync(fa, 'utf8')), JSON.parse(fs.readFileSync(fb, 'utf8')));
   if (out) fs.writeFileSync(out, JSON.stringify(r, null, 2));

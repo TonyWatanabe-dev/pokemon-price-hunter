@@ -7,6 +7,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { get } from '../src/http.js';
 import { guard } from '../src/adapters/common.js';
+import { pathToFileURL } from 'node:url';
 
 export const CAMINHOS = Object.freeze(['/xml/googleshopping.xml', '/xml/google-shopping.xml', '/xml/google.xml', '/googleshopping.xml', '/google-shopping.xml',
   '/feed/google', '/feeds/google.xml', '/feed/google-shopping.xml', '/merchant.xml', '/product-feed.xml', '/xml/produtos.xml', '/wp-content/uploads/woo-feed/google/xml/google.xml']);
@@ -49,4 +50,4 @@ async function main() {
   anota('notice', `${out.length - sem.length} de ${out.length} lojas com feed público; sem feed: ${sem.join(', ').slice(0, 900)}`);
   if (opt('--json')) fs.writeFileSync(opt('--json'), JSON.stringify(out, null, 2) + '\n');
 }
-if (import.meta.url === `file://${process.argv[1]}`) await main();
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) await main();

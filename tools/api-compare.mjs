@@ -6,6 +6,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { slimHome } from '../api/_lib/home.mjs';
+import { pathToFileURL } from 'node:url';
 
 const live = (o) => o.stock === 'IN_STOCK' && !o.stale && !o.anomalous && o.total > 0;
 const eq = (a, b) => (a == null && b == null) || (a != null && b != null && (typeof a === 'number' || typeof b === 'number' ? Math.abs(Number(a) - Number(b)) < 0.005 : String(a) === String(b)));
@@ -107,7 +108,7 @@ export function comparePages(dbSt, st, SITE) {
   return out;
 }
 // ---------------------------------------------------------------- CLI
-if (import.meta.url === `file://${process.argv[1]}`) {
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const dir = process.argv[2] || 'data'; const outFile = process.argv[3] || null;
   if (!process.env.DATABASE_URL && !process.env.API_DATABASE_URL) { console.log('Sem banco: nada a comparar.'); process.exit(0); }
   process.env.API_DATABASE_URL ||= process.env.DATABASE_URL;
