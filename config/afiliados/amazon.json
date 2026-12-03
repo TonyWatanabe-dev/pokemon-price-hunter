@@ -1,7 +1,7 @@
 {
  "program": "amazon",
  "tag": "tcgpricehunter-20",
- "updatedAt": "2026-11-27",
+ "updatedAt": "2026-12-03",
  "regras": "Só anúncios Pokémon TCG casados por src/match.js com um produto do site e com marca Copag ou Pokémon na página da Amazon. Preço, vendedor e estoque lidos da página do produto na Amazon (oferta em destaque) no momento de capturedAt; o site mostra a data e hora junto do preço. Não é atualizado automaticamente. Nunca lido pelo cálculo de preço, ranking ou Opportunity Score. Quando a Amazon escreve o formato em inglês (\"4-Pack Blister\", \"3-Pack Blister\", \"Advanced Trainer Box\"), matchTitle traz o mesmo título com o nome Copag do formato, e é ele que passa pelo matcher.",
  "origem": "Busca da Amazon Brasil, categoria Cartas de Troca (n:16746755011), lida em 10/10/2026. Preços relidos pelo dono no Chrome em 17/10/2026 (19:04–19:07). Novos ASINs e preços lidos pelo dono no Chrome em 30/10/2026 (10:20–10:46). Todos os 67 relidos pelo dono no Chrome em 01/11/2026 (16:09–16:15). Todos os 67 relidos pelo dono no Chrome em 01/11/2026 (22:05–22:17); 0 ASINs novos; 2 saíram para amazon-fora-do-site.json. Todos os 65 relidos pelo dono no Chrome em 02/11/2026 (22:32–22:36, UTC 03/11 01:32–01:36), oferta em destaque. 6 ASINs novos lidos pelo dono no Chrome em 03/11/2026 (23:09, UTC 04/11 02:09), oferta em destaque: 1 blister triplo e 5 Sleeved Booster (o matcher passou a ler \"Sleeved Booster\" como booster avulso). Relidos pelo dono no Chrome em 06/11/2026 (07:58–08:06, UTC 10:58–11:06; o arquivo trazia o horário em UTC+8, conferido pela hora do envio): 56 com preço, 15 sem oferta em destaque. Lote do dono de 06/11/2026 10:16–10:20 (BRT): 8 ASINs novos com link curto, 67 relidos. Relidos pelo dono em 07/11/2026 (10:27–10:31 BRT): 38 com preço, 6 sem oferta em destaque. Relidos no Chrome do dono em 10/11/2026 (leitura automática pelo Claude, 2026-11-10T11:42:00Z UTC): 60 com preço, 19 sem oferta em destaque; vendedor lido pelo ID do vendedor; avisos de estoque ('Somente N em estoque') não relidos. Relidos por Claude no Chrome do dono em 16/11/2026 (12:16–12:23 BRT): 59 com preço, 20 sem oferta em destaque. Relidos por Claude no Chrome do dono em 18/11/2026 (23:11–23:15 BRT, UTC 19/11 02:11–02:15): 59 com preço, 20 sem oferta em destaque; vendedor lido em \"Vendido por\" (02:37–02:40 UTC; 7 ASINs mudaram de vendedor/preço nessa releitura e ficaram com a hora dela). 13 ASINs novos (busca da Amazon na categoria Cartas de Troca, 18/11/2026 23:16–23:17 BRT), casados por src/match.js com produto do site e marca Pokémon/Copag, link curto gerado pela SiteStripe (getShortUrl, loja tcgpricehunte-20). Todos os 92 relidos no Chrome do dono em 20/11/2026 (13:43–13:48 UTC): 73 com preço, 19 sem oferta em destaque. Relidos por Claude no Chrome do dono em 25/11/2026 (06:50–06:57 BRT, UTC 09:50–09:57): 68 com oferta em destaque, 24 sem. Relidos por Claude no Chrome do dono em 26/11/2026 (18:03–18:07 BRT, UTC 21:03–21:07): 70 com oferta em destaque, 22 sem.",
  "links": [
@@ -10,11 +10,11 @@
    "asin": "B0HFNSM2T3",
    "title": "Pokémon TCG, Celebração de 30 anos – Blister Duplo Pokémon com moeda",
    "url": "https://www.amazon.com.br/dp/B0HFNSM2T3?tag=tcgpricehunter-20",
-   "price": 122.92,
+   "price": 89,
    "seller": "voltxstore",
    "fulfilledBy": "amazon",
    "stockNote": null,
-   "capturedAt": "2026-11-27T18:25:00Z",
+   "capturedAt": "2026-12-03T00:49:42Z",
    "shortUrl": "https://link.amazon/B0894sCU8"
   },
   {
@@ -22,11 +22,11 @@
    "asin": "B0HDZJCZCY",
    "title": "Pokémon TCG, Celebração de 30 anos – Blister Triplo com Adesivo Pokémon Lucario",
    "url": "https://www.amazon.com.br/dp/B0HDZJCZCY?tag=tcgpricehunter-20",
-   "price": 168.15,
+   "price": 166.15,
    "seller": "voltxstore",
    "fulfilledBy": "amazon",
    "stockNote": null,
-   "capturedAt": "2026-11-27T18:25:00Z",
+   "capturedAt": "2026-12-03T00:49:42Z",
    "shortUrl": "https://link.amazon/B0bh6WFJN"
   },
   {
@@ -34,11 +34,11 @@
    "asin": "B0HDZYTNFD",
    "title": "Pokémon TCG, Celebração de 30 anos – Blister Triplo com Adesivo Pokémon Exeggutor",
    "url": "https://www.amazon.com.br/dp/B0HDZYTNFD?tag=tcgpricehunter-20",
-   "price": 168.15,
+   "price": 152.99,
    "seller": "voltxstore",
    "fulfilledBy": "amazon",
    "stockNote": null,
-   "capturedAt": "2026-11-27T18:25:00Z",
+   "capturedAt": "2026-12-03T00:49:42Z",
    "shortUrl": "https://link.amazon/B01Bw1QX9"
   },
   {
@@ -70,11 +70,11 @@
    "asin": "B0HFNZP4JX",
    "title": "Pokémon TCG, Celebração de 30 anos – Box Pokémon Coleção com Pôster",
    "url": "https://www.amazon.com.br/dp/B0HFNZP4JX?tag=tcgpricehunter-20",
-   "price": 186.73,
+   "price": 179.99,
    "seller": "voltxstore",
    "fulfilledBy": "amazon",
    "stockNote": null,
-   "capturedAt": "2026-11-27T14:11:00Z",
+   "capturedAt": "2026-12-03T00:49:42Z",
    "shortUrl": "https://link.amazon/B05MdmNIS"
   },
   {
@@ -86,7 +86,7 @@
    "seller": "Mais1",
    "fulfilledBy": "amazon",
    "stockNote": null,
-   "capturedAt": "2026-11-27T18:24:53Z",
+   "capturedAt": "2026-12-03T00:49:33Z",
    "shortUrl": "https://link.amazon/B0esTaoaK"
   },
   {
@@ -98,7 +98,7 @@
    "seller": "Flower Cases",
    "fulfilledBy": "amazon",
    "stockNote": null,
-   "capturedAt": "2026-11-27T18:24:53Z",
+   "capturedAt": "2026-12-03T00:49:33Z",
    "shortUrl": "https://link.amazon/B07hN4EPh"
   },
   {
@@ -184,7 +184,7 @@
    "seller": "Amazon.com.br",
    "fulfilledBy": "amazon",
    "stockNote": null,
-   "capturedAt": "2026-11-27T18:24:58Z",
+   "capturedAt": "2026-12-03T00:49:40Z",
    "shortUrl": "https://link.amazon/B02LLaDwK"
   },
   {
@@ -320,7 +320,7 @@
    "seller": "Flower Cases",
    "fulfilledBy": "amazon",
    "stockNote": null,
-   "capturedAt": "2026-11-27T18:24:54Z",
+   "capturedAt": "2026-12-03T00:49:35Z",
    "shortUrl": "https://link.amazon/B03gfQafq"
   },
   {
@@ -404,7 +404,7 @@
    "seller": "Flower Cases",
    "fulfilledBy": "amazon",
    "stockNote": null,
-   "capturedAt": "2026-11-27T18:24:55Z",
+   "capturedAt": "2026-12-03T00:49:36Z",
    "shortUrl": "https://link.amazon/B06HaYjBe"
   },
   {
@@ -416,7 +416,7 @@
    "seller": "Dalaran Games",
    "fulfilledBy": "seller",
    "stockNote": null,
-   "capturedAt": "2026-11-27T18:25:00Z",
+   "capturedAt": "2026-12-03T00:49:42Z",
    "shortUrl": "https://link.amazon/B07AvTTIX"
   },
   {
@@ -424,11 +424,11 @@
    "asin": "B0HFTFK3WR",
    "title": "Pokémon - Desafio Estratégico - Megaevolução Escuridão Absoluta Jogo de TCG Copag",
    "url": "https://www.amazon.com.br/dp/B0HFTFK3WR?tag=tcgpricehunter-20",
-   "price": 90.15,
+   "price": 96.33,
    "seller": "eFácil Oficial",
    "fulfilledBy": "seller",
    "stockNote": null,
-   "capturedAt": "2026-11-27T18:24:57Z",
+   "capturedAt": "2026-12-03T00:49:38Z",
    "shortUrl": "https://link.amazon/B0gUk7hyy"
   },
   {
@@ -448,11 +448,11 @@
    "asin": "B0FL2NHLD7",
    "title": "Pokémon TCG, Blister Unitário com 6 Cartas, MegaExpansão ME01",
    "url": "https://www.amazon.com.br/dp/B0FL2NHLD7?tag=tcgpricehunter-20",
-   "price": 19.58,
+   "price": 19.99,
    "seller": "Flower Cases",
    "fulfilledBy": "amazon",
    "stockNote": null,
-   "capturedAt": "2026-11-27T18:24:54Z",
+   "capturedAt": "2026-12-03T00:49:33Z",
    "shortUrl": "https://link.amazon/B0j90n6i6"
   },
   {
@@ -573,7 +573,7 @@
    "seller": "Dorémi Brinquedos",
    "fulfilledBy": "amazon",
    "stockNote": null,
-   "capturedAt": "2026-11-27T18:24:53Z",
+   "capturedAt": "2026-12-03T00:49:33Z",
    "shortUrl": "https://link.amazon/B0bFvfDeW"
   },
   {
@@ -585,7 +585,7 @@
    "seller": "Flower Cases",
    "fulfilledBy": "amazon",
    "stockNote": null,
-   "capturedAt": "2026-11-27T18:24:55Z",
+   "capturedAt": "2026-12-03T00:49:36Z",
    "shortUrl": "https://link.amazon/B0ccZVeFK"
   },
   {
@@ -605,11 +605,11 @@
    "asin": "B0GYVHLP4L",
    "title": "Pokémon TCG: Mega Evolution - Pitch Black - Elite Trainer Box - Inglês, Jogo de Cartas",
    "url": "https://www.amazon.com.br/dp/B0GYVHLP4L?tag=tcgpricehunter-20",
-   "price": 389.4,
+   "price": 437,
    "seller": "PlaymatLindoia",
    "fulfilledBy": "amazon",
    "stockNote": null,
-   "capturedAt": "2026-11-27T18:24:55Z",
+   "capturedAt": "2026-12-03T00:49:36Z",
    "shortUrl": "https://link.amazon/B0aIQLwGG"
   },
   {
@@ -669,7 +669,7 @@
    "seller": "Flower Cases",
    "fulfilledBy": "amazon",
    "stockNote": null,
-   "capturedAt": "2026-11-27T18:24:55Z",
+   "capturedAt": "2026-12-03T00:49:36Z",
    "shortUrl": "https://link.amazon/B0eXB1pmy"
   },
   {
@@ -693,7 +693,7 @@
    "seller": "Planetoy Online",
    "fulfilledBy": "amazon",
    "stockNote": null,
-   "capturedAt": "2026-11-27T18:24:53Z",
+   "capturedAt": "2026-12-03T00:49:33Z",
    "shortUrl": "https://link.amazon/B0bAWy1LG"
   },
   {
@@ -742,7 +742,7 @@
    "seller": "Planetoy Online",
    "fulfilledBy": "amazon",
    "stockNote": null,
-   "capturedAt": "2026-11-27T18:24:57Z",
+   "capturedAt": "2026-12-03T00:49:33Z",
    "shortUrl": "https://link.amazon/B02snJ8qy"
   },
   {
@@ -835,11 +835,11 @@
    "asin": "B0H3Q97V12",
    "title": "Pokémon TCG: Mega Evolução - Escuridão Absoluta - Sleeved Booster - Português, Jogo de Cartas",
    "url": "https://www.amazon.com.br/dp/B0H3Q97V12?tag=tcgpricehunter-20",
-   "price": 11.89,
+   "price": 13.99,
    "seller": "Amazon.com.br",
    "fulfilledBy": "amazon",
    "stockNote": null,
-   "capturedAt": "2026-11-27T18:25:00Z",
+   "capturedAt": "2026-12-03T00:49:40Z",
    "shortUrl": "https://link.amazon/B085YaR86"
   },
   {
@@ -851,7 +851,7 @@
    "seller": "Flower Cases",
    "fulfilledBy": "amazon",
    "stockNote": null,
-   "capturedAt": "2026-11-27T18:24:53Z",
+   "capturedAt": "2026-12-03T00:49:35Z",
    "shortUrl": "https://link.amazon/B00YVFg96"
   },
   {
@@ -863,7 +863,7 @@
    "seller": "Amazon.com.br",
    "fulfilledBy": "amazon",
    "stockNote": null,
-   "capturedAt": "2026-11-26T21:03:00Z",
+   "capturedAt": "2026-12-03T00:49:35Z",
    "shortUrl": "https://link.amazon/B0fRkgy43"
   },
   {
@@ -931,11 +931,11 @@
    "asin": "B0H8SW6YZ8",
    "title": "Pokémon - Jogo de cartas colecionáveis: Mini caixa de lata 30 anos: Lapras (dia)",
    "url": "https://www.amazon.com.br/dp/B0H8SW6YZ8?tag=tcgpricehunter-20",
-   "price": 251.74,
+   "price": 129.9,
    "seller": "Domaingames",
    "fulfilledBy": "seller",
    "stockNote": null,
-   "capturedAt": "2026-11-27T14:11:07Z",
+   "capturedAt": "2026-12-03T00:49:42Z",
    "shortUrl": "https://link.amazon/B0fUrR3ta"
   },
   {
@@ -993,11 +993,11 @@
    "asin": "B0HK1B2HMW",
    "title": "Pokémon TCG: Mega Evolution - Reinado Delta - Sleeved Booster - Português",
    "url": "https://www.amazon.com.br/dp/B0HK1B2HMW?tag=tcgpricehunter-20",
-   "price": 10.19,
+   "price": 11.99,
    "seller": "Amazon.com.br",
    "fulfilledBy": "amazon",
    "stockNote": null,
-   "capturedAt": "2026-11-27T18:25:00Z",
+   "capturedAt": "2026-12-03T00:49:42Z",
    "shortUrl": "https://link.amazon/B0e3TLiFY"
   },
   {
@@ -1078,11 +1078,11 @@
    "asin": "B0HMDDZ7BN",
    "title": "Pokémon Celebração de 30 anos – Baralho de Batalha Umbreon ex",
    "url": "https://www.amazon.com.br/dp/B0HMDDZ7BN?tag=tcgpricehunter-20",
-   "price": 141,
+   "price": 147.89,
    "seller": "lojailusoe",
    "fulfilledBy": "amazon",
    "stockNote": null,
-   "capturedAt": "2026-11-27T18:25:00Z",
+   "capturedAt": "2026-12-03T00:49:42Z",
    "shortUrl": "https://link.amazon/B02mrIndw"
   },
   {
@@ -1090,11 +1090,11 @@
    "asin": "B0HMDJB39F",
    "title": "Pokémon Celebração de 30 anos – Baralho de Batalha Espeon ex",
    "url": "https://www.amazon.com.br/dp/B0HMDJB39F?tag=tcgpricehunter-20",
-   "price": 149.99,
+   "price": 138.6,
    "seller": "REINO ENCANTADO DA CRIANÇA",
    "fulfilledBy": "amazon",
    "stockNote": null,
-   "capturedAt": "2026-11-27T18:25:00Z",
+   "capturedAt": "2026-12-03T00:49:42Z",
    "shortUrl": "https://link.amazon/B0a3IfZTH"
   },
   {
@@ -1106,7 +1106,7 @@
    "seller": "WTS Store Ltda",
    "fulfilledBy": "amazon",
    "stockNote": null,
-   "capturedAt": "2026-11-27T18:24:55Z",
+   "capturedAt": "2026-12-03T00:49:36Z",
    "shortUrl": "https://link.amazon/B02dyeX4f"
   },
   {
