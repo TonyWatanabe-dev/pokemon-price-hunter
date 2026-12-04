@@ -48,7 +48,7 @@ await t('4. credenciais: token do Claude só no passo do Claude e na checagem; t
   assert.match(code, /allowed_bots:\s*claude\b/, 'permite apenas o bot Claude que cria PRs; humanos continuam no fluxo normal');
   assert.doesNotMatch(code, /allowed_bots:\s*['\"]?\*/, 'wildcard de bots proibido');
   assert.doesNotMatch(code, /DATABASE_URL|VERCEL|show_full_output:\s*true|allowed_non_write_users/);
-  assert.match(code, /uses: anthropics\/claude-code-action@acfe7992852970efb4fee683d63d628e3e52df67 # v1\.0\.286/, 'mesmo SHA do worker');
+  assert.match(code, /uses: anthropics\/claude-code-action@4411a9e9b0283becf4b924f7bce360fd7756c78c # v1\.0\.290/, 'mesmo SHA do worker');
   assert.match(job, /runs-on: ubuntu-24\.04-firewall/);
 });
 
