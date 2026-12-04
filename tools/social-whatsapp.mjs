@@ -25,7 +25,7 @@ import { candidatosCampanha, fotoDoAnuncio, lerCampanha } from '../src/agents/so
 import { planejar, registrar, REGRAS_WHATSAPP } from '../src/agents/social/auto.js';
 import { legendaWhatsApp, cifrarSessao, decifrarSessao, acharGrupo } from '../src/agents/social/whatsapp.js';
 
-const OPCOES = ['--sessao', '--numero', '--state', '--diario', '--titulo', '--card-dir', '--shopee', '--amazon', '--ml'];
+const OPCOES = ['--sessao', '--numero', '--state', '--diario', '--titulo', '--card-dir', '--shopee', '--amazon', '--ml', '--tentativas'];
 export function lerArgs(argv) {
   const o = { modo: argv[0] };
   if (!['parear', 'enviar'].includes(o.modo)) throw new Error('modo deve ser parear|enviar');
@@ -37,6 +37,7 @@ export function lerArgs(argv) {
   }
   if (!o.sessao) throw new Error('--sessao é obrigatório');
   if (o.modo === 'parear' && !/^55\d{10,11}$/.test(o.numero || '')) throw new Error('--numero no formato 55DDDNUMERO');
+  if (o.tentativas != null && !(Number(o.tentativas) > 0)) throw new Error('--tentativas deve ser um número maior que zero');
   if (o.modo === 'enviar') for (const k of ['state', 'diario', 'titulo']) if (!o[k]) throw new Error(`--${k} é obrigatório`);
   return o;
 }
@@ -78,7 +79,9 @@ function filaWhatsApp(state, { now, env = {}, afiliados = {}, leituras = { shope
 
 /** Fila do WhatsApp com o foco em economia (03/11/2026, src/agents/social/economia.js): só blister duplo/triplo/quádruplo
  *  até R$ 100 (SOCIAL_PRECO_MAX) e pelo menos 5% abaixo do sugerido Copag ou da média do mercado (SOCIAL_ECONOMIA_MIN),
- *  com "De X por Y"; outro produto só com 20%+ de desconto e até R$ 250 (SOCIAL_DESCONTO_FORTE, SOCIAL_PRECO_MAX_FORTE).
+ *  com "De X por Y"; lacrado de caixa (booster box, combo, ETB, box/coleção, lata) com 15%+ de desconto e até R$ 700
+ *  (SOCIAL_DESCONTO_LACRADO, SOCIAL_PRECO_MAX_LACRADO, pedido do dono em 04/12/2026); qualquer outro produto só com 20%+
+ *  de desconto e até R$ 250 (SOCIAL_DESCONTO_FORTE, SOCIAL_PRECO_MAX_FORTE).
  *  Na janela da Black Friday (25/11 a 01/12/2026, economia.js) o padrão é R$ 150 / 12% / R$ 400 e depois volta sozinho;
  *  SOCIAL_FOCO_BF=0 desliga a janela.
  *  Só link de afiliado do dono (ML, Shopee, Amazon). Ordem (04/11): Black Friday primeiro, depois maior desconto e maior
@@ -92,7 +95,8 @@ export function candidatosWhatsApp(state, opts = {}) {
   // SOCIAL_* continuam valendo mais que ele e SOCIAL_FOCO_BF=0 volta ao padrão de sempre.
   const p0 = env.SOCIAL_FOCO_BF === '0' ? padroesFoco(0) : padroesFoco(opts.now ?? Date.now());
   const cfg = { produtos, precoMax: num(env.SOCIAL_PRECO_MAX, p0.precoMax), economiaMin: num(env.SOCIAL_ECONOMIA_MIN, p0.economiaMin),
-    descontoForte: num(env.SOCIAL_DESCONTO_FORTE, p0.descontoForte), precoMaxForte: num(env.SOCIAL_PRECO_MAX_FORTE, p0.precoMaxForte) };
+    descontoForte: num(env.SOCIAL_DESCONTO_FORTE, p0.descontoForte), precoMaxForte: num(env.SOCIAL_PRECO_MAX_FORTE, p0.precoMaxForte),
+    descontoLacrado: num(env.SOCIAL_DESCONTO_LACRADO, p0.descontoLacrado), precoMaxLacrado: num(env.SOCIAL_PRECO_MAX_LACRADO, p0.precoMaxLacrado) };
   const fila = ordenarPorEconomia(lista.map((c) => focoEconomia(c, cfg)).filter(Boolean));
   if (env.SOCIAL_CUPONS === '0') return fila;
   return fila.map((c) => comCupom(c, opts.cupons ?? carregarCupons(), opts.now ?? Date.now()));
@@ -173,7 +177,27 @@ export async function main(argv = process.argv.slice(2), env = process.env, io =
   try {
     if (o.modo === 'parear') {
       if (!segredo) { io.error('SOCIAL_WHATSAPP_CHAVE ausente'); return 2; }
-      con = await conectar(dir, { numero: o.numero, timeoutMs: 8 * 60e3, aoCodigo: (c) => io.log(`## Código de pareamento: \`${c}\`\n\nNo celular do número do bot: WhatsApp → Aparelhos conectados → Conectar aparelho → Conectar com número de telefone. Válido por poucos minutos.`) });
+      // O WhatsApp derruba a conexão (408) uns 2 min e meio depois de emitir o código, e aí o job inteiro falhava: na
+      // prática não dava tempo de pegar o código no log e digitar no celular (03/12/2026). Agora o job pede um código
+      // novo a cada expiração, até TENTATIVAS vezes, sem precisar disparar o workflow de novo.
+      const tentativas = Math.max(1, Number(o.tentativas) || 5);
+      for (let i = 1; i <= tentativas; i += 1) {
+        try {
+          con = await conectar(dir, { numero: o.numero, timeoutMs: 4 * 60e3, log: (m) => io.log(m),
+            aoCodigo: (c) => io.log(`## Código de pareamento (${i} de ${tentativas}): \`${c}\`\n\nNo celular do número do bot: WhatsApp → Aparelhos conectados → Conectar aparelho → Conectar com número de telefone. Vale uns 2 minutos; se expirar, este mesmo job emite outro.`) });
+          break;
+        } catch (e) {
+          const expirou = /código 408|tempo esgotado/i.test(String(e?.message));
+          try { await con?.fechar?.(); } catch { /* nem abriu */ }
+          con = null;
+          if (!expirou || i === tentativas) {
+            io.error(expirou ? `os ${tentativas} códigos expiraram sem ser digitados; rode o pareamento de novo com o celular já na tela de "Conectar com número de telefone"` : e.message);
+            return 2;
+          }
+          io.log(`\nO código ${i} expirou sem ser digitado. Pedindo outro…`);
+          await esperar(2000);
+        }
+      }
       await esperar(8000);                                  // deixa a sessão sincronizar as chaves antes de salvar
       const grupos = await con.sock().groupFetchAllParticipating();
       io.log(`\n**Conectado.** Grupos visíveis: ${Object.values(grupos).map((g) => `"${g.subject}"`).join(', ') || '(nenhum)'}`);
