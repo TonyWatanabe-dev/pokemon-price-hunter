@@ -82,8 +82,21 @@ As páginas do Programa de Afiliados e Criadores responderam 403 para leitura au
 
 - Não há garantia de comissão. Ela depende das regras do ML (anúncio elegível, janela, compra não cancelada) e de o link do mapa ter sido gerado pela conta do dono para aquele anúncio.
 - O destino do link curto não é verificado em tempo real, porque o site não faz rede para o ML.
-- As pistas (Telegram) e o arquivo `tools/page.template.html` (que diverge do `index.html`, issue #98) não usam o resolvedor. Os links deles continuam sendo a URL original.
+- O arquivo `tools/page.template.html` (que diverge do `index.html`, issue #98) não usa o resolvedor. Os links dele continuam sendo a URL original.
+- As pistas têm caminho próprio: `src/pistas-destino.js` (`PISTAS_DESTINO=0` desliga, `PISTAS_DESTINO_MAX` limita por rodada) segue o link curto do post só até descobrir o anúncio e guarda `{ loja, id, url }` sem nenhum parâmetro; o site troca pelo link do dono quando existe no mapa. O link de afiliado de quem postou nunca é publicado.
 - Se a config ainda não carregou (ou falhou), os botões usam a URL original. Quando ela chega com anúncios, a tela é redesenhada uma vez.
+
+## Fila de leitura manual das pistas
+
+Com a API do ML barrada, a pista do ML não pode ser conferida (`src/pistas-ofertas.js`) e fica como "PISTA (NÃO VERIFICADA)", fora do site e do ranking. Para transformar essas pistas em oferta com dado lido por nós e link do dono:
+
+```
+node tools/pistas-fila-leitura.mjs --canal anjostcg --loja mercadolivre
+```
+
+A ferramenta lê a prévia pública do canal, identifica o produto no catálogo, resolve o destino de cada link curto (mesma regra de `src/pistas-destino.js`) e devolve a fila de anúncios com preço postado, produto, loja e id do anúncio. É somente leitura: não grava no banco nem na config, e **não lê configuração de afiliados** — esse ponto é só `api/_lib/affiliates.mjs` (`test/affiliate-isolation-tests.js`), então quais anúncios ainda precisam de link se confere no fluxo normal do mapa. A partir da fila, o preço/estoque é lido no navegador e gravado pelo fluxo normal (`config/afiliados/ml-leituras.json` + `tools/captura-importar.mjs`), e os links que faltam são gerados no linkbuilder com a conta `contato.tcgpricehunter`.
+
+Opções: `--canal` (repetível; sem nenhum, usa `config/pistas.json`), `--horas` (padrão: `horasMaximas` da config), `--loja` (`mercadolivre`, `amazon`, `shopee`), `--json`, `--out`.
 
 ## Shopee
 
