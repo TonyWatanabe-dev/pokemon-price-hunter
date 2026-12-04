@@ -54,11 +54,14 @@ t('foco: blister unitário e booster avulso entram como os blisters', () => {
   assert.ok(c && c.economia > 0.3);
 });
 
-t('ordem: Black Friday de blister/unitário primeiro, depois Black Friday de outros, depois o resto (blister antes)', () => {
+t('ordem: Black Friday de blister/unitário primeiro; fora da janela, maior desconto na frente revezando categoria', () => {
   const c = (id, bf, eco) => ({ oferta: { productId: id, storeId: 'shopee' }, loja: 'shopee', blackFriday: bf, economia: eco, economiaReais: eco });
+  // Na janela da Black Friday o blister continua passando na frente (13/11/2026), mesmo com menos desconto que o ETB.
+  // Fora dela (04/12/2026, "dá uma variada nas promos"), quem lidera é o maior desconto — o box de 60% antes do
+  // blister de 6% — e a fila reveza as categorias a partir dele.
   const ordem = ordenarPorEconomia([c('me05-etb', true, 0.5), c('me05-blister1', true, 0.1), c('me04-box36', false, 0.6), c('me04-blister3', false, 0.06)])
     .map((x) => x.oferta.productId);
-  assert.deepEqual(ordem, ['me05-blister1', 'me05-etb', 'me04-blister3', 'me04-box36']);
+  assert.deepEqual(ordem, ['me05-blister1', 'me05-etb', 'me04-box36', 'me04-blister3']);
 });
 
 console.log(`✓ Cupom com preço final e foco em blister/unitário no grupo: ${n} grupos de testes passaram`);

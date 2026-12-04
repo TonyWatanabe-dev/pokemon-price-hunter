@@ -82,6 +82,8 @@ function filaWhatsApp(state, { now, env = {}, afiliados = {}, leituras = { shope
  *  com "De X por Y"; lacrado de caixa (booster box, combo, ETB, box/coleção, lata) com 15%+ de desconto e até R$ 700
  *  (SOCIAL_DESCONTO_LACRADO, SOCIAL_PRECO_MAX_LACRADO, pedido do dono em 04/12/2026); qualquer outro produto só com 20%+
  *  de desconto e até R$ 250 (SOCIAL_DESCONTO_FORTE, SOCIAL_PRECO_MAX_FORTE).
+ *  Fora da janela da Black Friday a fila reveza as categorias (blister, lacrado, outros) a partir do maior desconto, para
+ *  o grupo não ver só blister (pedido do dono em 04/12/2026).
  *  Na janela da Black Friday (25/11 a 01/12/2026, economia.js) o padrão é R$ 150 / 12% / R$ 400 e depois volta sozinho;
  *  SOCIAL_FOCO_BF=0 desliga a janela.
  *  Só link de afiliado do dono (ML, Shopee, Amazon). Ordem (04/11): Black Friday primeiro, depois maior desconto e maior
