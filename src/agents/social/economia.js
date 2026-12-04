@@ -73,10 +73,21 @@ export function focoEconomia(c, { produtos, precoMax = PADRAO.precoMax, economia
   const de = `\nDe <b>${esc(reais(r.ref))}</b> (${r.rotulo}) ❌`;
   const eco = `\n💰 Economia de <b>${esc(reais(r.ref - preco))}</b> (${Math.round(economia * 100)}%)`;
   texto = texto.replace(/(\nPor <b>[^\n]*)/, `${de}$1${eco}`);
-  return { ...c, item: { ...c.item, texto }, economia, economiaReais: r.ref - preco };
+  return { ...c, item: { ...c.item, texto }, economia, economiaReais: r.ref - preco, categoria: categoriaDe(pid, produto) };
+}
+
+/** Categoria do candidato, usada só para revezar a fila (ordenarPorEconomia). Não muda quem entra nem o ranking. */
+export function categoriaDe(pid, produto) {
+  if (/-deck-/.test(String(pid ?? ''))) return 'baralho';
+  if (TIPOS_FOCO.test(String(pid ?? ''))) return 'foco';
+  if (ehLacrado(produto)) return 'lacrado';
+  return 'outro';
 }
 
 const lojaDe = (c) => c.loja || c.oferta?.storeId || '';
+// Revezamento da fila: blister/booster avulso, lacrado de caixa, o resto. Baralho não entra no revezamento — ele fica
+// no fim de cada bloco desde 04/11/2026.
+export const ORDEM_CATEGORIAS = Object.freeze(['foco', 'lacrado', 'outro']);
 /** Ordem da fila (04/11/2026: "privilegiando os com mais desconto e melhor valor", nos 3 marketplaces):
  *  Black Friday primeiro; dentro de cada bloco, maior desconto (%) e, no empate, maior economia em reais. Para variar
  *  de loja, a oferta de outra loja passa na frente só se o desconto dela estiver a até `folga` (5 pontos) do melhor:
@@ -93,12 +104,31 @@ export function ordenarPorEconomia(lista, { folga = 0.05 } = {}) {
     }
     return out;
   };
+  const cat = (c) => c.categoria || categoriaDe(c.oferta?.productId, null);
   // 04/11/2026 ("melhor dar preferência para blister, ETBs e etc do que baralho"): baralho de batalha vai para o fim de cada bloco.
-  const baralho = (c) => /-deck-/.test(c.oferta?.productId || '');
-  const bloco = (l) => [...intercala(l.filter((c) => !baralho(c))), ...intercala(l.filter(baralho))];
-  // 13/11/2026 ("tudo que for black friday de blister e unitário tem prioridade de postagem"): dentro de cada bloco
-  // (Black Friday / resto), blister de qualquer tamanho e booster avulso vêm antes dos outros produtos.
-  const foco = (c) => TIPOS_FOCO.test(c.oferta?.productId || '');
-  const parte = (l) => [...bloco(l.filter(foco)), ...bloco(l.filter((c) => !foco(c)))];
-  return [...parte(lista.filter((c) => c.blackFriday)), ...parte(lista.filter((c) => !c.blackFriday))];
+  const bloco = (l) => [...intercala(l.filter((c) => cat(c) !== 'baralho')), ...intercala(l.filter((c) => cat(c) === 'baralho'))];
+  // 13/11/2026 ("tudo que for black friday de blister e unitário tem prioridade de postagem"): na janela da Black Friday
+  // blister e booster avulso vêm antes dos outros produtos.
+  const prioridadeFoco = (l) => [...bloco(l.filter((c) => cat(c) === 'foco')), ...bloco(l.filter((c) => cat(c) !== 'foco'))];
+  // 04/12/2026 ("dá uma variada nas promos lá no zap, não só blister e unitário"): fora da Black Friday a fila reveza as
+  // categorias — blister, lacrado de caixa, outros — em vez de empilhar todo blister na frente. Sai 1 mensagem por
+  // rodada e a fila é remontada a cada rodada, então enquanto blister ocupasse o topo inteiro o grupo só via blister:
+  // a próxima rodada achava outro blister no topo e o lacrado nunca chegava a sair.
+  // A frente da fila continua sendo do maior desconto (04/11/2026): as categorias entram no revezamento ordenadas pela
+  // melhor oferta de cada uma, então o que varia é a categoria da vez, não o critério. Dentro de cada categoria a ordem
+  // é a de sempre (maior desconto, revezando de loja).
+  const revezaCategorias = (l) => {
+    const filas = ORDEM_CATEGORIAS.map((k) => intercala(l.filter((c) => cat(c) === k))).filter((f) => f.length)
+      .sort((a, b) => ordem(a[0], b[0]));
+    const out = [];
+    let i = 0;
+    while (filas.length) {
+      if (i >= filas.length) i = 0;
+      out.push(filas[i].shift());
+      if (!filas[i].length) filas.splice(i, 1); else i += 1;
+    }
+    // Baralho de batalha continua no fim (04/11/2026), fora do revezamento.
+    return [...out, ...intercala(l.filter((c) => cat(c) === 'baralho'))];
+  };
+  return [...prioridadeFoco(lista.filter((c) => c.blackFriday)), ...revezaCategorias(lista.filter((c) => !c.blackFriday))];
 }
