@@ -2,7 +2,10 @@
 // Importa o arquivo do botão "Capturar ofertas" (tools/captura/bookmarklet.js), gerado pelo dono no próprio navegador nas
 // páginas de busca do Mercado Livre, da Shopee e da Amazon (27/11/2026: a API do ML barra a leitura de anúncios de terceiros).
 //
-//   node tools/captura-importar.mjs <captura.json> [--seco]
+//   node tools/captura-importar.mjs <captura.json> [<captura.json> ...] [--seco]
+//
+// Aceita vários arquivos numa chamada e soma o resumo (05/12/2026: antes só o primeiro era lido e os demais eram
+// ignorados em silêncio, então importar as três lojas de uma vez gravava só a primeira e o resumo dizia 0 nas outras).
 //
 // Grava as leituras nas listas manuais que o robô publica por 48 h (api/_lib/affiliates.mjs → ofertasManuaisParceiras):
 //   - Mercado Livre → config/afiliados/ml-ofertas.json   (só anúncio com link do dono no mapa de config/affiliates.json)
@@ -97,16 +100,41 @@ export function selecionar(itens, catalog) {
   return { sel, fora };
 }
 
-async function main() {
-  const [arq, ...flags] = process.argv.slice(2);
-  if (!arq) { console.error('uso: node tools/captura-importar.mjs <captura.json> [--seco]'); process.exit(2); }
-  const seco = flags.includes('--seco');
-  let cap = null; try { cap = JSON.parse(fs.readFileSync(path.resolve(arq), 'utf8')); } catch (e) { console.error('arquivo ilegível:', e.message); process.exit(2); }
-  const itens = Array.isArray(cap?.itens) ? cap.itens : Array.isArray(cap) ? cap : [];
-  const { sel, fora } = selecionar(itens, loadCatalog());
-  const { gravados, semLink, semVendedor } = gravarCaptura(sel, { seco });
-  if (!seco) for (const [loja, l] of Object.entries(semLink)) fs.writeFileSync(path.join(root, 'tools', 'captura', `sem-link-${loja}.txt`), l.join('\n') + (l.length ? '\n' : ''));
-  console.log(JSON.stringify({ lidos: itens.length, selecionados: sel.length, gravados, semLink: Object.fromEntries(Object.entries(semLink).map(([k, v]) => [k, v.length])), semVendedor: { amazon: (semVendedor?.amazon || []).length, shopee: (semVendedor?.shopee || []).length }, fora, seco, diagnostico: cap?.diagnostico ? 'há diagnóstico no arquivo (página sem leitura)' : null }, null, 1));
+/** Separa os caminhos das flags e recusa flag desconhecida (falha fechado, como os outros CLIs do repo). */
+export function lerArgs(argv) {
+  const arquivos = []; let seco = false;
+  for (const a of argv) {
+    if (!a.startsWith('--')) { arquivos.push(a); continue; }
+    if (a === '--seco') { seco = true; continue; }
+    throw new Error(`argumento desconhecido: ${a}`);
+  }
+  if (!arquivos.length) throw new Error('uso: node tools/captura-importar.mjs <captura.json> [<captura.json> ...] [--seco]');
+  return { arquivos, seco };
 }
 
-if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) main();
+export async function main(argv = process.argv.slice(2), { log = (s) => console.log(s) } = {}) {
+  const { arquivos, seco } = lerArgs(argv);
+  const catalog = loadCatalog();
+  const total = { lidos: 0, selecionados: 0, gravados: {}, semLink: {}, semVendedor: { amazon: 0, shopee: 0 }, fora: {}, seco, diagnostico: null, arquivos: [] };
+  const soma = (dest, origem) => { for (const [k, v] of Object.entries(origem || {})) dest[k] = (dest[k] || 0) + (Array.isArray(v) ? v.length : v); };
+  const semLinkTudo = {};
+  for (const arq of arquivos) {
+    let cap = null;
+    try { cap = JSON.parse(fs.readFileSync(path.resolve(arq), 'utf8')); } catch (e) { throw new Error(`arquivo ilegível (${path.basename(arq)}): ${e.message}`); }
+    const itens = Array.isArray(cap?.itens) ? cap.itens : Array.isArray(cap) ? cap : [];
+    const { sel, fora } = selecionar(itens, catalog);
+    const { gravados, semLink, semVendedor } = gravarCaptura(sel, { seco });
+    total.lidos += itens.length; total.selecionados += sel.length;
+    soma(total.gravados, gravados); soma(total.semLink, semLink); soma(total.semVendedor, semVendedor); soma(total.fora, fora);
+    for (const [loja, l] of Object.entries(semLink)) (semLinkTudo[loja] = semLinkTudo[loja] || []).push(...l);
+    if (cap?.diagnostico) total.diagnostico = 'há diagnóstico no arquivo (página sem leitura)';
+    total.arquivos.push({ arquivo: path.basename(arq), loja: cap?.loja ?? null, lidos: itens.length, gravados });
+  }
+  if (!seco) for (const [loja, l] of Object.entries(semLinkTudo)) fs.writeFileSync(path.join(root, 'tools', 'captura', `sem-link-${loja}.txt`), l.join('\n') + (l.length ? '\n' : ''));
+  log(JSON.stringify(total, null, 1));
+  return total;
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  main().catch((e) => { console.error(String(e?.message || e)); process.exitCode = 2; });
+}
