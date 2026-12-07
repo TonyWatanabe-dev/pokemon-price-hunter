@@ -44,7 +44,7 @@ t('candidatosWhatsApp usa a janela pelo now; SOCIAL_EXTERNAS_HORAS manda mais', 
 
 t('o post continua dizendo a hora da leitura', () => {
   const [o] = ofertasExternas({ now: DENTRO, products, offers: [], ml: [leitura(36, DENTRO)], maxHoras: 48 });
-  assert.match(candidatoExterno(o).item.texto, /🕒 Preço lido em \d{2}\/\d{2} às \d{2}:\d{2}/, 'leitura de 36 h vai com a hora no post');
+  assert.match(candidatoExterno(o, { now: DENTRO }).item.texto, /🕒 Preço lido em \d{2}\/\d{2} às \d{2}:\d{2}/, 'leitura de 36 h vai com a hora no post');
 });
 
 

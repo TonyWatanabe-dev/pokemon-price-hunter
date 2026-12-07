@@ -33,13 +33,13 @@ t('só promoção, leitura recente, disponível, um por produto e loja', () => {
 
 t('legenda: preço sem cupom no "Por", linha do cupom da Shopee e hora da leitura', () => {
   const [o] = ofertasExternas({ now: NOW, products, offers, shopee: [sh('1', 'p1', 110, 95)] });
-  const c = candidatoExterno(o); const w = legendaWhatsApp(c.item.texto);
+  const c = candidatoExterno(o, { now: NOW }); const w = legendaWhatsApp(c.item.texto);
   assert.equal(c.afiliado, true); assert.equal(c.foto, 'https://img/p1.jpg');
   assert.match(w, /Por \*R\$ 110,00\* ✅\n\nShopee\nhttps:\/\/s\.shopee\.com\.br\/1/);
   assert.match(w, /🎟️ Com cupom da Shopee: \*R\$ 95,00\* \(o cupom aparece na página\)/);
   assert.match(w, /🕒 Preço lido em 02\/11 às 10:00; pode ter mudado/);
   const [a] = ofertasExternas({ now: NOW, products, offers, amazon: [am('A1', 'p1', 90)] });
-  assert.doesNotMatch(legendaWhatsApp(candidatoExterno(a).item.texto), /cupom/i);
+  assert.doesNotMatch(legendaWhatsApp(candidatoExterno(a, { now: NOW }).item.texto), /cupom/i);
 });
 
 t('lerLeituras: só links curtos de afiliado do dono; arquivos reais carregam', () => {
