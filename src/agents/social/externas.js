@@ -7,8 +7,8 @@
 // O robô não lê Shopee nem Amazon: os preços vêm das leituras manuais com link de afiliado do dono
 // (leituras de Shopee e Amazon carregadas por api/_lib/affiliates.mjs). Por isso, diferente das ofertas do ML
 // (frescor de 30 min), aqui vale:
-//   • só leitura das últimas `maxHoras` (24 h, ou 48 h na janela em que a API do ML está barrada — veja
-//     JANELA_ML_BARRADO abaixo), e o post diz quando o preço foi lido;
+//   • só leitura das últimas `maxHoras` (24 h, ou 72 h na janela em que a API do ML está barrada — veja
+//     JANELA_ML_BARRADO abaixo), e o post diz quando o preço foi lido (acima de 48 h ele diz também há quantos dias);
 //   • só promoção: preço efetivo (com cupom da Shopee, quando houver) até o preço sugerido da Copag (msrp) ou até o
 //     menor preço em estoque do site para o mesmo produto;
 //   • Amazon "Não disponível" fica de fora; um anúncio por produto e loja (o mais barato).
@@ -18,12 +18,23 @@ const H = 3600e3;
 
 // Janela das leituras manuais no grupo (29/11/2026, decisão do dono): enquanto a API do ML está barrada (403
 // PolicyAgent desde 23/11), o preço do ML só chega pela captura manual do dono. Com 24 h o grupo ficava mudo por
-// meio dia a cada captura. Dentro da janela abaixo valem 48 h, que é o mesmo frescor que o site já usa para leitura
-// manual de parceiro (src/parceiros.js). O post continua dizendo a hora da leitura, que é o que protege o leitor.
-// Fora da janela volta sozinho para 24 h; SOCIAL_EXTERNAS_HORAS manda mais que ela, nos dois sentidos.
+// meio dia a cada captura. Fora da janela volta sozinho para 24 h; SOCIAL_EXTERNAS_HORAS manda mais que ela, nos
+// dois sentidos.
+//
+// 07/12/2026, pedido do dono ("as ofertas não podem durar 3 dias?"): de 48 h para 72 h. Antes de mexer, medimos nas
+// capturas do próprio dono quanto o preço do ML muda de fato em três dias (mesmo anúncio nas duas capturas):
+//   • 02/12 → 05/12, 431 anúncios: 81% com o mesmo preço, 15% caíram, 4% subiram (maior alta +38%).
+//   • 27/11 → 02/12, 389 anúncios: 46% iguais, 13% caíram e 41% SUBIRAM (122 deles 5% ou mais, maior alta +67%).
+// Em semana normal envelhecer a leitura um dia a mais custa pouco, e o que muda cai mais do que sobe — o leitor
+// encontra mais barato, não mais caro. A segunda janela é o fim da Black Friday: é em fim de promoção que o preço
+// volta a subir e a leitura velha engana. Daí o preço de postar 3 dias: o aviso da idade fica mais forte acima de
+// 48 h (`avisoLeitura`), e em período de promoção com fim marcado o certo é apertar a janela por
+// SOCIAL_EXTERNAS_HORAS, não confiar nos 72 h.
 export const JANELA_ML_BARRADO = { de: '2026-11-29T00:00:00-03:00', ate: '2026-12-20T23:59:59-03:00' };
 export const HORAS_PADRAO = 24;
-export const HORAS_ML_BARRADO = 48;
+export const HORAS_ML_BARRADO = 72;
+// Acima disso o post diz há quantos dias o preço foi lido, não só a data.
+export const HORAS_AVISO_FORTE = 48;
 
 /** Quantas horas de leitura manual valem no grupo em `now`. */
 export function horasExternas(now = Date.now(), { janela = JANELA_ML_BARRADO } = {}) {
@@ -90,12 +101,21 @@ export function lerLeituras(shopeeJson, amazonJson, mlJson = null) {
 
 const NOME = { shopee: 'Shopee', amazon: 'Amazon', mercadolivre: 'Mercado Livre' };
 
+/** Linha do "lido em": acima de HORAS_AVISO_FORTE diz também há quantos dias, porque 3 dias não se lê numa data. */
+export function avisoLeitura(capturedAt, now = Date.now()) {
+  const t = Date.parse(capturedAt);
+  const horas = Number.isFinite(t) ? (Number(now) - t) / H : null;
+  if (horas == null || horas < HORAS_AVISO_FORTE) return `🕒 Preço lido em ${quando(capturedAt)}; pode ter mudado`;
+  const dias = Math.max(2, Math.floor(horas / 24));
+  return `🕒 Preço lido em ${quando(capturedAt)}, há ${dias} dias; confira na página antes de comprar`;
+}
+
 /** Oferta externa → candidato no formato de candidatos() (item.texto em HTML do Telegram; o WhatsApp converte). */
-export function candidatoExterno(o) {
+export function candidatoExterno(o, { now = Date.now() } = {}) {
   const { texto, parseMode } = montarLegenda({ titulo: o.titulo, atual: o.preco, loja: NOME[o.loja], link: o.link, afiliado: true, produtoId: o.productId });
   const extra = [
     o.precoCupom && o.precoCupom < o.preco ? `🎟️ Com cupom da Shopee: <b>${esc(reais(o.precoCupom))}</b> (o cupom aparece na página)` : null,
-    `🕒 Preço lido em ${quando(o.capturedAt)}; pode ter mudado`,
+    avisoLeitura(o.capturedAt, now),
   ].filter(Boolean).join('\n');
   const t = `${texto}\n\n${extra}`;
   return { item: { ofertaId: o.ofertaId, texto: t, canal: 'whatsapp' }, oferta: { id: o.ofertaId, productId: o.productId, storeId: o.loja, firstSeen: null }, foto: o.image, parseMode, afiliado: true, loja: o.loja, preco: o.preco, ...(o.itemMl ? { itemMl: o.itemMl } : {}) };
