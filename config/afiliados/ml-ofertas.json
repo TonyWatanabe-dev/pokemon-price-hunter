@@ -10,7 +10,7 @@
    "listPrice": 42.99,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:26:44Z"
+   "capturedAt": "2026-12-07T22:15:27Z"
   },
   {
    "productId": "me06-blister3",
@@ -70,7 +70,7 @@
    "listPrice": 13.99,
    "seller": "COPAG por Pokémon",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:25:12Z"
+   "capturedAt": "2026-12-07T22:14:15Z"
   },
   {
    "productId": "me04-blister1",
@@ -130,7 +130,7 @@
    "listPrice": 55.99,
    "seller": "COPAG por Pokémon",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:26:44Z"
+   "capturedAt": "2026-12-07T22:15:27Z"
   },
   {
    "productId": "me04-blister4",
@@ -140,7 +140,7 @@
    "listPrice": null,
    "seller": "COPAG por BOX DA LEITURA",
    "freeShipping": null,
-   "capturedAt": "2026-12-03T01:07:33Z"
+   "capturedAt": "2026-12-07T22:14:37Z"
   },
   {
    "productId": "me04-blister4",
@@ -156,11 +156,11 @@
    "productId": "me05-blister3",
    "item": "MLB7077055152",
    "title": "Blister Triplo Pokémon ME05 Escuridão Absoluta",
-   "price": 28.4,
+   "price": 29.9,
    "listPrice": 42.99,
    "seller": "COPAG por Pokémon",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:26:31Z"
+   "capturedAt": "2026-12-07T22:15:12Z"
   },
   {
    "productId": "me05-blister3",
@@ -200,7 +200,7 @@
    "listPrice": 49.9,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:26:34Z"
+   "capturedAt": "2026-12-07T22:15:12Z"
   },
   {
    "productId": "me06-blister4",
@@ -280,7 +280,7 @@
    "listPrice": 449.99,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:26:44Z"
+   "capturedAt": "2026-12-07T22:15:27Z"
   },
   {
    "productId": "me05-etb",
@@ -296,11 +296,11 @@
    "productId": "me05-etb",
    "item": "MLB4887600939",
    "title": "Pokemon Treinador Avançado Megaevolução Escuridão Absoluta",
-   "price": 423.11,
-   "listPrice": 459.9,
+   "price": 459.9,
+   "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:26:34Z"
+   "capturedAt": "2026-12-07T22:15:15Z"
   },
   {
    "productId": "me05-etb",
@@ -420,7 +420,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:25:29Z"
+   "capturedAt": "2026-12-07T22:14:34Z"
   },
   {
    "productId": "me02_5-blister3",
@@ -460,7 +460,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:26:34Z"
+   "capturedAt": "2026-12-07T22:15:15Z"
   },
   {
    "productId": "me05-blister4",
@@ -496,11 +496,11 @@
    "productId": "me02-blister3",
    "item": "MLB5944702782",
    "title": "Blister Triplo Pokémon Mega Fogo Fantasmagórico Cottonee",
-   "price": 51.65,
+   "price": 48.5,
    "listPrice": 62.99,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-11-27T18:26:14Z"
+   "capturedAt": "2026-12-07T22:14:34Z"
   },
   {
    "productId": "me02-blister3",
@@ -610,7 +610,7 @@
    "listPrice": null,
    "seller": "LA CONCEPT",
    "freeShipping": null,
-   "capturedAt": "2026-12-03T00:42:54Z"
+   "capturedAt": "2026-12-07T22:14:15Z"
   },
   {
    "productId": "me03-blister1",
@@ -640,7 +640,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:26:31Z"
+   "capturedAt": "2026-12-07T22:15:20Z"
   },
   {
    "productId": "me05-booster",
@@ -650,7 +650,7 @@
    "listPrice": 27.15,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:25:12Z"
+   "capturedAt": "2026-12-07T22:14:15Z"
   },
   {
    "productId": "me05-booster",
@@ -670,7 +670,7 @@
    "listPrice": null,
    "seller": "COPAG por Dalo Vendas",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:26:31Z"
+   "capturedAt": "2026-12-07T22:15:15Z"
   },
   {
    "productId": "me03-blister4",
@@ -800,7 +800,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:25:12Z"
+   "capturedAt": "2026-12-07T22:14:15Z"
   },
   {
    "productId": "me06-blister1",
@@ -900,7 +900,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-11-27T18:26:12Z"
+   "capturedAt": "2026-12-07T22:14:30Z"
   },
   {
    "productId": "sv8_5-blister3",
@@ -1050,7 +1050,7 @@
    "listPrice": 13.99,
    "seller": "COPAG por Pokémon",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:26:31Z"
+   "capturedAt": "2026-12-07T22:15:12Z"
   },
   {
    "productId": "me05-blister1",
@@ -1080,7 +1080,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:25:15Z"
+   "capturedAt": "2026-12-07T22:15:15Z"
   },
   {
    "productId": "me05-blister1",
@@ -1090,7 +1090,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:25:12Z"
+   "capturedAt": "2026-12-07T22:14:20Z"
   },
   {
    "productId": "me06-booster",
@@ -1150,7 +1150,7 @@
    "listPrice": null,
    "seller": "COPAG por Dalo Vendas",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:25:15Z"
+   "capturedAt": "2026-12-07T22:14:20Z"
   },
   {
    "productId": "me03-booster",
@@ -1170,7 +1170,7 @@
    "listPrice": null,
    "seller": "Dalo Vendas",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:25:15Z"
+   "capturedAt": "2026-12-07T22:14:15Z"
   },
   {
    "productId": "me03-booster",
@@ -1200,7 +1200,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-11-27T18:25:14Z"
+   "capturedAt": "2026-12-07T22:14:20Z"
   },
   {
    "productId": "me02-blister1",
@@ -1220,7 +1220,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:25:12Z"
+   "capturedAt": "2026-12-07T22:14:20Z"
   },
   {
    "productId": "me02-blister1",
@@ -1250,7 +1250,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:25:15Z"
+   "capturedAt": "2026-12-07T22:14:20Z"
   },
   {
    "productId": "me04-blister3",
@@ -1320,7 +1320,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-11-27T14:51:46Z"
+   "capturedAt": "2026-12-07T22:14:34Z"
   },
   {
    "productId": "me01-blister3",
@@ -1396,11 +1396,11 @@
    "productId": "sv3-blister1",
    "item": "MLB7739781524",
    "title": "Blister Unitário Pokémon Obsidiana Em Chamas Ev3 33487 Copag",
-   "price": 70.94,
-   "listPrice": null,
+   "price": 67.39,
+   "listPrice": 70.94,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-03T00:41:33Z"
+   "capturedAt": "2026-12-07T22:14:20Z"
   },
   {
    "productId": "sv3-blister1",
@@ -1410,7 +1410,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:25:12Z"
+   "capturedAt": "2026-12-07T22:14:15Z"
   },
   {
    "productId": "me02-blister4",
@@ -1500,7 +1500,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-03T01:05:35Z"
+   "capturedAt": "2026-12-07T22:14:20Z"
   },
   {
    "productId": "sv9-blister3",
@@ -1566,11 +1566,11 @@
    "productId": "sv10-blister4",
    "item": "MLB8012130754",
    "title": "Pokemon Blister Quádruplo Zarude Rivais Predestinados Pokémon Português Br",
-   "price": 129.99,
+   "price": 129.53,
    "listPrice": 149.8,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-11-27T18:26:16Z"
+   "capturedAt": "2026-12-07T22:14:41Z"
   },
   {
    "productId": "sv10-blister4",
@@ -1770,7 +1770,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:25:26Z"
+   "capturedAt": "2026-12-07T22:14:27Z"
   },
   {
    "productId": "sv10-blister3",
@@ -2160,7 +2160,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:25:19Z"
+   "capturedAt": "2026-12-07T22:14:24Z"
   },
   {
    "productId": "sv2-blister4",
@@ -2260,7 +2260,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:25:12Z"
+   "capturedAt": "2026-12-07T22:14:20Z"
   },
   {
    "productId": "sv2-blister3",
@@ -2290,7 +2290,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:26:48Z"
+   "capturedAt": "2026-12-07T22:15:27Z"
   },
   {
    "productId": "c30-etb-en",
@@ -2316,11 +2316,11 @@
    "productId": "me03-etb",
    "item": "MLB6797637036",
    "title": "Elite Trainer Box Pokémon Equilíbrio Perfeito",
-   "price": 390.91,
-   "listPrice": 459.9,
+   "price": 459.9,
+   "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-11-27T18:26:20Z"
+   "capturedAt": "2026-12-07T22:14:57Z"
   },
   {
    "productId": "me03-etb",
@@ -2356,11 +2356,11 @@
    "productId": "me03-etb",
    "item": "MLB6871591370",
    "title": "Box Treinador Avançado Equilíbrio Perfeito Pokémon Tcg Copag",
-   "price": 436.9,
-   "listPrice": 459.9,
+   "price": 459.9,
+   "listPrice": null,
    "seller": "COPAG por Dalo Vendas",
    "freeShipping": null,
-   "capturedAt": "2026-11-27T18:26:18Z"
+   "capturedAt": "2026-12-07T22:14:51Z"
   },
   {
    "productId": "me03-etb-en",
@@ -2380,7 +2380,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-03T01:08:53Z"
+   "capturedAt": "2026-12-07T22:15:27Z"
   },
   {
    "productId": "me05-etb-en",
@@ -2726,21 +2726,21 @@
    "productId": "me04-combo18",
    "item": "MLB7512461874",
    "title": "Combo Booster Pokémon Caos Ascendente Pt - 18 Boosters",
-   "price": 239.31,
-   "listPrice": 265.9,
+   "price": 265.9,
+   "listPrice": null,
    "seller": null,
    "freeShipping": null,
-   "capturedAt": "2026-11-27T18:26:17Z"
+   "capturedAt": "2026-12-07T22:14:47Z"
   },
   {
    "productId": "me04-combo18",
    "item": "MLB4941455529",
    "title": "Combo 18 Boosters Caos Ascendente Copag Pokémon Tcg Original",
-   "price": 242.19,
-   "listPrice": 265.99,
+   "price": 256.48,
+   "listPrice": 269.98,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:26:48Z"
+   "capturedAt": "2026-12-07T22:14:44Z"
   },
   {
    "productId": "c30-colecao_ex-sylveon",
@@ -2870,7 +2870,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:26:31Z"
+   "capturedAt": "2026-12-07T22:15:15Z"
   },
   {
    "productId": "me04-combo",
@@ -3020,7 +3020,7 @@
    "listPrice": 549.9,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-03T01:08:53Z"
+   "capturedAt": "2026-12-07T22:15:15Z"
   },
   {
    "productId": "c30-colecao_ex-greninja-en",
@@ -3110,7 +3110,7 @@
    "listPrice": 499.9,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-03T01:08:50Z"
+   "capturedAt": "2026-12-07T22:15:52Z"
   },
   {
    "productId": "me04-box36",
@@ -3140,7 +3140,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:25:12Z"
+   "capturedAt": "2026-12-07T22:14:15Z"
   },
   {
    "productId": "me05-booster",
@@ -3200,7 +3200,7 @@
    "listPrice": 19.49,
    "seller": "COPAG por D Divertidus Brinquedos",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:25:12Z"
+   "capturedAt": "2026-12-07T22:14:20Z"
   },
   {
    "productId": "me06-booster",
@@ -3210,7 +3210,7 @@
    "listPrice": 19.49,
    "seller": "POKÉMON por D Divertidus Brinquedos",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:26:25Z"
+   "capturedAt": "2026-12-07T22:15:04Z"
   },
   {
    "productId": "me03-booster",
@@ -3230,7 +3230,7 @@
    "listPrice": 24.99,
    "seller": null,
    "freeShipping": null,
-   "capturedAt": "2026-11-27T14:50:12Z"
+   "capturedAt": "2026-12-07T22:14:15Z"
   },
   {
    "productId": "me02-blister1",
@@ -3270,7 +3270,7 @@
    "listPrice": null,
    "seller": "COPAG por BOX DA LEITURA",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:25:36Z"
+   "capturedAt": "2026-12-07T22:14:37Z"
   },
   {
    "productId": "me05-colecao",
@@ -3320,7 +3320,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-03T01:07:19Z"
+   "capturedAt": "2026-12-07T22:14:27Z"
   },
   {
    "productId": "sv5-blister3",
@@ -3500,7 +3500,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:26:28Z"
+   "capturedAt": "2026-12-07T22:15:08Z"
   },
   {
    "productId": "c30-colecao_porta_retrato",
@@ -3570,17 +3570,17 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-03T01:08:50Z"
+   "capturedAt": "2026-12-07T22:15:27Z"
   },
   {
    "productId": "sv10_5w-combo",
    "item": "MLB6897274300",
    "title": "Combo De Booster Pokémon Ev10.5 Fogo Branco - Copag Combo Booster - Fogo Branco Português",
-   "price": 663.32,
-   "listPrice": 721,
+   "price": 721,
+   "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-11-27T14:55:04Z"
+   "capturedAt": "2026-12-07T22:14:47Z"
   },
   {
    "productId": "me05-combo",
@@ -3620,7 +3620,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:26:48Z"
+   "capturedAt": "2026-12-07T22:15:52Z"
   },
   {
    "productId": "me05-combo10",
@@ -3640,7 +3640,7 @@
    "listPrice": null,
    "seller": null,
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:25:29Z"
+   "capturedAt": "2026-12-07T22:15:08Z"
   },
   {
    "productId": "me04-blister4",
@@ -3670,7 +3670,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:25:39Z"
+   "capturedAt": "2026-12-07T22:15:04Z"
   },
   {
    "productId": "c30-blister3",
@@ -3750,7 +3750,7 @@
    "listPrice": null,
    "seller": null,
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:25:15Z"
+   "capturedAt": "2026-12-07T22:14:20Z"
   },
   {
    "productId": "me06-box36",
@@ -3765,12 +3765,12 @@
   {
    "productId": "me06-box36",
    "item": "MLB7966547970",
-   "title": "Pokémon Caixa De Boosters Reinado Delta C/36",
-   "price": 386.99,
+   "title": "Booster Box Pokémon Tcg Reinado Delta - 36 Pacotes",
+   "price": 360,
    "listPrice": 449.99,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-11-27T14:55:00Z"
+   "capturedAt": "2026-12-07T22:15:27Z"
   },
   {
    "productId": "me06-box36",
@@ -3930,7 +3930,7 @@
    "listPrice": 42.99,
    "seller": "COPAG por Pokémon",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:25:42Z"
+   "capturedAt": "2026-12-07T22:14:44Z"
   },
   {
    "productId": "me04-blister3",
@@ -4570,7 +4570,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:26:28Z"
+   "capturedAt": "2026-12-07T22:15:08Z"
   },
   {
    "productId": "me06-combo18",
@@ -4640,7 +4640,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-03T01:07:27Z"
+   "capturedAt": "2026-12-07T22:14:34Z"
   },
   {
    "productId": "sv4_5-blister3",
@@ -4920,7 +4920,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:26:44Z"
+   "capturedAt": "2026-12-07T22:15:27Z"
   },
   {
    "productId": "me03-box36",
@@ -5116,11 +5116,11 @@
    "productId": "me03-blister1",
    "item": "MLB6982717138",
    "title": "Blister Unitário Pokémon Me03 Equilíbrio Perfeito Português",
-   "price": 22.35,
-   "listPrice": null,
+   "price": 19,
+   "listPrice": 27.15,
    "seller": null,
    "freeShipping": null,
-   "capturedAt": "2026-11-27T18:25:14Z"
+   "capturedAt": "2026-12-07T22:14:15Z"
   },
   {
    "productId": "me03-blister1",
@@ -5140,7 +5140,7 @@
    "listPrice": 31.21,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:26:44Z"
+   "capturedAt": "2026-12-07T22:14:47Z"
   },
   {
    "productId": "me04-box36",
@@ -5170,7 +5170,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:25:33Z"
+   "capturedAt": "2026-12-07T22:14:34Z"
   },
   {
    "productId": "me04-etb",
@@ -5180,7 +5180,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:26:07Z"
+   "capturedAt": "2026-12-07T22:14:54Z"
   },
   {
    "productId": "me04-etb",
@@ -5200,7 +5200,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:25:39Z"
+   "capturedAt": "2026-12-07T22:14:37Z"
   },
   {
    "productId": "me04-blister4",
@@ -5230,7 +5230,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:25:12Z"
+   "capturedAt": "2026-12-07T22:14:20Z"
   },
   {
    "productId": "me04-blister1",
@@ -5240,7 +5240,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:25:12Z"
+   "capturedAt": "2026-12-07T22:14:20Z"
   },
   {
    "productId": "me05-blister4",
@@ -5300,7 +5300,7 @@
    "listPrice": 619.98,
    "seller": "COPAG por Beltaf",
    "freeShipping": null,
-   "capturedAt": "2026-12-03T01:08:04Z"
+   "capturedAt": "2026-12-07T22:15:12Z"
   },
   {
    "productId": "me05-blister3",
@@ -5316,21 +5316,21 @@
    "productId": "me05-blister3",
    "item": "MLB4909283519",
    "title": "Pokémon Blister Triplo Megaevolução Escuridão Absoluta",
-   "price": 35.71,
-   "listPrice": 39.99,
+   "price": 39.99,
+   "listPrice": null,
    "seller": null,
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:26:34Z"
+   "capturedAt": "2026-12-07T22:15:12Z"
   },
   {
    "productId": "me05-blister3",
    "item": "MLB7673917242",
    "title": "Blister Triplo Pokémon Tcg Escuridão Absoluta Slowpoke",
-   "price": 38.19,
+   "price": 38.59,
    "listPrice": 54.9,
    "seller": null,
    "freeShipping": null,
-   "capturedAt": "2026-12-03T01:08:04Z"
+   "capturedAt": "2026-12-07T22:15:12Z"
   },
   {
    "productId": "c30-colecao_poster",
@@ -5350,17 +5350,17 @@
    "listPrice": null,
    "seller": null,
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:26:41Z"
+   "capturedAt": "2026-12-07T22:15:23Z"
   },
   {
    "productId": "c30-colecao_poster",
    "item": "MLB7809849016",
    "title": "Pokémon Tcg Celebração 30 Anos Coleção Com Poster Box",
-   "price": 265.88,
-   "listPrice": 289,
+   "price": 289,
+   "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-11-27T18:26:26Z"
+   "capturedAt": "2026-12-07T22:15:23Z"
   },
   {
    "productId": "c30-blister2",
@@ -5410,7 +5410,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:25:36Z"
+   "capturedAt": "2026-12-07T22:14:41Z"
   },
   {
    "productId": "c30-blister3",
@@ -5480,7 +5480,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:26:10Z"
+   "capturedAt": "2026-12-07T22:14:54Z"
   },
   {
    "productId": "me06-blister3",
@@ -5490,7 +5490,7 @@
    "listPrice": 49,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:26:28Z"
+   "capturedAt": "2026-12-07T22:15:04Z"
   },
   {
    "productId": "me04-desafio",
@@ -5530,7 +5530,7 @@
    "listPrice": null,
    "seller": null,
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:26:21Z"
+   "capturedAt": "2026-12-07T22:14:54Z"
   },
   {
    "productId": "c30-colecao_fichario",
@@ -5560,7 +5560,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:26:25Z"
+   "capturedAt": "2026-12-07T22:15:08Z"
   },
   {
    "productId": "me05-booster",
@@ -5616,11 +5616,11 @@
    "productId": "sv7-colecao_ex-lupo",
    "item": "MLB5496235394",
    "title": "Box Coleção Zacian Do Lupo Ex Pokémon Tcg Coroa Estelar",
-   "price": 299.9,
-   "listPrice": null,
+   "price": 199.9,
+   "listPrice": 299.9,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:26:21Z"
+   "capturedAt": "2026-12-07T22:15:01Z"
   },
   {
    "productId": "sv8_5-combo",
@@ -5690,7 +5690,7 @@
    "listPrice": 27.15,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:26:25Z"
+   "capturedAt": "2026-12-07T22:15:04Z"
   },
   {
    "productId": "me02-blister3",
@@ -5700,7 +5700,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-03T01:07:23Z"
+   "capturedAt": "2026-12-07T22:14:30Z"
   },
   {
    "productId": "me03-etb-en",
@@ -5710,7 +5710,7 @@
    "listPrice": 499.9,
    "seller": null,
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:26:07Z"
+   "capturedAt": "2026-12-07T22:14:54Z"
   },
   {
    "productId": "me03-blister3",
@@ -5730,7 +5730,7 @@
    "listPrice": null,
    "seller": "COPAG por Pokémon",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:26:34Z"
+   "capturedAt": "2026-12-07T22:15:12Z"
   },
   {
    "productId": "me02_5-blister4",
@@ -5780,7 +5780,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-03T01:07:27Z"
+   "capturedAt": "2026-12-07T22:14:34Z"
   },
   {
    "productId": "me04-etb",
@@ -5806,11 +5806,11 @@
    "productId": "me05-combo18",
    "item": "MLB5132968099",
    "title": "Combo Booster Pokémon Escuridão Absoluta Pt - 18 Boosters",
-   "price": 248.31,
-   "listPrice": 275.9,
+   "price": 275.9,
+   "listPrice": null,
    "seller": null,
    "freeShipping": null,
-   "capturedAt": "2026-11-27T18:26:23Z"
+   "capturedAt": "2026-12-07T22:15:15Z"
   },
   {
    "productId": "c30-colecao_poster",
@@ -5920,7 +5920,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:26:25Z"
+   "capturedAt": "2026-12-07T22:14:51Z"
   },
   {
    "productId": "me06-blister3",
@@ -5990,7 +5990,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:26:48Z"
+   "capturedAt": "2026-12-07T22:15:52Z"
   },
   {
    "productId": "me06-combo",
@@ -6030,7 +6030,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:26:31Z"
+   "capturedAt": "2026-12-07T22:15:15Z"
   },
   {
    "productId": "me06-etb",
@@ -6080,7 +6080,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:26:48Z"
+   "capturedAt": "2026-12-07T22:15:27Z"
   },
   {
    "productId": "me06-box36",
@@ -6160,7 +6160,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:26:37Z"
+   "capturedAt": "2026-12-07T22:15:23Z"
   },
   {
    "productId": "c30-colecao_porta_retrato",
@@ -6186,11 +6186,11 @@
    "productId": "c30-colecao_premium",
    "item": "MLB7984957948",
    "title": "Box Pokémon Tcg Coleção Premium Ditto Celebração 30 Anos",
-   "price": 526.99,
+   "price": 516.04,
    "listPrice": 679,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:26:37Z"
+   "capturedAt": "2026-12-07T22:15:23Z"
   },
   {
    "productId": "c30-colecao_premium",
@@ -6260,7 +6260,7 @@
    "listPrice": null,
    "seller": "COPAG por Dalo Vendas",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:25:33Z"
+   "capturedAt": "2026-12-07T22:14:34Z"
   },
   {
    "productId": "c30-colecao_fichario-en",
@@ -6380,7 +6380,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-11-29T10:35:08Z"
+   "capturedAt": "2026-12-07T22:14:51Z"
   },
   {
    "productId": "c30-etb",
@@ -6390,7 +6390,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-03T01:07:44Z"
+   "capturedAt": "2026-12-07T22:14:54Z"
   },
   {
    "productId": "me03-blister4",
@@ -6410,7 +6410,7 @@
    "listPrice": 21.9,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:25:15Z"
+   "capturedAt": "2026-12-07T22:14:20Z"
   },
   {
    "productId": "me04-blister3",
@@ -6450,7 +6450,7 @@
    "listPrice": 619.98,
    "seller": "COPAG por Beltaf",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:26:07Z"
+   "capturedAt": "2026-12-07T22:14:57Z"
   },
   {
    "productId": "me05-blister4",
@@ -6460,7 +6460,7 @@
    "listPrice": 55.99,
    "seller": "COPAG por Pokémon",
    "freeShipping": null,
-   "capturedAt": "2026-12-03T01:08:04Z"
+   "capturedAt": "2026-12-07T22:15:12Z"
   },
   {
    "productId": "me05-blister4",
@@ -6480,7 +6480,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:26:31Z"
+   "capturedAt": "2026-12-07T22:14:54Z"
   },
   {
    "productId": "sv8_5-combo18",
@@ -6490,7 +6490,7 @@
    "listPrice": 629.98,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-03T01:07:41Z"
+   "capturedAt": "2026-12-07T22:14:44Z"
   },
   {
    "productId": "me05-blister3",
@@ -6520,7 +6520,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-03T01:08:37Z"
+   "capturedAt": "2026-12-07T22:15:15Z"
   },
   {
    "productId": "me05-booster",
@@ -6570,7 +6570,7 @@
    "listPrice": null,
    "seller": "COPAG por Ideiaz",
    "freeShipping": null,
-   "capturedAt": "2026-12-03T01:07:47Z"
+   "capturedAt": "2026-12-07T22:14:54Z"
   },
   {
    "productId": "me05-box36",
@@ -6580,7 +6580,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:26:31Z"
+   "capturedAt": "2026-12-07T22:15:52Z"
   },
   {
    "productId": "me05-desafio",
@@ -6610,7 +6610,7 @@
    "listPrice": 159.9,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:25:19Z"
+   "capturedAt": "2026-12-07T22:14:24Z"
   },
   {
    "productId": "me06-etb-en",
@@ -6636,11 +6636,11 @@
    "productId": "me06-blister3",
    "item": "MLB5522144301",
    "title": "Blister Triplo Spritzee Reinado Delta - Pokémon Copag",
-   "price": 41.3,
+   "price": 38.16,
    "listPrice": 44.9,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:26:28Z"
+   "capturedAt": "2026-12-07T22:14:30Z"
   },
   {
    "productId": "me06-blister3",
@@ -6670,7 +6670,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-03T01:08:50Z"
+   "capturedAt": "2026-12-07T22:15:08Z"
   },
   {
    "productId": "me06-etb",
@@ -6776,11 +6776,11 @@
    "productId": "me03-etb",
    "item": "MLB7641355124",
    "title": "Etb Box Treinador Avançado Equilíbrio Perfeito Pokémon Tcg",
-   "price": 399,
-   "listPrice": null,
+   "price": 358.39,
+   "listPrice": 399,
    "seller": null,
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:26:10Z"
+   "capturedAt": "2026-12-07T22:14:54Z"
   },
   {
    "productId": "me05-blister4",
@@ -6796,11 +6796,11 @@
    "productId": "me05-etb",
    "item": "MLB7640776150",
    "title": "Cartas Pokémon Coleção Escuridão Absoluta Treinador Avançado 121 Cards Copag",
-   "price": 370.76,
-   "listPrice": 403,
+   "price": 387.03,
+   "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:26:31Z"
+   "capturedAt": "2026-12-07T22:15:12Z"
   },
   {
    "productId": "me02-blister3",
@@ -6810,7 +6810,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:25:42Z"
+   "capturedAt": "2026-12-07T22:14:30Z"
   },
   {
    "productId": "me03-blister3",
@@ -6820,27 +6820,27 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:25:29Z"
+   "capturedAt": "2026-12-07T22:14:34Z"
   },
   {
    "productId": "me02-blister4",
    "item": "MLB5156608983",
    "title": "Blister Quadruplo Fogo Fantasmagórico Pokémon Tcg Sneasel Português",
-   "price": 65.9,
+   "price": 62.8,
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-03T01:07:30Z"
+   "capturedAt": "2026-12-07T22:14:41Z"
   },
   {
    "productId": "c30-blister3",
    "item": "MLB5288313349",
    "title": "Pokémon Celebração De 30 Anos Blister Triplo Adesivo Lucario",
-   "price": 149,
+   "price": 139,
    "listPrice": null,
    "seller": null,
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:25:33Z"
+   "capturedAt": "2026-12-07T22:14:34Z"
   },
   {
    "productId": "c30-blister3",
@@ -6886,11 +6886,11 @@
    "productId": "c30-blister2",
    "item": "MLB5628533871",
    "title": "Blister Duplo Com Moeda Celebração 30 Anos Pokémon Tcg Pt",
-   "price": 112.9,
+   "price": 120,
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-03T00:42:18Z"
+   "capturedAt": "2026-12-07T22:14:24Z"
   },
   {
    "productId": "c30-blister2",
@@ -6930,7 +6930,7 @@
    "listPrice": 629.98,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-03T01:07:37Z"
+   "capturedAt": "2026-12-07T22:15:27Z"
   },
   {
    "productId": "me06-etb-en",
@@ -6940,7 +6940,7 @@
    "listPrice": null,
    "seller": null,
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:26:28Z"
+   "capturedAt": "2026-12-07T22:15:04Z"
   },
   {
    "productId": "c30-colecao_poster",
@@ -6960,7 +6960,7 @@
    "listPrice": null,
    "seller": null,
    "freeShipping": null,
-   "capturedAt": "2026-12-03T01:08:50Z"
+   "capturedAt": "2026-12-07T22:15:27Z"
   },
   {
    "productId": "c30-colecao_poster",
@@ -7006,11 +7006,11 @@
    "productId": "me06-combo",
    "item": "MLB8014810440",
    "title": "Pokemon Tcg Combo De Pacotes Booster Reinado Delta Original",
-   "price": 242.4,
+   "price": 237.48,
    "listPrice": 399.9,
    "seller": "MUNDO TOY",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:26:28Z"
+   "capturedAt": "2026-12-07T22:15:04Z"
   },
   {
    "productId": "me06-etb",
@@ -7036,11 +7036,11 @@
    "productId": "me06-combo18",
    "item": "MLB7980711144",
    "title": "Combo Booster Pokémon Reinado Delta 18 Pacotes Me06 Copag",
-   "price": 251.37,
+   "price": 255.89,
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:26:48Z"
+   "capturedAt": "2026-12-07T22:15:04Z"
   },
   {
    "productId": "me06-box36",
@@ -7060,7 +7060,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:26:48Z"
+   "capturedAt": "2026-12-07T22:15:52Z"
   },
   {
    "productId": "c30-etb-en",
@@ -7096,21 +7096,21 @@
    "productId": "c30-colecao_miniatura",
    "item": "MLB8061619080",
    "title": "Pokémon Celebração De 30 Anos - Box Coleção Miniatura Mew",
-   "price": 420,
+   "price": 450,
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-03T01:08:45Z"
+   "capturedAt": "2026-12-07T22:15:23Z"
   },
   {
    "productId": "c30-colecao_miniatura",
    "item": "MLB8066464926",
    "title": "Pokémon Celebração De 30 Anos - Box Coleção Miniatura Mewtwo",
-   "price": 440,
+   "price": 450,
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-03T01:08:45Z"
+   "capturedAt": "2026-12-07T22:15:23Z"
   },
   {
    "productId": "c30-colecao_miniatura",
@@ -7220,7 +7220,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:26:10Z"
+   "capturedAt": "2026-12-07T22:14:54Z"
   },
   {
    "productId": "me04-blister4",
@@ -7230,7 +7230,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:25:39Z"
+   "capturedAt": "2026-12-07T22:14:41Z"
   },
   {
    "productId": "me04-blister4",
@@ -7246,11 +7246,11 @@
    "productId": "me04-blister1",
    "item": "MLB7921392476",
    "title": "Blister Unitário Pokémon Me04 Caos Ascendente",
-   "price": 16.99,
+   "price": 17.9,
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:25:15Z"
+   "capturedAt": "2026-12-07T22:14:20Z"
   },
   {
    "productId": "me04-blister1",
@@ -7260,7 +7260,7 @@
    "listPrice": 27.15,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:26:37Z"
+   "capturedAt": "2026-12-07T22:15:20Z"
   },
   {
    "productId": "me03-etb",
@@ -7280,7 +7280,7 @@
    "listPrice": 65.9,
    "seller": null,
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:26:34Z"
+   "capturedAt": "2026-12-07T22:15:15Z"
   },
   {
    "productId": "me05-blister3",
@@ -7290,7 +7290,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:26:34Z"
+   "capturedAt": "2026-12-07T22:15:15Z"
   },
   {
    "productId": "me05-blister1",
@@ -7310,7 +7310,7 @@
    "listPrice": 31,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:26:31Z"
+   "capturedAt": "2026-12-07T22:15:15Z"
   },
   {
    "productId": "me02_5-blister3",
@@ -7366,11 +7366,11 @@
    "productId": "me06-blister4",
    "item": "MLB5516241267",
    "title": "Blister Quádruplo Reinado Delta Pokémon Tcg - Seel",
-   "price": 56.9,
+   "price": 46.19,
    "listPrice": 67,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:26:25Z"
+   "capturedAt": "2026-12-07T22:15:04Z"
   },
   {
    "productId": "sv9-blister3",
@@ -7396,11 +7396,11 @@
    "productId": "me06-combo18",
    "item": "MLB7973986852",
    "title": "Combo Booster Pokémon Reinado Delta 18 Pacotes Me06 Copag",
-   "price": 217.59,
+   "price": 203.81,
    "listPrice": 250.99,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:26:48Z"
+   "capturedAt": "2026-12-07T22:15:27Z"
   },
   {
    "productId": "me06-box36",
@@ -7410,27 +7410,27 @@
    "listPrice": 599.9,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:26:48Z"
+   "capturedAt": "2026-12-07T22:15:27Z"
   },
   {
    "productId": "me06-etb",
    "item": "MLB5541555439",
    "title": "Pokémon Tcg Box Treinador Avançado Reinado Delta Copag",
-   "price": 379.05,
+   "price": 399,
    "listPrice": 650,
    "seller": null,
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:26:10Z"
+   "capturedAt": "2026-12-07T22:14:54Z"
   },
   {
    "productId": "me06-etb",
    "item": "MLB5566926343",
    "title": "Box Pokemon Treinador Avançado Reinado Delta Copag Português",
-   "price": 399.9,
+   "price": 409.9,
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:26:44Z"
+   "capturedAt": "2026-12-07T22:15:27Z"
   },
   {
    "productId": "me06-combo",
@@ -7450,7 +7450,7 @@
    "listPrice": 450.99,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-05T13:26:06Z"
+   "capturedAt": "2026-12-07T22:15:23Z"
   },
   {
    "productId": "me02-blister3",
@@ -7491,7 +7491,127 @@
    "seller": "COPAG",
    "freeShipping": null,
    "capturedAt": "2026-12-05T13:26:41Z"
+  },
+  {
+   "productId": "me03-blister1",
+   "item": "MLB6971774396",
+   "title": "Pokémon Blister Unitario Tcg Me03 Equilibrio Perfeito Copag",
+   "price": 27.9,
+   "listPrice": null,
+   "seller": "COPAG",
+   "freeShipping": null,
+   "capturedAt": "2026-12-07T22:14:20Z"
+  },
+  {
+   "productId": "me04-blister4",
+   "item": "MLB7029091634",
+   "title": "Blister Quadruplo Pokémon Megaevolução Caos Ascendente Origi",
+   "price": 53.1,
+   "listPrice": 59.9,
+   "seller": "COPAG",
+   "freeShipping": null,
+   "capturedAt": "2026-12-07T22:14:41Z"
+  },
+  {
+   "productId": "sv8_5-blister4",
+   "item": "MLB4899012853",
+   "title": "Copag Pokemon Blister Quadruplo Ev 8.5 Evoluções Prismáticas Idioma Português Jolteon",
+   "price": 154.9,
+   "listPrice": null,
+   "seller": "COPAG",
+   "freeShipping": null,
+   "capturedAt": "2026-12-07T22:14:37Z"
+  },
+  {
+   "productId": "me03-blister3",
+   "item": "MLB5133009059",
+   "title": "Blister Triplo Pokémon Equilíbrio Perfeito Pt - 3 Boosters",
+   "price": 48.9,
+   "listPrice": null,
+   "seller": null,
+   "freeShipping": null,
+   "capturedAt": "2026-12-07T22:14:30Z"
+  },
+  {
+   "productId": "c30-colecao_ex-sylveon",
+   "item": "MLB5321483243",
+   "title": "Pokémon Tcg Celebração De 30 Anos Box Sylveon Ex Greninja Ex",
+   "price": 269.1,
+   "listPrice": 299,
+   "seller": null,
+   "freeShipping": null,
+   "capturedAt": "2026-12-07T22:15:23Z"
+  },
+  {
+   "productId": "sv8_5-blister3",
+   "item": "MLB5447351049",
+   "title": "Pokémon Tcg Blister Triplo Evoluções Prismaticas Leafeon",
+   "price": 142.9,
+   "listPrice": null,
+   "seller": "COPAG",
+   "freeShipping": null,
+   "capturedAt": "2026-12-07T22:14:44Z"
+  },
+  {
+   "productId": "me06-etb",
+   "item": "MLB5511420847",
+   "title": "Box Pokemon Treinador Avançado Reinado Delta Copag Português",
+   "price": 427.9,
+   "listPrice": null,
+   "seller": "COPAG",
+   "freeShipping": null,
+   "capturedAt": "2026-12-07T22:14:54Z"
+  },
+  {
+   "productId": "c30-deck",
+   "item": "MLB5555059905",
+   "title": "Jogo Pokemon 30 Anos Baralho De Batalha Copag 37147 Espeon",
+   "price": 144.9,
+   "listPrice": null,
+   "seller": "COPAG por StarHouse",
+   "freeShipping": null,
+   "capturedAt": "2026-12-07T22:15:23Z"
+  },
+  {
+   "productId": "c30-deck",
+   "item": "MLB7981471428",
+   "title": "Baralho Batalha Pokémon Celebração 30 Anos Umbreon E Espeon",
+   "price": 259,
+   "listPrice": null,
+   "seller": "POKÉMON",
+   "freeShipping": null,
+   "capturedAt": "2026-12-07T22:15:23Z"
+  },
+  {
+   "productId": "c30-deck-espeon",
+   "item": "MLB8010526370",
+   "title": "Deck De Batalha Espeon Ex Pokémon 30 Anos (60 Cartas)",
+   "price": 135.73,
+   "listPrice": 199.9,
+   "seller": "COPAG",
+   "freeShipping": null,
+   "capturedAt": "2026-12-07T22:14:44Z"
+  },
+  {
+   "productId": "me03-box36",
+   "item": "MLB6921439912",
+   "title": "Pokémon Box 36 Booster Equilíbrio Perfeito Mega Zygarde Ex Pokemon Português",
+   "price": 479.98,
+   "listPrice": null,
+   "seller": "POKÉMON",
+   "freeShipping": null,
+   "capturedAt": "2026-12-07T22:15:52Z"
+  },
+  {
+   "productId": "me03-blister4",
+   "item": "MLB7512547698",
+   "title": "Blister Quádruplo Pokémon Equilíbrio Perfeito - 4 Boosters",
+   "price": 61.9,
+   "listPrice": null,
+   "seller": null,
+   "freeShipping": null,
+   "capturedAt": "2026-12-07T22:14:37Z"
   }
  ],
- "updatedAt": "2026-12-05"
+ "updatedAt": "2026-12-07"
 }
