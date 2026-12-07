@@ -70,7 +70,7 @@ function filaWhatsApp(state, { now, env = {}, afiliados = {}, leituras = { shope
   const agoraExt = now ?? Date.now();
   const hEnv = Number(env.SOCIAL_EXTERNAS_HORAS);
   const maxHoras = Number.isFinite(hEnv) && hEnv > 0 ? hEnv : horasExternas(agoraExt);
-  const ext = ofertasExternas({ ...leituras, products: state.products, offers: state.offers, now: agoraExt, maxHoras }).map(candidatoExterno)
+  const ext = ofertasExternas({ ...leituras, products: state.products, offers: state.offers, now: agoraExt, maxHoras }).map((o) => candidatoExterno(o, { now: agoraExt }))
     .filter((c) => !campLoja.has(`${c.loja}|${c.oferta?.productId}`));
   const doRobo = new Set([...naCampanha, ...ml.map((c) => mlListingId(c.oferta?.url))]);
   const mlPlanilha = ext.filter((c) => c.loja === 'mercadolivre' && !doRobo.has(c.itemMl));
