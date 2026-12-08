@@ -93,7 +93,7 @@ await t('8. instruções fixas: seguir CLAUDE.md; sem deploy/produção/workflow
 });
 
 await t('9. ação do Claude fixada por SHA verificado, permission-mode auto e timeout abaixo de 60 min', () => {
-  assert.match(code, /uses: anthropics\/claude-code-action@4411a9e9b0283becf4b924f7bce360fd7756c78c # v1\.0\.290/);
+  assert.match(code, /uses: anthropics\/claude-code-action@8691f69327002595490e21392d8cf8d0308763df # v1\.0\.294/);
   assert.match(code, /--permission-mode auto/);
   const mins = Number(job('tarefa').match(/timeout-minutes: (\d+)/)[1]); assert.ok(mins > 0 && mins < 60, `${mins}`);
   assert.match(job('vaga'), /timeout-minutes: \d+/);
