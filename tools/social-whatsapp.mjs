@@ -98,7 +98,8 @@ export function candidatosWhatsApp(state, opts = {}) {
   const p0 = env.SOCIAL_FOCO_BF === '0' ? padroesFoco(0) : padroesFoco(opts.now ?? Date.now());
   const cfg = { produtos, precoMax: num(env.SOCIAL_PRECO_MAX, p0.precoMax), economiaMin: num(env.SOCIAL_ECONOMIA_MIN, p0.economiaMin),
     descontoForte: num(env.SOCIAL_DESCONTO_FORTE, p0.descontoForte), precoMaxForte: num(env.SOCIAL_PRECO_MAX_FORTE, p0.precoMaxForte),
-    descontoLacrado: num(env.SOCIAL_DESCONTO_LACRADO, p0.descontoLacrado), precoMaxLacrado: num(env.SOCIAL_PRECO_MAX_LACRADO, p0.precoMaxLacrado) };
+    descontoLacrado: num(env.SOCIAL_DESCONTO_LACRADO, p0.descontoLacrado), precoMaxLacrado: num(env.SOCIAL_PRECO_MAX_LACRADO, p0.precoMaxLacrado),
+    desconto30: num(env.SOCIAL_DESCONTO_30, p0.desconto30), precoMax30: num(env.SOCIAL_PRECO_MAX_30, p0.precoMax30) };
   const fila = ordenarPorEconomia(lista.map((c) => focoEconomia(c, cfg)).filter(Boolean));
   if (env.SOCIAL_CUPONS === '0') return fila;
   return fila.map((c) => comCupom(c, opts.cupons ?? carregarCupons(), opts.now ?? Date.now()));
