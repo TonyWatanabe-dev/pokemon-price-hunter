@@ -1,6 +1,6 @@
 {
  "program": "shopee",
- "updatedAt": "2026-12-07",
+ "updatedAt": "2026-12-09",
  "regras": "Anúncios da Shopee com link de afiliado do dono (config/afiliados/shopee.json), lidos pelo dono no Chrome. Entram só produtos selados, casados por src/match.js com confiança de 0,8 ou mais, sem anúncio de várias opções e sem vendedor de fora de TCG. price = preço sem cupom (o \"ou R$\" da página); priceCupom = o valor em destaque, que a Shopee mostra com cupom. Não é atualizado automaticamente; o site mostra a data e a hora da leitura. Nunca lido pelo cálculo de preço, ranking ou Opportunity Score.",
  "origem": "Leitura do dono no Chrome em 01/11/2026 (22:01–22:20), 45 anúncios. Relida no Chrome do dono em 02/11/2026 (22:33–22:40), 18 anúncios; 1 esgotado saiu. Lote de 03/11/2026 (23:05, busca \"pokémon blister\" no Portal de Afiliados, páginas 1–5, links com Sub ID tcgpricehunter): 35 anúncios novos e 11 relidos (preço e hora; estoque não relido). Relida no Chrome do dono em 06/11/2026 (07:45–08:03, UTC 10:45–11:03; o arquivo trazia o horário em UTC+8, conferido pela hora do envio): 46 com preço novo, 6 esgotados. Lote do dono de 06/11/2026 10:11–10:22 (BRT): 11 anúncios da lista relidos. Lote do dono de 07/11/2026 (11:00–11:16 BRT, com vendedor): 13 anúncios novos, 52 relidos. Lote de 13/11/2026 (busca do dono no Chrome, Shopee ordenada por mais vendidos, links do Portal de Afiliados com Sub ID tcgpricehunter): 8 anúncios relidos (preço e link); preço exibido na busca (sem cupom), título normalizado com coleção e formato, horário aproximado da leitura. Lote de 18/11/2026 (23:19–23:21 BRT, UTC 19/11 02:19–02:21; busca do Portal de Afiliados por 'pokemon blister', 'blister triplo/quadruplo/duplo pokemon', 'pokemon booster copag' e 'pokemon box copag lacrado', 50 por busca; preço da oferta sem cupom e loja lidos do Portal; anúncios de várias opções e sem estoque ficaram fora): 27 relidos e 82 anúncios novos, 63 links novos do Link personalizado com Sub ID tcgpricehunter. Lote de 20/11/2026 (13:50–13:58 UTC, Portal de Afiliados, busca por packs, blisters unitário a quíntuplo, boosters, combos, ETB, display, 30 anos e coleções; anúncio de uma opção só, com estoque, casado por src/match.js com confiança ≥ 0,8; até 3 mais baratos por produto): 34 relidos e 165 novos; links com Sub ID tcgpricehunter. Lote de 26/11/2026 (20:56 UTC, Portal de Afiliados, buscas por blister unitário/duplo/triplo/quádruplo, booster, box, ETB e coleções; geração em massa com Sub ID tcgpricehunter; casados por src/match.js com confiança ≥ 0,8, anúncio de uma opção só e com estoque na leitura da busca): 27 relidos (preço e hora) e 33 novos; sem vendedor de fora de TCG; 3 anúncios com preço muito acima do padrão do formato ficaram de fora. Lote de 26/11/2026 (20:50–20:59 UTC, horário de cada planilha convertido de Brasília): 4 planilhas do \"Obter Link em Massa\" do Portal de Afiliados exportadas pelo dono (Sub ID tcgpricehunter; os termos de busca não constam nas planilhas), 101 linhas e 96 anúncios únicos (repetido entre planilhas: vale a mais recente); casados por src/match.js com confiança ≥ 0,8, anúncio de uma opção só (filtro pelo título), até 3 mais baratos por produto: 65 relidos (preço, título e hora; preços iguais aos da leitura anterior, links existentes mantidos), 0 novos em ofertas e 0 links novos em shopee.json; 31 ficaram de fora (12 já recusados em 03/11, 7 com confiança do matcher abaixo de 0,8, 5 sem produto no catálogo, 2 de quantidade/várias opções (kit de 2 blisters, 10 blisters, \"Diversos\"), 2 com preço fora do padrão para blister quádruplo, 1 box de 36 cartas confundido com booster e 1 acima do limite de 3 por produto). A planilha não traz estoque nem número de opções (o filtro de várias opções é pelo título) e o anúncio estava listado no Portal no momento da exportação.",
  "ofertas": [
@@ -14,7 +14,7 @@
    "seller": "Canal 40",
    "selo": "Loja Oficial",
    "stockNote": null,
-   "capturedAt": "2026-12-07T22:15:51Z"
+   "capturedAt": "2026-12-09T23:53:15Z"
   },
   {
    "productId": "me05-blister3",
@@ -62,7 +62,7 @@
    "seller": "Alexandre Miniaturas",
    "selo": null,
    "stockNote": null,
-   "capturedAt": "2026-12-07T22:15:51Z"
+   "capturedAt": "2026-12-09T23:53:15Z"
   },
   {
    "productId": "me05-blister1",
@@ -153,12 +153,12 @@
    "item": "464326997/23499393058",
    "title": "BLISTER QUÁDRUPLO CHIKORITA MEGAEVOLUÇÃO EQUILÍBRIO PERFEITO ME3 COPAG POKÉMON TCG BOOSTERS CARTAS",
    "url": "https://s.shopee.com.br/6AlrpxZcZ1",
-   "price": 59.99,
-   "priceCupom": 59.39,
+   "price": 57.99,
+   "priceCupom": null,
    "seller": "Canal 40",
    "selo": "Loja Oficial",
    "stockNote": null,
-   "capturedAt": "2026-11-07T14:05:04Z"
+   "capturedAt": "2026-12-09T23:53:18Z"
   },
   {
    "productId": "c30-blister2",
@@ -201,12 +201,12 @@
    "item": "1934646992/58269910181",
    "title": "Coleção Treinador Avançado Pokémon TCG 30 anos",
    "url": "https://s.shopee.com.br/8V9mcFiL0g",
-   "price": 782,
+   "price": 827.91,
    "priceCupom": null,
    "seller": "Castelo dos Mestres",
    "selo": null,
    "stockNote": null,
-   "capturedAt": "2026-12-07T22:16:06Z"
+   "capturedAt": "2026-12-09T23:53:21Z"
   },
   {
    "productId": "me04-blister1",
@@ -477,12 +477,12 @@
    "item": "1275308322/58269627804",
    "title": "TCG Blister Duplo Com Moeda Celebração 30 Anos Pokémon",
    "url": "https://s.shopee.com.br/W7wqksBJM",
-   "price": 129.99,
+   "price": 118.66,
    "priceCupom": null,
    "seller": "FN Games",
    "selo": null,
    "stockNote": null,
-   "capturedAt": "2026-11-19T02:21:00Z"
+   "capturedAt": "2026-12-09T23:53:15Z"
   },
   {
    "productId": "me01-blister4",
@@ -938,7 +938,7 @@
    "seller": "Rodobanca",
    "selo": null,
    "stockNote": null,
-   "capturedAt": "2026-12-05T13:27:03Z"
+   "capturedAt": "2026-12-09T23:53:28Z"
   },
   {
    "productId": "me04-blister3",
@@ -1197,12 +1197,12 @@
    "item": "450761307/58272717381",
    "title": "Blister Quádruplo Pokémon Reinado Delta - 4 Boosters Copag",
    "url": "https://s.shopee.com.br/1LheBMNVU3",
-   "price": 55.9,
+   "price": 49.9,
    "priceCupom": null,
    "seller": "Alexandre Miniaturas",
    "selo": null,
    "stockNote": null,
-   "capturedAt": "2026-11-26T20:59:43Z"
+   "capturedAt": "2026-12-09T23:53:28Z"
   },
   {
    "productId": "me05-blister4",
@@ -2817,12 +2817,12 @@
    "item": "1246508007/58270628010",
    "title": "Box de Cartas Pokémon - Celebração de 30 anos - Coleção com Pôster - Copag",
    "url": "https://s.shopee.com.br/1BvK4yfzp",
-   "price": 194.99,
+   "price": 185.25,
    "priceCupom": null,
    "seller": "Superlegal Brinquedos",
    "selo": "Loja Oficial",
    "stockNote": null,
-   "capturedAt": "2026-11-20T13:55:00Z"
+   "capturedAt": "2026-12-09T23:53:25Z"
   },
   {
    "productId": "me02_5-colecao_ex-mega-lucario",
@@ -2901,12 +2901,12 @@
    "item": "810052424/22399784212",
    "title": "ETB Celebração 30 Anos – Coleção Treinador Avançado Pokémon - Copag",
    "url": "https://s.shopee.com.br/30pi7cvrA2",
-   "price": 799,
+   "price": 735.08,
    "priceCupom": null,
    "seller": "Vortex Loja",
    "selo": null,
    "stockNote": null,
-   "capturedAt": "2026-11-20T13:55:00Z"
+   "capturedAt": "2026-12-09T23:53:21Z"
   },
   {
    "productId": "c30-colecao_miniatura",
@@ -4046,7 +4046,7 @@
    "seller": "Jogo Animal",
    "selo": null,
    "stockNote": null,
-   "capturedAt": "2026-12-07T22:15:54Z"
+   "capturedAt": "2026-12-09T23:53:18Z"
   },
   {
    "productId": "me03-etb",
