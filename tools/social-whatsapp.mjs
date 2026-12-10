@@ -12,10 +12,11 @@
 //      node tools/social-whatsapp.mjs enviar --sessao arq --state state.json --diario diario.json --titulo "..." [--card-dir dir]
 //           [--shopee leitura.json] [--amazon leitura.json] [--ml leitura.json]
 import fs from 'node:fs';
+import { spawnSync } from 'node:child_process';
 import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { candidatos, gerarCard, carregarCupons } from './social-telegram-piloto.mjs';
+import { candidatos, gerarCard, carregarCupons, fotoAcervo } from './social-telegram-piloto.mjs';
 import { linhaCupomComPreco } from '../src/agents/social/cupons.js';
 import { loadAffiliates, mlListingId } from '../api/_lib/affiliates.mjs';
 import { ofertasExternas, candidatoExterno, intercalar, lerLeituras, horasExternas } from '../src/agents/social/externas.js';
@@ -40,6 +41,20 @@ export function lerArgs(argv) {
   if (o.tentativas != null && !(Number(o.tentativas) > 0)) throw new Error('--tentativas deve ser um número maior que zero');
   if (o.modo === 'enviar') for (const k of ['state', 'diario', 'titulo']) if (!o[k]) throw new Error(`--${k} é obrigatório`);
   return o;
+}
+
+/** Último recurso para a imagem do post (09/12/2026: "estão faltando as imagens quando são publicadas nos grupos"): produto na
+ *  lista de recorte ruim (config/social-sem-recorte.json) só tem a foto original da loja, e quando ela não baixa (link
+ *  morto, bloqueio de IP) o post saía só texto. Se o acervo tem a foto revisada do produto (assets/social/produtos), ela
+ *  vira JPEG sobre fundo branco e vai sem card. Devolve Uint8Array ou null; nunca lança. */
+export function fotoAcervoJpeg(productId, saida, { run = spawnSync, dir } = {}) {
+  try {
+    const f = dir === undefined ? fotoAcervo(productId) : fotoAcervo(productId, dir);
+    if (!f) return null;
+    const py = 'import sys\nfrom PIL import Image\nim=Image.open(sys.argv[1]).convert("RGBA")\nbg=Image.new("RGB",im.size,(255,255,255))\nbg.paste(im,mask=im.split()[3])\nbg.thumbnail((1080,1080))\nbg.save(sys.argv[2],"JPEG",quality=90)';
+    const x = run(process.env.SOCIAL_PYTHON || 'python3', ['-c', py, f, saida], { encoding: 'utf8', timeout: 60000 });
+    return x.status === 0 && fs.existsSync(saida) ? new Uint8Array(fs.readFileSync(saida)) : null;
+  } catch { return null; }
 }
 
 /** Fila do WhatsApp (02/11/2026, pedido do dono): só link de afiliado, só promoção, revezando ML → Shopee → Amazon.
@@ -232,6 +247,7 @@ export async function main(argv = process.argv.slice(2), env = process.env, io =
       if (!c.foto && c.itemMl) c.foto = await fotoDoAnuncio(c.itemMl, fetchFn);   // campanha: foto do próprio anúncio
       let img = o.cardDir && c.foto ? await gerarCard(c.foto, path.join(o.cardDir, `wa-card-${i}.jpg`), fetchFn, undefined, c.oferta?.productId, undefined, { tema: c.tema }) : null;
       if (!img && c.foto) { try { const r = await fetchFn(c.foto, { signal: AbortSignal.timeout(15000) }); if (r.ok) img = new Uint8Array(await r.arrayBuffer()); } catch { /* sem foto */ } }
+      if (!img) img = fotoAcervoJpeg(c.oferta?.productId, path.join(o.cardDir || os.tmpdir(), `wa-acervo-${i}.jpg`));
       const caption = legendaWhatsApp(c.item.texto);
       prontos.push({ c, msg: img ? { image: Buffer.from(img), caption } : { text: caption } });
     }
