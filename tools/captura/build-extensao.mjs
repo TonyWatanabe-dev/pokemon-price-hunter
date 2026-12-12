@@ -17,8 +17,8 @@ export const TERMOS = Object.freeze([
   'pokemon tcg box coleção', 'pokemon reinado delta', 'pokemon tcg 30 anos',
 ]);
 
-// UPC (Ultra Premium Collection), incluindo a versão "Dia e Noite": atalhos só da extensão, em todos os marketplaces.
-export const TERMOS_UPC = Object.freeze(['pokemon tcg ultra premium collection', 'pokemon tcg ultra premium collection dia e noite']);
+// UPCs da Celebração de 30 Anos (Box Ultra Premium): Espeon (dia) e Umbreon (noite). Atalhos só da extensão, em todos os marketplaces.
+export const TERMOS_UPC = Object.freeze(['pokemon tcg box ultra premium 30 anos espeon', 'pokemon tcg box ultra premium 30 anos umbreon']);
 const slugML = (t) => t.replace(/ /g, '-');
 
 export function buscasDaExtensao() {

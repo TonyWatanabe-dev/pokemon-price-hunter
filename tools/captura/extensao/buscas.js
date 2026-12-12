@@ -112,24 +112,24 @@ const BUSCAS = {
    "url": "https://lista.mercadolivre.com.br/pokemon-tcg-booster-box_Desde_49_NoIndex_True"
   },
   {
-   "rotulo": "ultra premium collection",
+   "rotulo": "box ultra premium 30 anos espeon",
    "pagina": 1,
-   "url": "https://lista.mercadolivre.com.br/pokemon-tcg-ultra-premium-collection"
+   "url": "https://lista.mercadolivre.com.br/pokemon-tcg-box-ultra-premium-30-anos-espeon"
   },
   {
-   "rotulo": "ultra premium collection",
+   "rotulo": "box ultra premium 30 anos espeon",
    "pagina": 2,
-   "url": "https://lista.mercadolivre.com.br/pokemon-tcg-ultra-premium-collection_Desde_49_NoIndex_True"
+   "url": "https://lista.mercadolivre.com.br/pokemon-tcg-box-ultra-premium-30-anos-espeon_Desde_49_NoIndex_True"
   },
   {
-   "rotulo": "ultra premium collection dia e noite",
+   "rotulo": "box ultra premium 30 anos umbreon",
    "pagina": 1,
-   "url": "https://lista.mercadolivre.com.br/pokemon-tcg-ultra-premium-collection-dia-e-noite"
+   "url": "https://lista.mercadolivre.com.br/pokemon-tcg-box-ultra-premium-30-anos-umbreon"
   },
   {
-   "rotulo": "ultra premium collection dia e noite",
+   "rotulo": "box ultra premium 30 anos umbreon",
    "pagina": 2,
-   "url": "https://lista.mercadolivre.com.br/pokemon-tcg-ultra-premium-collection-dia-e-noite_Desde_49_NoIndex_True"
+   "url": "https://lista.mercadolivre.com.br/pokemon-tcg-box-ultra-premium-30-anos-umbreon_Desde_49_NoIndex_True"
   }
  ],
  "shopee": [
@@ -164,14 +164,14 @@ const BUSCAS = {
    "url": "https://shopee.com.br/search?keyword=pokemon%20tcg%2030%20anos"
   },
   {
-   "rotulo": "ultra premium collection",
+   "rotulo": "box ultra premium 30 anos espeon",
    "pagina": 1,
-   "url": "https://shopee.com.br/search?keyword=pokemon%20tcg%20ultra%20premium%20collection"
+   "url": "https://shopee.com.br/search?keyword=pokemon%20tcg%20box%20ultra%20premium%2030%20anos%20espeon"
   },
   {
-   "rotulo": "ultra premium collection dia e noite",
+   "rotulo": "box ultra premium 30 anos umbreon",
    "pagina": 1,
-   "url": "https://shopee.com.br/search?keyword=pokemon%20tcg%20ultra%20premium%20collection%20dia%20e%20noite"
+   "url": "https://shopee.com.br/search?keyword=pokemon%20tcg%20box%20ultra%20premium%2030%20anos%20umbreon"
   }
  ],
  "amazon": [
@@ -206,14 +206,14 @@ const BUSCAS = {
    "url": "https://www.amazon.com.br/s?k=pokemon+tcg+30+anos"
   },
   {
-   "rotulo": "ultra premium collection",
+   "rotulo": "box ultra premium 30 anos espeon",
    "pagina": 1,
-   "url": "https://www.amazon.com.br/s?k=pokemon+tcg+ultra+premium+collection"
+   "url": "https://www.amazon.com.br/s?k=pokemon+tcg+box+ultra+premium+30+anos+espeon"
   },
   {
-   "rotulo": "ultra premium collection dia e noite",
+   "rotulo": "box ultra premium 30 anos umbreon",
    "pagina": 1,
-   "url": "https://www.amazon.com.br/s?k=pokemon+tcg+ultra+premium+collection+dia+e+noite"
+   "url": "https://www.amazon.com.br/s?k=pokemon+tcg+box+ultra+premium+30+anos+umbreon"
   }
  ]
 };

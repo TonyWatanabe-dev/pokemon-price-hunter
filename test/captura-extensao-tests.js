@@ -116,7 +116,7 @@ for (const f of ['background.js', 'popup.html', 'popup.js', 'popup.css', 'lote.j
 const { gerarArquivos, buscasDaExtensao } = await import('../tools/captura/build-extensao.mjs');
 for (const [nome, conteudo] of Object.entries(gerarArquivos())) assert.equal(norm(fs.readFileSync(path.join(EXT, nome), 'utf8')), norm(conteudo), `extensao/${nome} desatualizado: rode node tools/captura/build-extensao.mjs`);
 const bs = buscasDaExtensao();
-assert.deepEqual([bs.mercadolivre.length, bs.shopee.length, bs.amazon.length], [26, 8, 8], '11 buscas do ML com pág. 2, 6 da Shopee e 6 da Amazon, mais 2 de UPC (incl. Dia e Noite) em cada');
+assert.deepEqual([bs.mercadolivre.length, bs.shopee.length, bs.amazon.length], [26, 8, 8], '11 buscas do ML com pág. 2, 6 da Shopee e 6 da Amazon, mais 2 de UPC (Espeon e Umbreon) em cada');
 assert.ok(bs.mercadolivre.every((b) => b.url.startsWith('https://lista.mercadolivre.com.br/')));
 assert.ok(bs.amazon.every((b) => b.url.startsWith('https://www.amazon.com.br/s?k=')) && bs.shopee.every((b) => b.url.startsWith('https://shopee.com.br/search?keyword=')));
 // buscas feitas (✓ no popup)
