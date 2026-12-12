@@ -4,7 +4,7 @@
 // blister ocupasse o topo inteiro o lacrado nunca saía. Dentro da janela da BF o blister segue com prioridade (13/11) e
 // o baralho segue no fim (04/11). Sem rede e sem banco.
 import assert from 'node:assert/strict';
-import { ordenarPorEconomia, categoriaDe, ORDEM_CATEGORIAS } from '../src/agents/social/economia.js';
+import { ordenarPorEconomia, categoriaDe, ORDEM_CATEGORIAS, formatoDe, focoEconomia } from '../src/agents/social/economia.js';
 
 let n = 0; const t = (nome, fn) => { try { fn(); n++; } catch (e) { e.message = `[${nome}] ${e.message}`; throw e; } };
 const TIPO = { box36: 'booster_box', combo: 'combo', etb: 'etb' };
@@ -26,9 +26,30 @@ t('categoriaDe separa as quatro famílias que a fila usa', () => {
   assert.ok(!ORDEM_CATEGORIAS.includes('baralho'), 'baralho fica fora do revezamento: ele vai para o fim');
 });
 
-t('o grupo não leva dois blisters seguidos quando há lacrado na fila', () => {
-  const fila = cats([c('me05-blister3', 0.3), c('me05-blister1', 0.29), c('me05-blister4', 0.28), c('me04-box36', 0.24), c('me05-combo', 0.19)]);
-  assert.deepEqual(fila, ['foco', 'lacrado', 'foco', 'lacrado', 'foco']);
+t('o grupo varia por formato: nunca o mesmo formato duas vezes seguidas quando há outro na fila (11/12/2026)', () => {
+  const fila = ids([c('me05-blister3', 0.3), c('me04-blister3', 0.29), c('me05-blister1', 0.28), c('me05-blister4', 0.27), c('me04-box36', 0.24), c('me05-combo', 0.19)]);
+  assert.deepEqual(fila, ['me05-blister3', 'me05-blister1', 'me05-blister4', 'me04-box36', 'me04-blister3', 'me05-combo']);
+  const f = ordenarPorEconomia([c('me05-blister3', 0.3), c('me04-blister3', 0.29), c('me05-blister1', 0.28), c('me04-box36', 0.24)]).map((x) => x.formato || formatoDe(x.oferta.productId, { type: TIPO[x.oferta.productId.split('-').at(-1)] || '' }));
+  for (let i = 1; i < f.length; i++) if (f[i] === f[i - 1]) assert.ok(f.slice(i).every((x) => x === f[i]), 'repete formato só quando não há outro');
+});
+
+t('formatoDe: unitário, duplo, triplo, quádruplo, box, 30 Anos e UPC', () => {
+  assert.equal(formatoDe('me05-blister1', {}), 'unitario');
+  assert.equal(formatoDe('me05-booster', {}), 'unitario');
+  assert.equal(formatoDe('c30-blister2', {}), 'duplo');
+  assert.equal(formatoDe('me05-blister3', {}), 'triplo');
+  assert.equal(formatoDe('me05-blister4', {}), 'quadruplo');
+  assert.equal(formatoDe('me04-box36', { type: 'booster_box' }), 'box');
+  assert.equal(formatoDe('c30-etb', { type: 'etb' }), 'trinta');
+  assert.equal(formatoDe('c30-colecao_premium-umbreon', { type: 'colecao_premium' }), 'upc');
+  assert.equal(formatoDe('c30-colecao_premium-en', { type: 'colecao_premium' }), 'trinta', 'importado não é UPC do grupo');
+});
+
+t('UPC entra até R$ 1.500 com 5% de desconto; acima disso não (11/12/2026)', () => {
+  const produtos = new Map([['c30-colecao_premium-umbreon', { type: 'colecao_premium', msrp: 1700 }]]);
+  const cand = (preco) => ({ preco, oferta: { productId: 'c30-colecao_premium-umbreon', price: preco }, item: { texto: `x\nPor <b>R$ ${preco}</b>` } });
+  assert.ok(focoEconomia(cand(1400), { produtos }), 'R$ 1.400 sobre 1.700 passa');
+  assert.equal(focoEconomia(cand(1600), { produtos }), null, 'acima de R$ 1.500 fica de fora');
 });
 
 t('a frente da fila continua sendo do maior desconto', () => {

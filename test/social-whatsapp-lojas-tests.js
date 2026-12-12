@@ -71,8 +71,8 @@ t('fila do WhatsApp: só ML com afiliado e desconto, revezando com Shopee e Amaz
   assert.deepEqual(candidatosWhatsApp(state, { now: NOW, env: { SOCIAL_EXTERNAS: '0', SOCIAL_FOCO: '0' }, afiliados, leituras }).map((c) => c.item.ofertaId), ['m2', 'm4', 'm1']);
 });
 
-t('ritmo: 15 min, afiliada volta em 6 h, teto de 70; workflow a cada 15 min com o kill switch das externas', () => {
-  assert.equal(REGRAS_WHATSAPP.intervaloMin, 15); assert.equal(REGRAS_WHATSAPP.repetirHorasAfiliado, 6); assert.equal(REGRAS_WHATSAPP.maxDia, 70);
+t('ritmo: 15 min, afiliada volta em 24 h (blister e unitário até 2x no dia, 11/12/2026), teto de 70; workflow a cada 15 min com o kill switch das externas', () => {
+  assert.equal(REGRAS_WHATSAPP.intervaloMin, 15); assert.equal(REGRAS_WHATSAPP.repetirHorasAfiliado, 24); assert.equal(REGRAS_WHATSAPP.maxDia, 70);
   const y = fs.readFileSync(new URL('../.github/workflows/social-whatsapp-auto.yml', import.meta.url), 'utf8');
   assert.match(y, /cron: '\*\/15 \* \* \* \*'/); assert.match(y, /--shopee config\/afiliados\/shopee-ofertas\.json --amazon config\/afiliados\/amazon\.json/); assert.match(y, /SOCIAL_EXTERNAS: \$\{\{ vars\.SOCIAL_EXTERNAS \}\}/);
 });

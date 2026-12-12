@@ -8,24 +8,34 @@
 //   5. Madrugada (0h–7h, horário de Brasília): só ofertas novas; o resto fica para o dia.
 // Diário = lista { ofertaId, at (ISO), messageId, afiliado } dos envios feitos; só entra o que a API do canal confirmou.
 // Ele guarda 30 dias, para lembrar o que já saiu uma vez.
+// 11/12/2026 (pedido do dono, todos os grupos): blister de qualquer tipo e unitário podem sair 2 vezes no dia (dois horários,
+// com `blisterGapHoras` entre eles); todo o resto sai no máximo 1 vez por dia e a fila reveza os produtos. Nunca a mesma
+// oferta repetida no mesmo dia, fora esses dois horários dos blisters.
+export const BLISTER_UNITARIO = /-(blister[1-5]|booster)$/;
 export const REGRAS = Object.freeze({ intervaloMin: 5, repetirHoras: 24, repetirHorasAfiliado: 24, afiliadoIntervaloMin: 20, naoAfiliadoUmaVez: true, memoriaDias: 30,
-  novaMin: 60, novasPorRodada: 3, diarioMax: 20000, silencio: [0, 7] });
+  novaMin: 60, novasPorRodada: 3, diarioMax: 20000, silencio: [0, 7], blisterPorDia: 2, blisterGapHoras: 6 });
+const diaBR = (t) => new Date(t).toLocaleDateString('en-CA', { timeZone: 'America/Sao_Paulo' });
 
 const ms = (iso) => { const t = Date.parse(iso); return Number.isFinite(t) ? t : null; };
 
 /** Lista de candidatos (ordem de prioridade) + diário → o que enviar NESTA rodada, na ordem. */
 export function planejar(candidatos, diario, { now = Date.now(), regras = REGRAS } = {}) {
-  const ultimoPorOferta = new Map();
+  const ultimoPorOferta = new Map(); const temposPorOferta = new Map();
   let ultimo = null; let ultimoAfil = null;
   for (const d of Array.isArray(diario) ? diario : []) {
     const t = ms(d?.at); if (t == null || typeof d.ofertaId !== 'string') continue;
     ultimoPorOferta.set(d.ofertaId, Math.max(ultimoPorOferta.get(d.ofertaId) ?? 0, t));
+    temposPorOferta.set(d.ofertaId, [...(temposPorOferta.get(d.ofertaId) ?? []), t]);
     ultimo = Math.max(ultimo ?? 0, t);
     if (d.afiliado === true) ultimoAfil = Math.max(ultimoAfil ?? 0, t);
   }
   const H = 3600e3;
   const livre = (c) => {
     const t = ultimoPorOferta.get(c.item.ofertaId); if (t == null) return true;
+    if (c.afiliado && regras.blisterPorDia && BLISTER_UNITARIO.test(String(c.oferta?.productId ?? ''))) {
+      const hoje = diaBR(now); const hojeN = (temposPorOferta.get(c.item.ofertaId) ?? []).filter((x) => diaBR(x) === hoje).length;
+      return hojeN < regras.blisterPorDia && now - t >= (regras.blisterGapHoras ?? 6) * H;   // 2 horários por dia
+    }
     if (c.afiliado) return now - t >= (regras.repetirHorasAfiliado ?? regras.repetirHoras) * H;
     return regras.naoAfiliadoUmaVez ? false : now - t >= regras.repetirHoras * H;
   };
@@ -65,4 +75,4 @@ export function registrar(diario, envios, { now = Date.now(), regras = REGRAS } 
 // 02/11/2026 (pedido do dono): 15 min entre mensagens, só afiliado e revezando ML/Shopee/Amazon (tools/social-whatsapp.mjs);
 // afiliada pode voltar depois de 6 h para a fila de 68 mensagens/dia (7h–24h) não secar. Teto de 70/24 h mantido.
 export const REGRAS_WHATSAPP = Object.freeze({ ...REGRAS, intervaloMin: 15, intervaloAntesNovas: true, afiliadoIntervaloMin: 15, novasPorRodada: 1, maxDia: 70,
-  naoAfiliadoUmaVez: false, repetirHoras: 6, repetirHorasAfiliado: 6 });
+  naoAfiliadoUmaVez: false, repetirHoras: 24, repetirHorasAfiliado: 24 });
