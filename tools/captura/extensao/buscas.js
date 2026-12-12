@@ -110,6 +110,26 @@ const BUSCAS = {
    "rotulo": "booster box",
    "pagina": 2,
    "url": "https://lista.mercadolivre.com.br/pokemon-tcg-booster-box_Desde_49_NoIndex_True"
+  },
+  {
+   "rotulo": "box ultra premium 30 anos espeon",
+   "pagina": 1,
+   "url": "https://lista.mercadolivre.com.br/pokemon-tcg-box-ultra-premium-30-anos-espeon"
+  },
+  {
+   "rotulo": "box ultra premium 30 anos espeon",
+   "pagina": 2,
+   "url": "https://lista.mercadolivre.com.br/pokemon-tcg-box-ultra-premium-30-anos-espeon_Desde_49_NoIndex_True"
+  },
+  {
+   "rotulo": "box ultra premium 30 anos umbreon",
+   "pagina": 1,
+   "url": "https://lista.mercadolivre.com.br/pokemon-tcg-box-ultra-premium-30-anos-umbreon"
+  },
+  {
+   "rotulo": "box ultra premium 30 anos umbreon",
+   "pagina": 2,
+   "url": "https://lista.mercadolivre.com.br/pokemon-tcg-box-ultra-premium-30-anos-umbreon_Desde_49_NoIndex_True"
   }
  ],
  "shopee": [
@@ -142,6 +162,16 @@ const BUSCAS = {
    "rotulo": "30 anos",
    "pagina": 1,
    "url": "https://shopee.com.br/search?keyword=pokemon%20tcg%2030%20anos"
+  },
+  {
+   "rotulo": "box ultra premium 30 anos espeon",
+   "pagina": 1,
+   "url": "https://shopee.com.br/search?keyword=pokemon%20tcg%20box%20ultra%20premium%2030%20anos%20espeon"
+  },
+  {
+   "rotulo": "box ultra premium 30 anos umbreon",
+   "pagina": 1,
+   "url": "https://shopee.com.br/search?keyword=pokemon%20tcg%20box%20ultra%20premium%2030%20anos%20umbreon"
   }
  ],
  "amazon": [
@@ -174,6 +204,16 @@ const BUSCAS = {
    "rotulo": "30 anos",
    "pagina": 1,
    "url": "https://www.amazon.com.br/s?k=pokemon+tcg+30+anos"
+  },
+  {
+   "rotulo": "box ultra premium 30 anos espeon",
+   "pagina": 1,
+   "url": "https://www.amazon.com.br/s?k=pokemon+tcg+box+ultra+premium+30+anos+espeon"
+  },
+  {
+   "rotulo": "box ultra premium 30 anos umbreon",
+   "pagina": 1,
+   "url": "https://www.amazon.com.br/s?k=pokemon+tcg+box+ultra+premium+30+anos+umbreon"
   }
  ]
 };
