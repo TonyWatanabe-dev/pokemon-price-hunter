@@ -22,8 +22,8 @@ import { reais } from './legenda.js';
 // sobem e o desconto forte cai, para a semana da Black Friday não barrar oferta boa de ETB/box; fora dela volta sozinho
 // ao padrão de 03/11. SOCIAL_FOCO_BF=0 desliga a janela; SOCIAL_PRECO_MAX e companhia continuam mandando mais que ela.
 export const JANELA_BF = { de: '2026-11-25T00:00:00-03:00', ate: '2026-12-01T23:59:59-03:00' };
-export const PADRAO = { precoMax: 100, economiaMin: 0.05, descontoForte: 0.2, precoMaxForte: 250, descontoLacrado: 0.15, precoMaxLacrado: 700, desconto30: 0.05, precoMax30: 900 };
-export const PADRAO_BF = { precoMax: 150, economiaMin: 0.05, descontoForte: 0.12, precoMaxForte: 400, descontoLacrado: 0.12, precoMaxLacrado: 900, desconto30: 0.05, precoMax30: 900 };
+export const PADRAO = { precoMax: 100, economiaMin: 0.05, descontoForte: 0.2, precoMaxForte: 250, descontoLacrado: 0.15, precoMaxLacrado: 700, desconto30: 0.05, precoMax30: 900, precoMaxUpc: 1500 };
+export const PADRAO_BF = { precoMax: 150, economiaMin: 0.05, descontoForte: 0.12, precoMaxForte: 400, descontoLacrado: 0.12, precoMaxLacrado: 900, desconto30: 0.05, precoMax30: 900, precoMaxUpc: 1500 };
 
 /** Padrões do foco na hora `now`: os da Black Friday dentro da janela, os de sempre fora dela. */
 export function padroesFoco(now = Date.now(), { janela = JANELA_BF } = {}) {
@@ -46,6 +46,9 @@ export const TIPOS_LACRADO = new Set(['booster_box', 'combo', 'etb', 'lata', 'mi
 // quase não saía no grupo. Ela ganha regra própria: qualquer produto da linha, em português, com pelo menos `desconto30` (5%)
 // sobre a referência honesta (sugerido Copag ou média do mercado) e até `precoMax30`, e a fila reserva metade das vagas a ela.
 export const ehTrintaAnos = (pid) => /^c30-/.test(String(pid ?? ''));
+// 11/12/2026 (pedido do dono): UPC (Ultra Premium Collection de 30 Anos, ids c30-colecao_premium-*) entra no rodízio com teto
+// próprio de R$ 1.500 e o mesmo desconto mínimo da linha 30 Anos.
+export const ehUpc = (pid) => /^c30-colecao_premium-/.test(String(pid ?? '')) && !/-(en|ja|zh|ko)$/.test(String(pid ?? ''));
 export const ehLacrado = (produto) => { const t = String(produto?.type ?? ''); return TIPOS_LACRADO.has(t) || t.startsWith('colecao'); };
 const pos = (v) => (typeof v === 'number' && Number.isFinite(v) && v > 0 ? v : null);
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -58,7 +61,7 @@ export function referencia(produto) {
 }
 
 /** Candidato da fila → mesmo candidato com "De X (rótulo) ❌" e a economia no texto, ou null se não for o foco. */
-export function focoEconomia(c, { produtos, precoMax = PADRAO.precoMax, economiaMin = PADRAO.economiaMin, descontoForte = PADRAO.descontoForte, precoMaxForte = PADRAO.precoMaxForte, descontoLacrado = PADRAO.descontoLacrado, precoMaxLacrado = PADRAO.precoMaxLacrado, desconto30 = PADRAO.desconto30, precoMax30 = PADRAO.precoMax30 } = {}) {
+export function focoEconomia(c, { produtos, precoMax = PADRAO.precoMax, economiaMin = PADRAO.economiaMin, descontoForte = PADRAO.descontoForte, precoMaxForte = PADRAO.precoMaxForte, descontoLacrado = PADRAO.descontoLacrado, precoMaxLacrado = PADRAO.precoMaxLacrado, desconto30 = PADRAO.desconto30, precoMax30 = PADRAO.precoMax30, precoMaxUpc = PADRAO.precoMaxUpc } = {}) {
   const pid = c?.oferta?.productId; const preco = pos(c?.preco ?? c?.oferta?.price);
   if (!pid || IMPORTADO.test(pid) || !preco) return null;
   const produto = produtos?.get(pid);
@@ -67,7 +70,8 @@ export function focoEconomia(c, { produtos, precoMax = PADRAO.precoMax, economia
   // Blister/booster avulso: até precoMax com economiaMin. Lacrado de caixa (04/12): desconto de pelo menos
   // descontoLacrado e até precoMaxLacrado. Qualquer outro produto (03/11: "ofertas verdadeiramente baratas, aonde os
   // descontos são bons"): só com desconto forte (descontoForte) e até precoMaxForte.
-  const limites = ehTrintaAnos(pid) ? { teto: precoMax30, min: desconto30 }
+  const limites = ehUpc(pid) ? { teto: precoMaxUpc, min: desconto30 }
+    : ehTrintaAnos(pid) ? { teto: precoMax30, min: desconto30 }
     : TIPOS_FOCO.test(pid) ? { teto: precoMax, min: economiaMin }
     : ehLacrado(produto) ? { teto: precoMaxLacrado, min: descontoLacrado }
     : { teto: precoMaxForte, min: descontoForte };
@@ -79,7 +83,7 @@ export function focoEconomia(c, { produtos, precoMax = PADRAO.precoMax, economia
   const de = `\nDe <b>${esc(reais(r.ref))}</b> (${r.rotulo}) ❌`;
   const eco = `\n💰 Economia de <b>${esc(reais(r.ref - preco))}</b> (${Math.round(economia * 100)}%)`;
   texto = texto.replace(/(\nPor <b>[^\n]*)/, `${de}$1${eco}`);
-  return { ...c, item: { ...c.item, texto }, economia, economiaReais: r.ref - preco, categoria: categoriaDe(pid, produto) };
+  return { ...c, item: { ...c.item, texto }, economia, economiaReais: r.ref - preco, categoria: categoriaDe(pid, produto), formato: formatoDe(pid, produto) };
 }
 
 /** Categoria do candidato, usada só para revezar a fila (ordenarPorEconomia). Não muda quem entra nem o ranking. */
@@ -89,6 +93,20 @@ export function categoriaDe(pid, produto) {
   if (TIPOS_FOCO.test(String(pid ?? ''))) return 'foco';
   if (ehLacrado(produto)) return 'lacrado';
   return 'outro';
+}
+
+/** Formato do produto para o rodízio do grupo (11/12/2026): unitário/booster, blister duplo, triplo, quádruplo, quíntuplo,
+ *  box de booster, 30 Anos, UPC; o resto fica em lacrado ou outro. Só ordena a fila: não muda quem entra. */
+export function formatoDe(pid, produto) {
+  const id = String(pid ?? '');
+  if (ehUpc(id)) return 'upc';
+  if (/-deck-/.test(id)) return 'baralho';
+  const b = /-blister([1-5])$/.exec(id);
+  if (b) return ({ 1: 'unitario', 2: 'duplo', 3: 'triplo', 4: 'quadruplo', 5: 'quintuplo' })[b[1]];
+  if (/-booster$/.test(id)) return 'unitario';
+  if (ehTrintaAnos(id)) return 'trinta';
+  if (String(produto?.type ?? '') === 'booster_box') return 'box';
+  return ehLacrado(produto) ? 'lacrado' : 'outro';
 }
 
 const lojaDe = (c) => c.loja || c.oferta?.storeId || '';
@@ -125,7 +143,11 @@ export function ordenarPorEconomia(lista, { folga = 0.05 } = {}) {
   // melhor oferta de cada uma, então o que varia é a categoria da vez, não o critério. Dentro de cada categoria a ordem
   // é a de sempre (maior desconto, revezando de loja).
   const revezaCategorias = (l) => {
-    const filas = ORDEM_CATEGORIAS.map((k) => intercala(l.filter((c) => cat(c) === k))).filter((f) => f.length)
+    // 11/12/2026: o revezamento é por formato (unitário, duplo, triplo, quádruplo, quíntuplo, box, lacrado, outro), não só
+    // por categoria; a categoria do candidato continua valendo para o resto da fila.
+    const fmt = (c) => c.formato || formatoDe(c.oferta?.productId, null);
+    const formatos = [...new Set(l.filter((c) => ORDEM_CATEGORIAS.includes(cat(c))).map(fmt))];
+    const filas = formatos.map((k) => intercala(l.filter((c) => ORDEM_CATEGORIAS.includes(cat(c)) && fmt(c) === k))).filter((f) => f.length)
       .sort((a, b) => ordem(a[0], b[0]));
     const out = [];
     let i = 0;

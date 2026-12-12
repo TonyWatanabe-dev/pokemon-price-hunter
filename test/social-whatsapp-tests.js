@@ -41,7 +41,7 @@ await t('4. regras do WhatsApp: intervalo de 15 min entre TODAS as mensagens, 1 
   assert.equal(REGRAS_WHATSAPP.intervaloMin, 15);
   assert.equal(REGRAS_WHATSAPP.intervaloAntesNovas, true);
   assert.equal(REGRAS_WHATSAPP.afiliadoIntervaloMin, 15);
-  assert.equal(REGRAS_WHATSAPP.repetirHorasAfiliado, 6);
+  assert.equal(REGRAS_WHATSAPP.repetirHorasAfiliado, 24);
   assert.equal(planejar([c('nova', iso(5))], [{ ofertaId: 'x', at: iso(1) }], { now: NOW, regras: REGRAS }).enviar.length, 1, 'Telegram mantém envio imediato de novidade');
   assert.equal(planejar([c('nova', iso(5))], [{ ofertaId: 'x', at: iso(1) }], { now: NOW, regras: REGRAS_WHATSAPP }).enviar.length, 0, 'WhatsApp segura novidade durante intervalo');
   assert.equal(planejar([c('nova', iso(5))], [{ ofertaId: 'x', at: iso(16) }], { now: NOW, regras: REGRAS_WHATSAPP }).enviar.length, 1, 'libera após 15 min');
