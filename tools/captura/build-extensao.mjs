@@ -6,7 +6,7 @@
 // Uso: node tools/captura/build-extensao.mjs   (os arquivos gerados ficam versionados; o teste confere que estão em dia)
 import fs from 'node:fs';
 import { fileURLToPath, pathToFileURL } from 'node:url';
-import { listaDeBuscas } from './robo-ml.mjs';
+import { listaDeBuscas, urlBusca } from './robo-ml.mjs';
 
 const dir = fileURLToPath(new URL('.', import.meta.url));
 const AVISO = '// GERADO por tools/captura/build-extensao.mjs — não edite aqui; edite a fonte e rode o build.\n';
@@ -17,11 +17,19 @@ export const TERMOS = Object.freeze([
   'pokemon tcg box coleção', 'pokemon reinado delta', 'pokemon tcg 30 anos',
 ]);
 
+// UPC (Ultra Premium Collection), incluindo a versão "Dia e Noite": atalhos só da extensão, em todos os marketplaces.
+export const TERMOS_UPC = Object.freeze(['pokemon tcg ultra premium collection', 'pokemon tcg ultra premium collection dia e noite']);
+const slugML = (t) => t.replace(/ /g, '-');
+
 export function buscasDaExtensao() {
   const ml = listaDeBuscas().map((b) => ({ rotulo: b.slug.replace(/^pokemon-tcg-?/, '').replace(/-/g, ' ') || 'pokemon tcg', pagina: b.pagina, url: b.url }));
   const shopee = TERMOS.map((t) => ({ rotulo: t.replace(/^pokemon (tcg )?/, '') || 'pokemon tcg', pagina: 1, url: 'https://shopee.com.br/search?keyword=' + encodeURIComponent(t) }));
   const amazon = TERMOS.map((t) => ({ rotulo: t.replace(/^pokemon (tcg )?/, '') || 'pokemon tcg', pagina: 1, url: 'https://www.amazon.com.br/s?k=' + encodeURIComponent(t).replace(/%20/g, '+') }));
-  return { mercadolivre: ml, shopee, amazon };
+  const rot = (t) => t.replace(/^pokemon tcg /, '');
+  const upcMl = TERMOS_UPC.flatMap((t) => [1, 2].map((pagina) => ({ rotulo: rot(t), pagina, url: urlBusca(slugML(t), pagina) })));
+  const upcShopee = TERMOS_UPC.map((t) => ({ rotulo: rot(t), pagina: 1, url: 'https://shopee.com.br/search?keyword=' + encodeURIComponent(t) }));
+  const upcAmazon = TERMOS_UPC.map((t) => ({ rotulo: rot(t), pagina: 1, url: 'https://www.amazon.com.br/s?k=' + encodeURIComponent(t).replace(/%20/g, '+') }));
+  return { mercadolivre: [...ml, ...upcMl], shopee: [...shopee, ...upcShopee], amazon: [...amazon, ...upcAmazon] };
 }
 
 export function gerarArquivos() {

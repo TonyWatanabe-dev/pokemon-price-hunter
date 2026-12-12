@@ -110,6 +110,26 @@ const BUSCAS = {
    "rotulo": "booster box",
    "pagina": 2,
    "url": "https://lista.mercadolivre.com.br/pokemon-tcg-booster-box_Desde_49_NoIndex_True"
+  },
+  {
+   "rotulo": "ultra premium collection",
+   "pagina": 1,
+   "url": "https://lista.mercadolivre.com.br/pokemon-tcg-ultra-premium-collection"
+  },
+  {
+   "rotulo": "ultra premium collection",
+   "pagina": 2,
+   "url": "https://lista.mercadolivre.com.br/pokemon-tcg-ultra-premium-collection_Desde_49_NoIndex_True"
+  },
+  {
+   "rotulo": "ultra premium collection dia e noite",
+   "pagina": 1,
+   "url": "https://lista.mercadolivre.com.br/pokemon-tcg-ultra-premium-collection-dia-e-noite"
+  },
+  {
+   "rotulo": "ultra premium collection dia e noite",
+   "pagina": 2,
+   "url": "https://lista.mercadolivre.com.br/pokemon-tcg-ultra-premium-collection-dia-e-noite_Desde_49_NoIndex_True"
   }
  ],
  "shopee": [
@@ -142,6 +162,16 @@ const BUSCAS = {
    "rotulo": "30 anos",
    "pagina": 1,
    "url": "https://shopee.com.br/search?keyword=pokemon%20tcg%2030%20anos"
+  },
+  {
+   "rotulo": "ultra premium collection",
+   "pagina": 1,
+   "url": "https://shopee.com.br/search?keyword=pokemon%20tcg%20ultra%20premium%20collection"
+  },
+  {
+   "rotulo": "ultra premium collection dia e noite",
+   "pagina": 1,
+   "url": "https://shopee.com.br/search?keyword=pokemon%20tcg%20ultra%20premium%20collection%20dia%20e%20noite"
   }
  ],
  "amazon": [
@@ -174,6 +204,16 @@ const BUSCAS = {
    "rotulo": "30 anos",
    "pagina": 1,
    "url": "https://www.amazon.com.br/s?k=pokemon+tcg+30+anos"
+  },
+  {
+   "rotulo": "ultra premium collection",
+   "pagina": 1,
+   "url": "https://www.amazon.com.br/s?k=pokemon+tcg+ultra+premium+collection"
+  },
+  {
+   "rotulo": "ultra premium collection dia e noite",
+   "pagina": 1,
+   "url": "https://www.amazon.com.br/s?k=pokemon+tcg+ultra+premium+collection+dia+e+noite"
   }
  ]
 };
