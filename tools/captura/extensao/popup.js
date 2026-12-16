@@ -1,5 +1,5 @@
 // Popup da extensão: contagem por loja (lote de hoje), hora da última gravação, limpar lote e os links das buscas
-// com ✓ (lida nas últimas 48 h: hora e ofertas) ou ○ pendente; o botão abre as pendentes só quando o dono clica.
+// com ✓ (lida nas últimos 7 dias: hora e ofertas) ou ○ pendente; o botão abre as pendentes só quando o dono clica.
 (() => {
   const hora = (ms) => (ms ? new Date(ms).toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' }) : '—');
 
@@ -53,7 +53,7 @@
       det.append(sum, links);
       caixa.append(det);
     }
-    document.getElementById('resumo').textContent = feitas + ' de ' + todas + ' buscas feitas nas últimas 48 h';
+    document.getElementById('resumo').textContent = feitas + ' de ' + todas + ' buscas feitas nas últimos 7 dias';
     const bt = document.getElementById('abrir');
     bt.textContent = pendentes.length ? 'Abrir as ' + pendentes.length + ' pendentes' : 'Tudo em dia ✓';
     bt.disabled = !pendentes.length;

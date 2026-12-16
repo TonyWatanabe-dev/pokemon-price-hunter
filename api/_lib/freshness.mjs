@@ -31,10 +31,10 @@ export function classify(at, now = nowMs(), source = null) {
 }
 /** Frescor de UMA oferta, pelo horário da própria leitura (last_seen_at / source_timestamp), com os mesmos limites.
  *  Nunca herda o frescor da loja ou da resposta: oferta sem horário, inválido ou no futuro (> 5 min) = indisponivel. */
-// Leitura manual do dono (Amazon/Shopee, source_type 'manual_afiliado'; decisão de 07/11/2026): vale 48 h a partir da leitura
+// Leitura manual do dono (Amazon/Shopee, source_type 'manual_afiliado'; decisão de 07/11/2026): vale 7 dias a partir da leitura
 // (capturedAt = last_seen_at), em vez de 30/90 min. Só estas ofertas; o resto segue os limites acima.
 export const MANUAL_SOURCE = 'manual_afiliado';
-export const MANUAL_MIN = 48 * 60;
+export const MANUAL_MIN = 7 * 24 * 60;
 export function offerFreshness(at, now = nowMs(), sourceType = null) {
   if (sourceType !== MANUAL_SOURCE) { const c = classify(at, now); return { status: c.status, ageMin: c.ageMin }; }
   const t = Date.parse(at ?? '');
