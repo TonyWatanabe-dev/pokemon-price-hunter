@@ -133,7 +133,7 @@ const idDe = (storeId, url) => crypto.createHash('sha1').update(`${storeId}|${ur
  * cada leitura some sozinha quando vence. Frete NUNCA vira zero: fica desconhecido e o total é só o preço.
  * Shopee: price = preço sem cupom (priceCupom segue como campo extra). products: mapa/lista/Set de ids de produto.
  */
-export function ofertasManuaisParceiras({ now = new Date(), maxHoras = 48, products = {}, amazon = undefined, shopee = undefined, ml = undefined, cfg = undefined } = {}) {
+export function ofertasManuaisParceiras({ now = new Date(), maxHoras = 168, products = {}, amazon = undefined, shopee = undefined, ml = undefined, cfg = undefined } = {}) {
   if (amazon === undefined || shopee === undefined || ml === undefined) {
     const lido = (f) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch { return null; } };
     if (amazon === undefined) amazon = lido(AMAZON_FILE);
@@ -190,7 +190,7 @@ export function ofertasManuaisParceiras({ now = new Date(), maxHoras = 48, produ
 
 // ---------------------------------------------------------------------------------------------------------------------
 // Botão "Capturar ofertas" (27/11/2026): grava a seleção de tools/captura-importar.mjs nas listas manuais que o site publica
-// por 48 h. Este é o único arquivo que lê/escreve a config de afiliados, por isso a gravação mora aqui. Nada de link é montado:
+// por 7 dias. Este é o único arquivo que lê/escreve a config de afiliados, por isso a gravação mora aqui. Nada de link é montado:
 // ML só entra se o anúncio já tem link no mapa; Shopee só com link em shopee.json; Amazon só ASIN que já tem link do dono em
 // amazon.json (os demais voltam em semLink, com a URL pública do anúncio, para o dono gerar o link no painel do programa).
 export function gravarCaptura(sel, { dir = null, seco = false, hoje = new Date().toISOString().slice(0, 10) } = {}) {
@@ -201,7 +201,7 @@ export function gravarCaptura(sel, { dir = null, seco = false, hoje = new Date()
   const shLinks = ler(f('afiliados', 'shopee.json'), {})?.links || {};
   const am = ler(f('afiliados', 'amazon.json'), { links: [] });
   const mlArq = ler(f('afiliados', 'ml-ofertas.json'), null) || { program: 'mercadolivre',
-    regras: 'Leituras do dono nas páginas de busca do Mercado Livre (botão "Capturar ofertas", tools/captura). Só anúncio com link do dono no mapa de config/affiliates.json; vale 48 h a partir de capturedAt. Frete desconhecido. Gravado por tools/captura-importar.mjs.', ofertas: [] };
+    regras: 'Leituras do dono nas páginas de busca do Mercado Livre (botão "Capturar ofertas", tools/captura). Só anúncio com link do dono no mapa de config/affiliates.json; vale 7 dias a partir de capturedAt. Frete desconhecido. Gravado por tools/captura-importar.mjs.', ofertas: [] };
   const shArq = ler(f('afiliados', 'shopee-ofertas.json'), { ofertas: [] });
   // A fila do WhatsApp lê o ML por ml-leituras.json (link meli.la do mapa, 24 h; src/agents/social/externas.js): a captura entra lá também.
   const leArq = ler(f('afiliados', 'ml-leituras.json'), null) || { program: 'mercadolivre', ofertas: [] };

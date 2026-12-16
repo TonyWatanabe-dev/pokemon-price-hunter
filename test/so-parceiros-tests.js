@@ -23,7 +23,7 @@ let n = 0;
   const now = new Date('2026-11-07T20:00:00Z'); const h = (x) => new Date(now.getTime() - x * 3600e3).toISOString();
   const am = { links: [
     { productId: 'p1', asin: 'B0AAAAAAA1', title: 'A', price: 100, seller: 's', stockNote: null, capturedAt: h(1), shortUrl: 'https://link.amazon/aaa1' },
-    { productId: 'p1', asin: 'B0AAAAAAA2', title: 'vencida', price: 100, capturedAt: h(49), shortUrl: 'https://link.amazon/aaa2' },
+    { productId: 'p1', asin: 'B0AAAAAAA2', title: 'vencida', price: 100, capturedAt: h(170), shortUrl: 'https://link.amazon/aaa2' },
     { productId: 'p1', asin: 'B0AAAAAAA3', title: 'futuro', price: 100, capturedAt: new Date(now.getTime() + 864e5).toISOString(), shortUrl: 'https://link.amazon/aaa3' },
     { productId: 'p1', asin: 'B0AAAAAAA4', title: 'sem preço', price: null, capturedAt: h(1), shortUrl: 'https://link.amazon/aaa4' },
     { productId: 'p1', asin: 'B0AAAAAAA5', title: 'esgotado', price: 90, stockNote: 'Não disponível', capturedAt: h(1), shortUrl: 'https://link.amazon/aaa5' },
@@ -101,7 +101,7 @@ try {
   const now = new Date(); const ago = (h) => new Date(now.getTime() - h * 3600e3).toISOString();
   fs.writeFileSync(path.join(C, 'afiliados/amazon.json'), JSON.stringify({ links: [
     { productId: PRODUCT, asin: 'B0AAAAAAA1', title: 'ETB Caos Amazon', price: 270, seller: 'Amazon', capturedAt: ago(2), shortUrl: 'https://link.amazon/zzz1' },
-    { productId: PRODUCT, asin: 'B0AAAAAAA2', title: 'ETB vencida', price: 100, capturedAt: ago(60), shortUrl: 'https://link.amazon/zzz2' }] }));
+    { productId: PRODUCT, asin: 'B0AAAAAAA2', title: 'ETB vencida', price: 100, capturedAt: ago(170), shortUrl: 'https://link.amazon/zzz2' }] }));
   fs.writeFileSync(path.join(C, 'afiliados/shopee-ofertas.json'), JSON.stringify({ ofertas: [
     { productId: PRODUCT, item: '123456/7890123', title: 'ETB Caos Shopee', url: 'https://s.shopee.com.br/ShopX1', price: 285, priceCupom: 280, seller: 'v', stockNote: null, capturedAt: ago(1) },
     { productId: PRODUCT, item: '123456/7890124', title: 'ETB esgotado', url: 'https://s.shopee.com.br/ShopX2', price: 50, stockNote: 'esgotado', capturedAt: ago(1) }] }));
@@ -209,13 +209,13 @@ function round(v) { return Number.isFinite(v) ? Math.round(v * 100) / 100 : null
   assert.equal(JSON.stringify(ext).includes('amazon'), false);
   n++;
 }
-// ---- 5. Frescor das leituras manuais: 48 h; o resto não muda ---------------------------------------------------------------------
+// ---- 5. Frescor das leituras manuais: 7 dias; o resto não muda ---------------------------------------------------------------------
 {
   const { offerFreshness } = await import('../api/_lib/freshness.mjs');
   const now = Date.parse('2026-11-07T20:00:00Z'); const h = (x) => new Date(now - x * 3600e3).toISOString();
   assert.equal(offerFreshness(h(20), now, 'manual_afiliado').status, 'atual', 'manual com 20 h: vale');
-  assert.equal(offerFreshness(h(47), now, 'manual_afiliado').status, 'atual');
-  assert.equal(offerFreshness(h(49), now, 'manual_afiliado').status, 'indisponivel', 'manual vence em 48 h');
+  assert.equal(offerFreshness(h(167), now, 'manual_afiliado').status, 'atual');
+  assert.equal(offerFreshness(h(169), now, 'manual_afiliado').status, 'indisponivel', 'manual vence em 7 dias');
   assert.equal(offerFreshness(new Date(now + 864e5).toISOString(), now, 'manual_afiliado').status, 'indisponivel', 'futuro nunca vale');
   assert.equal(offerFreshness(h(20), now, 'store_api').status, 'desatualizado', 'oferta comum com 20 h segue os limites de sempre (não usável)');
   assert.equal(offerFreshness(h(30), now, 'store_api').status, 'indisponivel');

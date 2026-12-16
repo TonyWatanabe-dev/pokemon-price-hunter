@@ -131,7 +131,7 @@ let bus = K.marcarBusca({}, 'https://www.amazon.com.br/s?k=pokemon+tcg+blister',
 assert.deepEqual(viaJson(K.estadoBusca(bus, 'https://www.amazon.com.br/s?k=pokemon+tcg+blister', T0 + 1000)), { feita: true, em: T0, n: 12 });
 bus = K.marcarBusca(bus, 'https://www.amazon.com.br/s?k=pokemon+tcg+blister', 5, T0 + 2000);
 assert.equal(bus['amazon:pokemon tcg blister'].n, 12, 'guarda o maior número lido na mesma janela');
-assert.equal(K.estadoBusca(bus, 'https://www.amazon.com.br/s?k=pokemon+tcg+blister', T0 + K.VALIDADE_BUSCA_MS + 5000).feita, false, 'vence em 48 h');
+assert.equal(K.estadoBusca(bus, 'https://www.amazon.com.br/s?k=pokemon+tcg+blister', T0 + K.VALIDADE_BUSCA_MS + 5000).feita, false, 'vence em 7 dias');
 assert.deepEqual(K.marcarBusca(bus, 'https://www.amazon.com.br/s?k=x', 0, T0), bus, 'página sem ofertas não marca');
 
 // a extensão não faz requisição nem abre páginas sozinha
