@@ -178,7 +178,10 @@ export function ofertasManuaisParceiras({ now = new Date(), maxHoras = 168, prod
     if (!ok(m, at) || !id || !mapa[id]) continue;
     const url = `https://produto.mercadolivre.com.br/MLB-${id.slice(3)}-_JM`;
     const lp = Number(m.listPrice);
-    const o = base('mercadolivre', 'Mercado Livre', m, at, { url, sku: id, campos: { freeShipping: m.freeShipping === true ? true : null } });
+    // Pré-venda (16/12/2026): o título da leitura traz "pré-venda"; a oferta não é estoque para envio imediato (PRE_ORDER) e leva a data do lançamento.
+    const pre = /\bpr[eé][- ]?venda\b/i.test(m.title);
+    const lanc = typeof m.availableFrom === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(m.availableFrom) ? m.availableFrom : null;
+    const o = base('mercadolivre', 'Mercado Livre', m, at, { url, sku: id, campos: { freeShipping: m.freeShipping === true ? true : null, ...(pre ? { stock: 'PRE_ORDER', availableFrom: lanc } : {}) } });
     if (Number.isFinite(lp) && lp > o.price) o.listPrice = Math.round(lp * 100) / 100;
     out.push(o);
   }

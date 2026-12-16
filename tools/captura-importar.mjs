@@ -43,7 +43,7 @@ export function tetoDe(productId) {
   if (/-booster(?:-|$)/.test(id)) return 120;
   if (/-etb(?:-|$)/.test(id)) return 900;
   if (/-desafio(?:-|$)/.test(id)) return 600;
-  if (/-colecao_premium/.test(id)) return 900;
+  if (/-colecao_premium/.test(id)) return 1500;   // 16/12/2026: UPC Celebração 30 Anos (Espeon/Umbreon) custa ~R$ 1.100 de lista
   if (/-colecao/.test(id)) return 700;
   return 800;
 }

@@ -1,0 +1,26 @@
+{
+ "_nota": "Anúncios em destaque nos grupos (Telegram/WhatsApp), pedido do dono em 16/12/2026: saem `vezesPorDia` vezes por dia, com `gapHoras` entre os envios, e `preVenda: true` deixa a pré-venda virar post (por padrão só estoque confirmado sai). Chave = id do anúncio ML. Só vale para oferta que já existe, tem o link do dono e passa na elegibilidade; não cria oferta nem link. Lido por src/agents/social/destaques.js.",
+ "itens": [
+  {
+   "item": "MLB5716872975",
+   "nome": "UPC Celebração 30 Anos Espeon",
+   "vezesPorDia": 3,
+   "gapHoras": 4,
+   "preVenda": true
+  },
+  {
+   "item": "MLB5716046995",
+   "nome": "UPC Celebração 30 Anos Umbreon",
+   "vezesPorDia": 3,
+   "gapHoras": 4,
+   "preVenda": true
+  },
+  {
+   "item": "MLB4738195751",
+   "nome": "Booster Box Fogo Fantasmagórico (DELTATCG)",
+   "vezesPorDia": 2,
+   "gapHoras": 6,
+   "preVenda": false
+  }
+ ]
+}
