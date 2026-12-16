@@ -98,4 +98,12 @@ t('dados: as duas UPC têm link do dono e leitura de pré-venda com data de lan�
   }
 });
 
+t('Booster Box Fogo Fantasmagórico (DELTATCG): link do dono, oferta me02-box36 e 2 posts por dia sem liberar pré-venda', () => {
+  const aff = JSON.parse(fs.readFileSync(new URL('../config/affiliates.json', import.meta.url), 'utf8')).mercadolivre.anuncios;
+  assert.equal(aff.MLB4738195751, 'https://meli.la/1rBMwff');
+  const o = JSON.parse(fs.readFileSync(new URL('../config/afiliados/ml-ofertas.json', import.meta.url), 'utf8')).ofertas.find((x) => x.item === 'MLB4738195751');
+  assert.equal(o.productId, 'me02-box36'); assert.equal(o.price, 599); assert.equal(o.seller, 'DELTATCG');
+  assert.deepEqual({ ...DESTAQUES.MLB4738195751 }, { vezesPorDia: 2, gapHoras: 6, preVenda: false });
+});
+
 console.log(`destaques-upc: ${n} testes ok`);
