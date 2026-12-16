@@ -30,7 +30,9 @@ export const MOTIVOS = Object.freeze({
   DUPLICADA: 'duplicada',
 });
 
+import { destaqueDe } from './destaques.js';
 const ESTOQUE_OK = new Set(['in_stock', 'IN_STOCK']);
+const PRE_VENDA = new Set(['preorder', 'PRE_ORDER']);   // só passa se a oferta está em destaque com preVenda (config/social-destaques.json)
 const isObj = (o) => !!o && typeof o === 'object' && !Array.isArray(o);
 const txt = (v) => (typeof v === 'string' || (typeof v === 'number' && Number.isFinite(v)) ? String(v).trim() : '');
 const num = (v) => (typeof v === 'number' && Number.isFinite(v) ? v : null);
@@ -56,7 +58,8 @@ export function ofertaElegivel(oferta, { now } = {}) {
   if (!Number.isFinite(t)) return nao(MOTIVOS.RELOGIO);
   if (!produtoDe(oferta)) return nao(MOTIVOS.SEM_PRODUTO);
   if (!lojaDe(oferta)) return nao(MOTIVOS.SEM_LOJA);
-  if (!ESTOQUE_OK.has(oferta.stock ?? oferta.stock_status)) return nao(MOTIVOS.ESTOQUE);
+  const estoque = oferta.stock ?? oferta.stock_status;
+  if (!ESTOQUE_OK.has(estoque) && !(PRE_VENDA.has(estoque) && destaqueDe(oferta)?.preVenda === true)) return nao(MOTIVOS.ESTOQUE);
   if (oferta.stale === true || (oferta.status !== undefined && oferta.status !== 'active')) return nao(MOTIVOS.PENDENTE);
   if (oferta.anomalous !== undefined && oferta.anomalous !== false) return nao(MOTIVOS.ANOMALA);
   if (oferta.confirmed === false) return nao(MOTIVOS.NAO_CONFIRMADA);
