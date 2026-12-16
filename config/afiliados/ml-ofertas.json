@@ -9041,6 +9041,28 @@
    "seller": "COPAG",
    "freeShipping": null,
    "capturedAt": "2026-12-16T15:25:13Z"
+  },
+  {
+   "productId": "c30-colecao_premium-espeon",
+   "item": "MLB5716872975",
+   "title": "Celebração de 30 anos – Box coleção Celebração de 30 anos Espeon (UPC) – Pré-venda (lançamento 26/12)",
+   "price": 1044.99,
+   "listPrice": 1099.99,
+   "seller": "Pokémon",
+   "freeShipping": null,
+   "capturedAt": "2026-12-16T19:20:26Z",
+   "availableFrom": "2026-12-26"
+  },
+  {
+   "productId": "c30-colecao_premium-umbreon",
+   "item": "MLB5716046995",
+   "title": "Celebração de 30 anos – Box coleção Celebração de 30 anos Umbreon (UPC) – Pré-venda (lançamento 26/12)",
+   "price": 1044.99,
+   "listPrice": 1099.99,
+   "seller": "Pokémon",
+   "freeShipping": null,
+   "capturedAt": "2026-12-16T19:20:26Z",
+   "availableFrom": "2026-12-26"
   }
  ],
  "updatedAt": "2026-12-16"

@@ -213,3 +213,14 @@ Pedido do dono: links dos anúncios que ainda estavam sem link de afiliado, gera
 - **Shopee:** 17 links `s.shopee.com.br` gerados em "Link personalizado" com Sub ID `tcgpricehunter`, todos novos em `config/afiliados/shopee.json` (845 → 862). A etiqueta não aparece no link curto, então não dá para conferir pela saída.
 - **Amazon:** 15 ASINs ficaram **sem link**: o navegador do agente não abre `amazon.com.br`, e o SiteStripe "Link curto" precisa ser gerado pelo dono (ou pela extensão de capturas). Pendente.
 - **Limites:** só os anúncios que o robô já coleta aparecem no site; os demais passam a valer quando entrarem no catálogo. Link só vale na produção após merge e deploy.
+
+## 16/12/2026: UPC Celebração 30 Anos (Espeon e Umbreon), pré-venda, 3 posts por dia
+
+Pedido do dono: pôr as duas UPC no site e nos grupos, com o link de afiliado dele, 3 vezes ao dia.
+
+- **Anúncios lidos no Chrome do dono:** Espeon `MLB5716872975` e Umbreon `MLB5716046995`, Loja Oficial Pokémon, R$ 1.099,99 (Pix R$ 1.044,99), **pré-venda com lançamento em 26/12**. Links gerados no linkbuilder com a etiqueta `tcgpricehunter` (Espeon `meli.la/1zfMX7V`, Umbreon `meli.la/1Q6L3P9`); gerados a partir da URL do anúncio, então o mapeamento link↔produto é certo.
+- **Matcher:** `UPC` + nome do Pokémon vira `c30-colecao_premium-espeon` / `-umbreon` (um nome só no título; sem nome ou com os dois, sem produto). Teto de preço do importador para `colecao_premium`: R$ 900 → R$ 1.500.
+- **Pré-venda:** oferta manual do ML com "pré-venda" no título entra como `PRE_ORDER` com `availableFrom` (`api/_lib/affiliates.mjs`). Vale 48 h a partir de `capturedAt`, como todas as leituras manuais; depois some até nova leitura.
+- **Grupos:** `config/social-destaques.json` (lido por `src/agents/social/destaques.js`) põe o anúncio em destaque: até `vezesPorDia` = 3 por dia, com `gapHoras` = 4 entre os envios, e `preVenda: true` deixa a pré-venda passar na elegibilidade (`elegiveis.js`; por padrão só estoque confirmado sai). Os demais anúncios seguem a regra de 1 vez por dia. Testado no planejador (`test/destaques-upc-tests.js`); o envio real depende de os bots (PC do dono) rodarem com a `main` atualizada.
+- **Cupom `BDMEL18`:** informado pelo dono, **não testado no carrinho**. Entrou em `config/social-cupons.json` como cupom do vendedor Pokémon (mín. R$ 1.000), R$ 80,99, valor derivado do preço final informado (R$ 964) sobre o Pix da página (R$ 1.044,99). Validade curta de propósito (até 18/12): o dono confirma ou renova.
+- **Fora desta entrega:** Booster Box Fogo Fantasmagórico. O link do dono aponta para a página de catálogo (`/p/MLB61522974`, vários vendedores, sem `item_id`), e o repo só aceita link gerado a partir do anúncio de um vendedor.

@@ -225,6 +225,9 @@ export function detectType(t) {
   if (has(t, /\bminiatura\b/)) return r('colecao_miniatura', b.count, false, detectVariant(t));
   if (has(t, /\bporta ?retrato\b/)) return r('colecao_porta_retrato', b.count);
   if (has(t, /\b(colecao|box) (de |pokemon )?ilustracao\b/)) return r('colecao_ilustracao', b.count, false, detectVariant(t));
+  // UPC (Ultra Premium Collection) Celebração 30 Anos, 16/12/2026: Espeon e Umbreon são caixas diferentes; a variante vem do nome do Pokémon
+  // e, sem exatamente um nome no título, não há produto (nunca juntar as duas).
+  if (has(t, /\bupc\b/)) { const u = [['espeon', /\bespeon\b/], ['umbreon', /\bumbreon\b/]].filter(([, re]) => re.test(t)).map(([n]) => n); return u.length === 1 ? r('colecao_premium', b.count, false, u[0]) : r(null); }
   if (has(t, /\b(colecao|box) premium\b|\bultra ?premium\b/)) return r('colecao_premium', b.count, false, detectVariant(t));
   const v = detectVariant(t);
   if (v && has(t, /\b(box|colecao|caixa)\b/)) return r('colecao_ex', b.count, false, v);

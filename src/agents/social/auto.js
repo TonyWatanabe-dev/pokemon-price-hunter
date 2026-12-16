@@ -11,9 +11,10 @@
 // 11/12/2026 (pedido do dono, todos os grupos): blister de qualquer tipo e unitário podem sair 2 vezes no dia (dois horários,
 // com `blisterGapHoras` entre eles); todo o resto sai no máximo 1 vez por dia e a fila reveza os produtos. Nunca a mesma
 // oferta repetida no mesmo dia, fora esses dois horários dos blisters.
+import { DESTAQUES, destaqueDe } from './destaques.js';
 export const BLISTER_UNITARIO = /-(blister[1-5]|booster)$/;
 export const REGRAS = Object.freeze({ intervaloMin: 5, repetirHoras: 24, repetirHorasAfiliado: 24, afiliadoIntervaloMin: 20, naoAfiliadoUmaVez: true, memoriaDias: 30,
-  novaMin: 60, novasPorRodada: 3, diarioMax: 20000, silencio: [0, 7], blisterPorDia: 2, blisterGapHoras: 6 });
+  novaMin: 60, novasPorRodada: 3, diarioMax: 20000, silencio: [0, 7], blisterPorDia: 2, blisterGapHoras: 6, destaques: DESTAQUES });
 const diaBR = (t) => new Date(t).toLocaleDateString('en-CA', { timeZone: 'America/Sao_Paulo' });
 
 const ms = (iso) => { const t = Date.parse(iso); return Number.isFinite(t) ? t : null; };
@@ -32,6 +33,8 @@ export function planejar(candidatos, diario, { now = Date.now(), regras = REGRAS
   const H = 3600e3;
   const livre = (c) => {
     const t = ultimoPorOferta.get(c.item.ofertaId); if (t == null) return true;
+    const dq = c.afiliado ? destaqueDe(c.oferta, regras.destaques) : null;   // 16/12/2026 (pedido do dono): anúncio em destaque sai N vezes por dia
+    if (dq) { const hoje = diaBR(now); const hojeN = (temposPorOferta.get(c.item.ofertaId) ?? []).filter((x) => diaBR(x) === hoje).length; return hojeN < dq.vezesPorDia && now - t >= dq.gapHoras * H; }
     if (c.afiliado && regras.blisterPorDia && BLISTER_UNITARIO.test(String(c.oferta?.productId ?? ''))) {
       const hoje = diaBR(now); const hojeN = (temposPorOferta.get(c.item.ofertaId) ?? []).filter((x) => diaBR(x) === hoje).length;
       return hojeN < regras.blisterPorDia && now - t >= (regras.blisterGapHoras ?? 6) * H;   // 2 horários por dia
