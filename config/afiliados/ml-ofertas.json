@@ -9103,6 +9103,936 @@
    "seller": "COPAG",
    "freeShipping": null,
    "capturedAt": "2026-12-21T18:56:09Z"
+  },
+  {
+   "productId": "me03-blister4",
+   "item": "MLB5574949595",
+   "title": "Blister Quádruplo Pokémon Equilíbrio Perfeito Chikorita",
+   "price": 51,
+   "listPrice": null,
+   "seller": "COPAG",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:00Z"
+  },
+  {
+   "productId": "me04-box36",
+   "item": "MLB7722216476",
+   "title": "Booster Box 36 pacotes - Display 216 Cartas Pokémon Caos Ascendente Copag Português",
+   "price": 380,
+   "listPrice": null,
+   "seller": "COPAG",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:10Z"
+  },
+  {
+   "productId": "me04-box36",
+   "item": "MLB8188691960",
+   "title": "Box 36 Pacotes - Display 216 Cartas Pokémon Caos Ascendente",
+   "price": 395.2,
+   "listPrice": 494,
+   "seller": "COPAG",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:09Z"
+  },
+  {
+   "productId": "me03-blister1",
+   "item": "MLB6511370208",
+   "title": "(pt-br) Blister Unitário Megaevolução 3 Equilíbrio Perfeito",
+   "price": 15.9,
+   "listPrice": null,
+   "seller": "COPAG",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:55:56Z"
+  },
+  {
+   "productId": "me04-etb",
+   "item": "MLB5669132289",
+   "title": "Pokémon Caos Ascendente Treinador Avançado Copag Português",
+   "price": 449.99,
+   "listPrice": null,
+   "seller": "COPAG",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:07Z"
+  },
+  {
+   "productId": "me04-etb",
+   "item": "MLB6954512334",
+   "title": "Box Treinador Avançado Caos Ascendente Pokémon Português",
+   "price": 489,
+   "listPrice": null,
+   "seller": "COPAG",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:06Z"
+  },
+  {
+   "productId": "me05-blister4",
+   "item": "MLB4876291273",
+   "title": "Blister Quadruplo Pokémon Tcg Escuridão Absoluta - Binacle",
+   "price": 49.49,
+   "listPrice": 65.99,
+   "seller": "COPAG",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:09Z"
+  },
+  {
+   "productId": "me05-blister3-en",
+   "item": "MLB4905960775",
+   "title": "Blister Triplo Pokémon Tcg Mega Evolution Pitch Black Inglês",
+   "price": 149.9,
+   "listPrice": null,
+   "seller": null,
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:55:57Z"
+  },
+  {
+   "productId": "me05-blister3",
+   "item": "MLB7378012768",
+   "title": "Blister Triplo Pokémon ME05 Escuridão Absoluta",
+   "price": 29.66,
+   "listPrice": 92.28,
+   "seller": "COPAG",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:09Z"
+  },
+  {
+   "productId": "me05-blister1",
+   "item": "MLB8142357774",
+   "title": "Pokémon Tcg - Me05 Escuridão Absoluta - Blister Unitário",
+   "price": 18.99,
+   "listPrice": null,
+   "seller": "COPAG",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:55:56Z"
+  },
+  {
+   "productId": "me05-etb",
+   "item": "MLB8117808174",
+   "title": "Box Treinador Avançado Escuridão Absoluta Me05 Etb- Pokémon",
+   "price": 449.99,
+   "listPrice": null,
+   "seller": "POKÉMON",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:09Z"
+  },
+  {
+   "productId": "me05-etb",
+   "item": "MLB5727192131",
+   "title": "Cartas Pokémon Coleção Escuridão Absoluta Treinador Avançado 121 Cards Copag",
+   "price": 465.99,
+   "listPrice": null,
+   "seller": "COPAG",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:07Z"
+  },
+  {
+   "productId": "me05-combo18",
+   "item": "MLB7730594484",
+   "title": "Combo Booster Pokémon Escuridão Absoluta Pt - 18 Boosters",
+   "price": 318,
+   "listPrice": null,
+   "seller": "COPAG",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:09Z"
+  },
+  {
+   "productId": "me05-combo",
+   "item": "MLB4959610953",
+   "title": "Combo De Booster Megaevolução Escuridão Absoluta Pt Br",
+   "price": 243.12,
+   "listPrice": 329.99,
+   "seller": "Barao Geek House",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:09Z"
+  },
+  {
+   "productId": "me05-combo",
+   "item": "MLB7304207924",
+   "title": "Pokémon Combo Booster Me05 Escuridão Absoluta - Copag",
+   "price": 249.9,
+   "listPrice": null,
+   "seller": "COPAG",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:09Z"
+  },
+  {
+   "productId": "me04-blister4",
+   "item": "MLB8162120286",
+   "title": "Pokémon Caos Ascendentes - Blister Quadruplo - Mega Evolução - ME04",
+   "price": 49.99,
+   "listPrice": 65.9,
+   "seller": "POKÉMON",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:00Z"
+  },
+  {
+   "productId": "me05-desafio",
+   "item": "MLB7525420306",
+   "title": "Desafio Estratégico Escuridão Absoluta Me 05 - Copag",
+   "price": 139.9,
+   "listPrice": null,
+   "seller": "COPAG por BOX DA LEITURA",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:09Z"
+  },
+  {
+   "productId": "c30-blister3",
+   "item": "MLB7651228396",
+   "title": "Pokémon Celebração de 30 anos – Blister Triplo com Adesivo Exeggutor",
+   "price": 99.99,
+   "listPrice": null,
+   "seller": "COPAG por Pokémon",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:09Z"
+  },
+  {
+   "productId": "c30-blister3",
+   "item": "MLB8100956938",
+   "title": "Blister Triplo Pokémon Celebra 30 Anos Adesivo Aleatório",
+   "price": 124.9,
+   "listPrice": null,
+   "seller": "COPAG",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:09Z"
+  },
+  {
+   "productId": "c30-blister3",
+   "item": "MLB8143564824",
+   "title": "Blister Triplo Com Adesivo Pokémon 30 Anos - Lucario",
+   "price": 129.59,
+   "listPrice": 159.99,
+   "seller": null,
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:55:58Z"
+  },
+  {
+   "productId": "c30-blister3",
+   "item": "MLB8191303736",
+   "title": "Pokémon 30 Anos Blister Triplo Colecionável 3 Boosters Copag",
+   "price": 137,
+   "listPrice": 153,
+   "seller": "COPAG",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:09Z"
+  },
+  {
+   "productId": "c30-blister2",
+   "item": "MLB5644895045",
+   "title": "Pokémon Blister Duplo Eevee Com Moeda Celebração De 30 Anos",
+   "price": 112.9,
+   "listPrice": null,
+   "seller": "POKÉMON",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:55:57Z"
+  },
+  {
+   "productId": "c30-blister2",
+   "item": "MLB7753239542",
+   "title": "Pokémon Celebração De 30 Anos Blister Duplo - Eevee",
+   "price": 118.78,
+   "listPrice": null,
+   "seller": "COPAG",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:55:57Z"
+  },
+  {
+   "productId": "c30-colecao_ex-sylveon",
+   "item": "MLB8171128064",
+   "title": "Box Celebração de 30 Anos - Coleção Sylveon ex [PTBR]",
+   "price": 269.89,
+   "listPrice": null,
+   "seller": "POKÉMON",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:10Z"
+  },
+  {
+   "productId": "c30-colecao_ex-sylveon",
+   "item": "MLB8155097770",
+   "title": "Pokémon Celebração de 30 anos – Box Ex Sylveon",
+   "price": 274.55,
+   "listPrice": 289,
+   "seller": "COPAG",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:09Z"
+  },
+  {
+   "productId": "c30-combo",
+   "item": "MLB5347680655",
+   "title": "Combo De Booster 30 Anos Coleção Pokemon Celebração Copag",
+   "price": 267.9,
+   "listPrice": null,
+   "seller": "COPAG",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:09Z"
+  },
+  {
+   "productId": "c30-combo",
+   "item": "MLB5643894999",
+   "title": "Pokémon Celebração 30 Anos Combo De Booster Original Copag",
+   "price": 278.99,
+   "listPrice": 399.99,
+   "seller": "COPAG por BrinkJr",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:09Z"
+  },
+  {
+   "productId": "c30-combo",
+   "item": "MLB5646806163",
+   "title": "Pokémon Combo De Booster Celebração 30 Anos Original Copag",
+   "price": 291.99,
+   "listPrice": 399.99,
+   "seller": "COPAG por BrinkJr",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:09Z"
+  },
+  {
+   "productId": "c30-combo",
+   "item": "MLB8183150938",
+   "title": "Combo De Boosters Pokémon 30 Anos Celebração Copag Original",
+   "price": 299.99,
+   "listPrice": null,
+   "seller": "COPAG",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:08Z"
+  },
+  {
+   "productId": "c30-combo6",
+   "item": "MLB5678648009",
+   "title": "Combo De 6 Booster -30 Anos Coleção Pokemon Celebração Copag",
+   "price": 284.9,
+   "listPrice": 299.9,
+   "seller": null,
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:09Z"
+  },
+  {
+   "productId": "me06-blister4",
+   "item": "MLB8135179592",
+   "title": "Blister Quádruplo Pokémon Tcg Me06 Reinado Delta Português",
+   "price": 37.9,
+   "listPrice": 55.99,
+   "seller": "COPAG por Pokémon",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:09Z"
+  },
+  {
+   "productId": "c30-box20-zh",
+   "item": "MLB5402513607",
+   "title": "Pokémon Booster Box 30 Anos Celebration Chinês 20 Packs",
+   "price": 803,
+   "listPrice": null,
+   "seller": "POKÉMON",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:09Z"
+  },
+  {
+   "productId": "sv8_5-blister3",
+   "item": "MLB5668849235",
+   "title": "Pokémon TCG Blister Triplo Evoluções Prismáticas - Glaceon",
+   "price": 123.59,
+   "listPrice": 149.9,
+   "seller": "COPAG",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:55:59Z"
+  },
+  {
+   "productId": "c30-etb-en",
+   "item": "MLB7956948514",
+   "title": "Pokémon Tcg 30 Anos Mini Booster Box Etb - Inglês Copag",
+   "price": 450,
+   "listPrice": null,
+   "seller": "COPAG",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:10Z"
+  },
+  {
+   "productId": "c30-etb-en",
+   "item": "MLB5472992467",
+   "title": "Etb Pokémon Celebração 30 Anos Treinador Avançado Inglês Tcg",
+   "price": 879.99,
+   "listPrice": null,
+   "seller": null,
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:09Z"
+  },
+  {
+   "productId": "me06-etb",
+   "item": "MLB8180979486",
+   "title": "Pokémon Etb Reinado Delta Treinador Avançado Brinde Deck Box",
+   "price": 399.9,
+   "listPrice": null,
+   "seller": "POKÉMON",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:07Z"
+  },
+  {
+   "productId": "me06-etb",
+   "item": "MLB5733688329",
+   "title": "Box Pokemon Treinador Avançado Reinado Delta",
+   "price": 410,
+   "listPrice": null,
+   "seller": "COPAG",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:06Z"
+  },
+  {
+   "productId": "me06-etb",
+   "item": "MLB5511520131",
+   "title": "Pokémon Etb Treinador Avançado Megaevolução 6 Reinado Delta",
+   "price": 417.9,
+   "listPrice": null,
+   "seller": "POKÉMON",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:06Z"
+  },
+  {
+   "productId": "me06-etb",
+   "item": "MLB5530325499",
+   "title": "Pokémon Reinado Delta Coleção Treinador Avançado Etb Copag",
+   "price": 436.02,
+   "listPrice": 458.97,
+   "seller": "COPAG",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:07Z"
+  },
+  {
+   "productId": "me06-etb",
+   "item": "MLB7997383228",
+   "title": "Pokemon Box Colecao Treinador Avancado Reinado Delta Meo6",
+   "price": 449.9,
+   "listPrice": null,
+   "seller": "COPAG",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:08Z"
+  },
+  {
+   "productId": "me06-box36",
+   "item": "MLB8082751298",
+   "title": "Booster Box Pokémon Tcg Reinado Delta - 36 Pacotes",
+   "price": 373,
+   "listPrice": null,
+   "seller": "POKÉMON",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:10Z"
+  },
+  {
+   "productId": "me06-box36",
+   "item": "MLB5487715293",
+   "title": "Pokemon Caixa Reinado Delta 36 Pacotes Booster +140 Cartas",
+   "price": 384.99,
+   "listPrice": 617.2,
+   "seller": "COPAG por Attack Toys",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:09Z"
+  },
+  {
+   "productId": "me02-box36",
+   "item": "MLB5496747869",
+   "title": "Booster Box Fogo Fantasmagórico (36 Boosters)",
+   "price": 525,
+   "listPrice": null,
+   "seller": "COPAG",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:10Z"
+  },
+  {
+   "productId": "me06-combo",
+   "item": "MLB5668958123",
+   "title": "Pokémon Cartas Tcg Combo De Booster Reinado Delta",
+   "price": 244,
+   "listPrice": null,
+   "seller": "COPAG",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:09Z"
+  },
+  {
+   "productId": "me06-combo",
+   "item": "MLB5685069659",
+   "title": "Combo De Booster Pokémon Tcg Megaevolução Reinado Delta",
+   "price": 249.67,
+   "listPrice": 329.99,
+   "seller": "POKÉMON",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:08Z"
+  },
+  {
+   "productId": "c30-colecao_fichario",
+   "item": "MLB5550553579",
+   "title": "Pokémon Celebração De 30 Anos Box Coleção Com Fichário",
+   "price": 399,
+   "listPrice": null,
+   "seller": "POKÉMON",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:10Z"
+  },
+  {
+   "productId": "c30-colecao_poster",
+   "item": "MLB5584372597",
+   "title": "Pokémon Celebração De 30 Anos - Box Coleção Com Pôster Copag",
+   "price": 189.9,
+   "listPrice": null,
+   "seller": "COPAG",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:09Z"
+  },
+  {
+   "productId": "c30-colecao_poster",
+   "item": "MLB7658141376",
+   "title": "Pokemon Celebração 30 Anos Coleção Com Poster 21 Cartas",
+   "price": 189.99,
+   "listPrice": 299.9,
+   "seller": "COPAG",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:09Z"
+  },
+  {
+   "productId": "c30-colecao_poster",
+   "item": "MLB8181905910",
+   "title": "Pokémon Tcg 30 Anos Box Coleção Cartas Com Poster Copag",
+   "price": 239.9,
+   "listPrice": null,
+   "seller": "POKÉMON",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:09Z"
+  },
+  {
+   "productId": "c30-minilata",
+   "item": "MLB5696624021",
+   "title": "Mini Lata Pokémon 30 Anos Celebração Copag Original Modelos",
+   "price": 109.9,
+   "listPrice": null,
+   "seller": "COPAG",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:09Z"
+  },
+  {
+   "productId": "c30-minilata",
+   "item": "MLB5724901319",
+   "title": "Pokemon Minilata Celebração De 30 Anos Mewtwo 12 Cartas Tcg",
+   "price": 109.9,
+   "listPrice": null,
+   "seller": null,
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:08Z"
+  },
+  {
+   "productId": "c30-minilata",
+   "item": "MLB5724955345",
+   "title": "Pokemon Minilata Celebração De 30 Anos Umbreon 12 Cartas Tcg",
+   "price": 109.9,
+   "listPrice": null,
+   "seller": null,
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:08Z"
+  },
+  {
+   "productId": "c30-minilata",
+   "item": "MLB8180329654",
+   "title": "Pokemon Mini Lata Celebração De 30 Anos Greninja 12 Cartas",
+   "price": 109.9,
+   "listPrice": null,
+   "seller": null,
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:08Z"
+  },
+  {
+   "productId": "c30-minilata",
+   "item": "MLB8180345018",
+   "title": "Pokemon Minilata Celebração De 30 Anos Moltres 12 Cartas Tcg",
+   "price": 109.9,
+   "listPrice": null,
+   "seller": null,
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:08Z"
+  },
+  {
+   "productId": "c30-deck-espeon",
+   "item": "MLB5742782519",
+   "title": "Baralho De Batalha Pokémon Tcg 30 Anos - Espeon Ex E Victini",
+   "price": 92.9,
+   "listPrice": null,
+   "seller": "POKÉMON",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:09Z"
+  },
+  {
+   "productId": "c30-deck-espeon",
+   "item": "MLB5601050117",
+   "title": "Baralho De Batalha Pokémon Tcg 30 Anos - Espeon Ex",
+   "price": 119.99,
+   "listPrice": 169.99,
+   "seller": "POKÉMON",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:09Z"
+  },
+  {
+   "productId": "c30-deck-espeon",
+   "item": "MLB8134672428",
+   "title": "Baralho Batalha Pokemon Celebração 30 Anos Espeon Ex Cartas",
+   "price": 138.95,
+   "listPrice": null,
+   "seller": "POKÉMON",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:09Z"
+  },
+  {
+   "productId": "me06-desafio",
+   "item": "MLB8173610554",
+   "title": "Box Desafio Estratégico Reinado Delta Me06 Pokemon Tcg",
+   "price": 139.9,
+   "listPrice": null,
+   "seller": "POKÉMON",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:09Z"
+  },
+  {
+   "productId": "me06-desafio",
+   "item": "MLB8183199320",
+   "title": "Pokémon Desafio Estratégico Coleção Reinado Delta Copag Port",
+   "price": 139.9,
+   "listPrice": null,
+   "seller": "COPAG",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:08Z"
+  },
+  {
+   "productId": "me06-desafio",
+   "item": "MLB8157753622",
+   "title": "Pokemon Tcg Desafio Estratégico Reinado Delta Me 06 - Copag",
+   "price": 139.99,
+   "listPrice": null,
+   "seller": "COPAG por BOX DA LEITURA",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:09Z"
+  },
+  {
+   "productId": "me06-desafio",
+   "item": "MLB8171294646",
+   "title": "Desafio Estratégico Megaevolução Reinado Delta Pokémon",
+   "price": 145.25,
+   "listPrice": 152.9,
+   "seller": "COPAG",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:09Z"
+  },
+  {
+   "productId": "c30-colecao_porta_retrato",
+   "item": "MLB5618163499",
+   "title": "Pokemon Box Coleção 30 Anos Ditto Porta Retrato - Pré-venda",
+   "price": 499.9,
+   "listPrice": null,
+   "seller": "COPAG",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:09Z"
+  },
+  {
+   "productId": "c30-colecao_premium-umbreon",
+   "item": "MLB8184021306",
+   "title": "Celebração de 30 anos – Box coleção Celebração de 30 anos Umbreon (UPC)",
+   "price": 1185,
+   "listPrice": 1299,
+   "seller": "POKÉMON",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:10Z"
+  },
+  {
+   "productId": "c30-colecao_premium-umbreon",
+   "item": "MLB8205417982",
+   "title": "Box Pokémon Upc - Ultra Premium Coleção 30 Anos Umbreon",
+   "price": 1260,
+   "listPrice": null,
+   "seller": "POKÉMON",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:09Z"
+  },
+  {
+   "productId": "c30-colecao_premium-umbreon",
+   "item": "MLB8184404922",
+   "title": "Box Ultra Premium Upc Celebração De 30 Anos Umbreon - Copag",
+   "price": 1274,
+   "listPrice": null,
+   "seller": "COPAG",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:09Z"
+  },
+  {
+   "productId": "c30-colecao_premium-umbreon",
+   "item": "MLB5672543403",
+   "title": "Box Pokémon Ultra Premium Coleção 30 Anos - Upc Umbreon Ex",
+   "price": 1300,
+   "listPrice": null,
+   "seller": "POKÉMON",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:09Z"
+  },
+  {
+   "productId": "c30-colecao_premium-umbreon",
+   "item": "MLB5732301853",
+   "title": "Box Ultra Premium Upc Celebração De 30 Anos Umbreon - Copag",
+   "price": 1415,
+   "listPrice": 1490,
+   "seller": "COPAG",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:09Z"
+  },
+  {
+   "productId": "me06-etb-en",
+   "item": "MLB5704382213",
+   "title": "Pokémon Delta Reign Elite Trainer Box Megaevolution Inglês",
+   "price": 450,
+   "listPrice": null,
+   "seller": null,
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:06Z"
+  },
+  {
+   "productId": "me06-etb-en",
+   "item": "MLB8029911300",
+   "title": "Pokemon Tcg: Delta Reign Me06 -elite Trainer Box - Ing",
+   "price": 459,
+   "listPrice": null,
+   "seller": "COPAG",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:08Z"
+  },
+  {
+   "productId": "c30-etb",
+   "item": "MLB7829661648",
+   "title": "Pokémon TCG Box Etb Coleção Treinador Avançado Celebração de 30 Anos Pt-Br",
+   "price": 739,
+   "listPrice": null,
+   "seller": null,
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:09Z"
+  },
+  {
+   "productId": "me06-colecao_ex-mega-rayquaza",
+   "item": "MLB5686221097",
+   "title": "Box Pokémon Tcg Mega Rayquaza Ex 66 Cartas Reinado Delta",
+   "price": 194,
+   "listPrice": null,
+   "seller": "COPAG",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:09Z"
+  },
+  {
+   "productId": "me06-colecao_ex-mega-rayquaza",
+   "item": "MLB8174160588",
+   "title": "Box Pokémon Tcg Mega Rayquaza Ex 66 Cartas Reinado Delta",
+   "price": 199,
+   "listPrice": null,
+   "seller": "COPAG",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:08Z"
+  },
+  {
+   "productId": "me06-combo3",
+   "item": "MLB5686494545",
+   "title": "Pokémon Combo 3 Boosters Unitários Reinado Delta",
+   "price": 50.9,
+   "listPrice": null,
+   "seller": "POKÉMON",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:08Z"
+  },
+  {
+   "productId": "me02-blister3",
+   "item": "MLB5691892035",
+   "title": "Blister Triplo Pokémon Megaevolução Fogo Fantasmagórico Português Cottonee",
+   "price": 48.2,
+   "listPrice": null,
+   "seller": "POKÉMON",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:55:58Z"
+  },
+  {
+   "productId": "me03-etb-en",
+   "item": "MLB5709632785",
+   "title": "Pokémon TCG: Elite Trainer Box Perfect Order em Inglês",
+   "price": 377.15,
+   "listPrice": 529,
+   "seller": "POKÉMON",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:08Z"
+  },
+  {
+   "productId": "c30-colecao_ex-greninja",
+   "item": "MLB5721090967",
+   "title": "Box Pokémon Greninja Ex Celebração 30 Anos Copag Pt-br",
+   "price": 419.9,
+   "listPrice": null,
+   "seller": "COPAG",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:09Z"
+  },
+  {
+   "productId": "c30-colecao_premium",
+   "item": "MLB5734734761",
+   "title": "Box Ultra Premium Collection Pokémon Celebração 30 Anos(dia)",
+   "price": 1250,
+   "listPrice": null,
+   "seller": "COPAG",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:09Z"
+  },
+  {
+   "productId": "c30-colecao_premium",
+   "item": "MLB5728513941",
+   "title": "Box Ultra Premium Collection Pokémon Celebração 30 Anos(dia)",
+   "price": 1280,
+   "listPrice": null,
+   "seller": "COPAG",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:09Z"
+  },
+  {
+   "productId": "c30-colecao_premium",
+   "item": "MLB8205414806",
+   "title": "Box Pokémon Ultra Premium Coleção 30 Anos Espeon",
+   "price": 1349,
+   "listPrice": null,
+   "seller": "COPAG",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:09Z"
+  },
+  {
+   "productId": "c30-colecao_premium",
+   "item": "MLB8205414816",
+   "title": "Box Ultra Premium Collection Pokémon Celebração 30 Anos(dia)",
+   "price": 1349,
+   "listPrice": null,
+   "seller": "COPAG",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:09Z"
+  },
+  {
+   "productId": "c30-colecao_premium",
+   "item": "MLB8173516062",
+   "title": "Ultra Premium Box Coleção Celebração De 30 Anos Espeon Pt",
+   "price": 1399,
+   "listPrice": null,
+   "seller": "COPAG",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:09Z"
+  },
+  {
+   "productId": "sv8_5-booster",
+   "item": "MLB5741389749",
+   "title": "Booster Avulso Evoluções Prismáticas Pokémon Tcg",
+   "price": 75,
+   "listPrice": null,
+   "seller": "COPAG",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:06Z"
+  },
+  {
+   "productId": "c30-colecao_premium-espeon",
+   "item": "MLB8100436442",
+   "title": "Box Ultra Premium - Celebração De 30 Anos - Espeon Upc Br",
+   "price": 1493,
+   "listPrice": 1799,
+   "seller": "COPAG por RCTCG",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:09Z"
+  },
+  {
+   "productId": "c30-colecao_premium-espeon",
+   "item": "MLB5746232901",
+   "title": "Box Ultra Premium Celebração De 30 Anos Espeon Ex",
+   "price": 1500,
+   "listPrice": null,
+   "seller": "COPAG",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:09Z"
+  },
+  {
+   "productId": "me02-blister4",
+   "item": "MLB6062595152",
+   "title": "Blister Quadruplo Fogo Fantasmagórico Pokémon Tcg Sneasel Português",
+   "price": 59.23,
+   "listPrice": 78.98,
+   "seller": "COPAG por Beltaf",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:00Z"
+  },
+  {
+   "productId": "sv8-box36",
+   "item": "MLB7862858424",
+   "title": "Display Booster Box com 36 Pacotes Pokémon TCG Fagulhas Impetuosas De Cartas Copag Escarlate e Violeta",
+   "price": 1300,
+   "listPrice": null,
+   "seller": "COPAG",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:09Z"
+  },
+  {
+   "productId": "c30-colecao_miniatura",
+   "item": "MLB8010853466",
+   "title": "Box Coleção Com Miniatura Mew Celebração 30 Anos Copag",
+   "price": 424.9,
+   "listPrice": null,
+   "seller": "COPAG por Psz3D",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:09Z"
+  },
+  {
+   "productId": "c30-colecao_miniatura",
+   "item": "MLB8021262364",
+   "title": "Box Pokémon 30 Anos Mew Mewtwo Miniatura 5 Boosters Copag",
+   "price": 439.9,
+   "listPrice": 589.9,
+   "seller": "COPAG",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:09Z"
+  },
+  {
+   "productId": "me06-box36-en",
+   "item": "MLB8029184348",
+   "title": "Booster Box Pokémon Delta Reign Mega Evolution 36 Packs En",
+   "price": 1559,
+   "listPrice": null,
+   "seller": "POKÉMON",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:09Z"
+  },
+  {
+   "productId": "c30-deck-umbreon",
+   "item": "MLB8037096852",
+   "title": "Deck De Batalha Umbreon Ex Pokémon 30 Anos Baralho",
+   "price": 149.9,
+   "listPrice": null,
+   "seller": "COPAG",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:09Z"
+  },
+  {
+   "productId": "me06-combo18",
+   "item": "MLB8044343222",
+   "title": "Combo Booster Pokémon Reinado Delta 18 Pacotes Me06 Copag",
+   "price": 199,
+   "listPrice": null,
+   "seller": "POKÉMON",
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:10Z"
+  },
+  {
+   "productId": "me04-desafio",
+   "item": "MLB8110989676",
+   "title": "Pokémon TCG: Kit de Pré-Lançamento Desafio Estratégico Caos Ascendente em Português",
+   "price": 164.9,
+   "listPrice": null,
+   "seller": null,
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:08Z"
+  },
+  {
+   "productId": "me02-combo",
+   "item": "MLB8165487480",
+   "title": "Pokémon Combo Booster Fogo Fantasmagórico - Copag",
+   "price": 399.9,
+   "listPrice": null,
+   "seller": null,
+   "freeShipping": null,
+   "capturedAt": "2026-12-21T18:56:03Z"
   }
  ],
  "updatedAt": "2026-12-21"
