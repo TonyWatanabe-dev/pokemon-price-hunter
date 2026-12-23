@@ -24,7 +24,7 @@ t('só promoção, leitura recente, disponível, um por produto e loja', () => {
     sh('2', 'p1', 99, null),       // mais caro que o 95 da mesma loja/produto: sai
     sh('3', 'p2', 60, null),       // acima do msrp: sai
     sh('4', 'p3', 29, null),       // sem msrp, abaixo do melhor do site: entra
-    sh('5', 'p1', 80, null, 30),   // leitura de 30 h: sai
+    sh('5', 'p1', 80, null, 50),   // leitura de 50 h: sai (janela de 48 h desde 23/12/2026)
   ], amazon: [am('A1', 'p1', 90), am('A2', 'p1', 70, 'Não disponível'), am('A3', 'p9', 1), am('A4', 'p2', null)] });
   assert.deepEqual(r.map((x) => x.ofertaId), ['amazon:A1', 'shopee:1', 'shopee:4'], 'maior desconto primeiro');
   assert.equal(r.find((x) => x.ofertaId === 'shopee:1').efetivo, 95);

@@ -7,7 +7,7 @@
 // O robô não lê Shopee nem Amazon: os preços vêm das leituras manuais com link de afiliado do dono
 // (leituras de Shopee e Amazon carregadas por api/_lib/affiliates.mjs). Por isso, diferente das ofertas do ML
 // (frescor de 30 min), aqui vale:
-//   • só leitura das últimas `maxHoras` (24 h, ou 72 h na janela em que a API do ML está barrada — veja
+//   • só leitura das últimas `maxHoras` (48 h, ou 72 h na janela em que a API do ML está barrada — veja
 //     JANELA_ML_BARRADO abaixo), e o post diz quando o preço foi lido (acima de 48 h ele diz também há quantos dias);
 //   • só promoção: preço efetivo (com cupom da Shopee, quando houver) até o preço sugerido da Copag (msrp) ou até o
 //     menor preço em estoque do site para o mesmo produto;
@@ -31,7 +31,8 @@ const H = 3600e3;
 // 48 h (`avisoLeitura`), e em período de promoção com fim marcado o certo é apertar a janela por
 // SOCIAL_EXTERNAS_HORAS, não confiar nos 72 h.
 export const JANELA_ML_BARRADO = { de: '2026-11-29T00:00:00-03:00', ate: '2026-12-20T23:59:59-03:00' };
-export const HORAS_PADRAO = 24;
+// 23/12/2026, decisão do dono ("o grupo não está postando"): fora da janela, de 24 h para 48 h, o mesmo prazo do site.
+export const HORAS_PADRAO = 48;
 export const HORAS_ML_BARRADO = 72;
 // Acima disso o post diz há quantos dias o preço foi lido, não só a data.
 export const HORAS_AVISO_FORTE = 48;
