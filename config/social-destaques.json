@@ -1,5 +1,5 @@
 {
- "_nota": "Anúncios em destaque nos grupos (Telegram/WhatsApp), pedido do dono em 16/12/2026: saem `vezesPorDia` vezes por dia, com `gapHoras` entre os envios, e `preVenda: true` deixa a pré-venda virar post (por padrão só estoque confirmado sai). Chave = id do anúncio ML. Só vale para oferta que já existe, tem o link do dono e passa na elegibilidade; não cria oferta nem link. Lido por src/agents/social/destaques.js.",
+ "_nota": "Anúncios em destaque nos grupos (Telegram/WhatsApp), pedido do dono em 16/12/2026: saem `vezesPorDia` vezes por dia, com `gapHoras` entre os envios, e `preVenda: true` deixa a pré-venda virar post (por padrão só estoque confirmado sai). Chave = id do anúncio ML, ou amazon:<ASIN>. Só vale para oferta que já existe, tem o link do dono e passa na elegibilidade; não cria oferta nem link. Lido por src/agents/social/destaques.js.",
  "itens": [
   {
    "item": "MLB5716872975",
@@ -21,6 +21,14 @@
    "vezesPorDia": 2,
    "gapHoras": 6,
    "preVenda": false
+  },
+  {
+   "item": "amazon:B0HFNSM2T3",
+   "nome": "Blister Duplo 30 Anos (Amazon)",
+   "vezesPorDia": 3,
+   "gapHoras": 4,
+   "preVenda": false,
+   "prioridade": true
   }
  ]
 }
