@@ -57,7 +57,8 @@ export function planejar(candidatos, diario, { now = Date.now(), regras = REGRAS
   if (regras.silencio && hora >= regras.silencio[0] && hora < regras.silencio[1]) return { enviar: [], motivo: 'madrugada: só ofertas novas' };
   if (!regras.intervaloAntesNovas && ultimo != null && now - ultimo < regras.intervaloMin * 60e3) return { enviar: [], motivo: `intervalo de ${regras.intervaloMin} min ainda não passou` };
   const afilPronto = ultimoAfil == null || now - ultimoAfil >= (regras.afiliadoIntervaloMin ?? 0) * 60e3;
-  const afil = afilPronto ? unicos.find((c) => c.afiliado && livre(c)) : null;
+  // destaque com `prioridade` passa na frente da fila assim que o intervalo dele libera (23/12/2026)
+  const afil = afilPronto ? (unicos.find((c) => c.afiliado && destaqueDe(c.oferta, regras.destaques)?.prioridade && livre(c)) ?? unicos.find((c) => c.afiliado && livre(c))) : null;
   if (afil) return { enviar: [afil], motivo: 'link de afiliado (ciclo de 24 h)' };
   const outra = unicos.find((c) => !c.afiliado && livre(c));
   if (outra) return { enviar: [outra], motivo: 'próxima da fila (sai uma vez só)' };
