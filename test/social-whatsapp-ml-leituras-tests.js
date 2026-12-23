@@ -20,8 +20,8 @@ t('lerLeituras: só item MLB com link meli.la', () => {
 });
 
 t('mesma regra das externas: recente, promoção, um por produto', () => {
-  const r = ofertasExternas({ now: NOW, products, offers: [], ml: [ml('MLB1', 'me05-blister3', 29.9), ml('MLB2', 'me05-blister3', 39), ml('MLB3', 'me05-blister4', 60), ml('MLB4', 'me05-blister4', 40, 30)] });
-  assert.deepEqual(r.map((x) => x.ofertaId), ['mercadolivre:MLB1'], 'mais barato do produto; acima do msrp e leitura de 30 h saem');
+  const r = ofertasExternas({ now: NOW, products, offers: [], ml: [ml('MLB1', 'me05-blister3', 29.9), ml('MLB2', 'me05-blister3', 39), ml('MLB3', 'me05-blister4', 60), ml('MLB4', 'me05-blister4', 40, 50)] });
+  assert.deepEqual(r.map((x) => x.ofertaId), ['mercadolivre:MLB1'], 'mais barato do produto; acima do msrp e leitura de 50 h saem (janela de 48 h desde 23/12/2026)');
   const c = candidatoExterno(r[0], { now: NOW }); const w = legendaWhatsApp(c.item.texto);
   assert.equal(c.loja, 'mercadolivre'); assert.equal(c.itemMl, 'MLB1'); assert.equal(c.afiliado, true);
   assert.match(w, /Mercado Livre\nhttps:\/\/meli\.la\/1/); assert.match(w, /🕒 Preço lido em 06\/11 às 10:00/);

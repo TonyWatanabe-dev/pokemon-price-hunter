@@ -60,7 +60,7 @@ export function fotoAcervoJpeg(productId, saida, { run = spawnSync, dir } = {}) 
 /** Fila do WhatsApp (02/11/2026, pedido do dono): só link de afiliado, só promoção, revezando ML → Shopee → Amazon.
  *  ML: ofertas do robô com afiliado abaixo do preço sugerido da Copag (discount) ou da média do mercado (vsMarket),
  *  maior desconto primeiro, um anúncio por produto.
- *  Shopee/Amazon: leituras manuais das últimas 24 h que são promoção (src/agents/social/externas.js); os arquivos vêm
+ *  Shopee/Amazon: leituras manuais das últimas 48 h que são promoção (src/agents/social/externas.js); os arquivos vêm
  *  de --shopee/--amazon, passados pelo workflow (sem eles, só ML).
  *  ML fora do catálogo (06/11): planilha do dono via --ml, mesma regra; anúncio que o robô ou a campanha já têm não repete.
  *  SOCIAL_EXTERNAS=0 desliga Shopee/Amazon. A comissão não muda a ordem: dentro de cada loja vale o desconto. */
