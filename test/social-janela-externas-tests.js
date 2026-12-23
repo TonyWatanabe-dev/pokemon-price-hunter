@@ -6,17 +6,17 @@ import { horasExternas, ofertasExternas, candidatoExterno, HORAS_PADRAO, HORAS_M
 import { candidatosWhatsApp } from '../tools/social-whatsapp.mjs';
 
 const DENTRO = Date.parse('2026-12-01T18:00:00Z');
-const FORA = Date.parse('2026-12-25T18:00:00Z');
+const FORA = Date.parse('2027-02-15T18:00:00Z');
 let n = 0; const t = (nome, fn) => { try { fn(); n++; } catch (e) { e.message = `[${nome}] ${e.message}`; throw e; } };
 
-t('horasExternas: 72 h na janela, 24 h fora, nas duas pontas', () => {
+t('horasExternas: 168 h na janela, 24 h fora, nas duas pontas', () => {
   assert.equal(horasExternas(DENTRO), HORAS_ML_BARRADO);
   assert.equal(horasExternas(FORA), HORAS_PADRAO);
   assert.equal(horasExternas(Date.parse(JANELA_ML_BARRADO.de)), HORAS_ML_BARRADO);
   assert.equal(horasExternas(Date.parse(JANELA_ML_BARRADO.ate)), HORAS_ML_BARRADO);
   assert.equal(horasExternas(Date.parse(JANELA_ML_BARRADO.de) - 1), HORAS_PADRAO);
   assert.equal(horasExternas(Date.parse(JANELA_ML_BARRADO.ate) + 1), HORAS_PADRAO);
-  assert.ok(HORAS_ML_BARRADO === 72 && HORAS_PADRAO === 24, 'janela de 3 dias (07/12/2026) contra 24 h fora dela');
+  assert.ok(HORAS_ML_BARRADO === 168 && HORAS_PADRAO === 24, 'janela de 7 dias contra 24 h fora dela');
 });
 
 const products = [{ id: 'me05-blister3', name: 'Blister Triplo ME05', msrp: 42.99, image: 'https://img/b3.jpg' }];
@@ -28,8 +28,8 @@ t('leitura de 36 h entra na janela e fica de fora depois dela', () => {
   assert.equal(dentro.length, 1, '36 h < 72 h');
   const fora = ofertasExternas({ now: FORA, products, offers: [], ml: [leitura(36, FORA)], maxHoras: horasExternas(FORA) });
   assert.equal(fora.length, 0, '36 h > 24 h');
-  assert.equal(ofertasExternas({ now: DENTRO, products, offers: [], ml: [leitura(50, DENTRO)], maxHoras: horasExternas(DENTRO) }).length, 1, '50 h entra desde 07/12 (janela de 3 dias)');
-  assert.equal(ofertasExternas({ now: DENTRO, products, offers: [], ml: [leitura(80, DENTRO)], maxHoras: horasExternas(DENTRO) }).length, 0, '80 h não entra nem na janela');
+  assert.equal(ofertasExternas({ now: DENTRO, products, offers: [], ml: [leitura(50, DENTRO)], maxHoras: horasExternas(DENTRO) }).length, 1, '50 h entra (janela de 7 dias)');
+  assert.equal(ofertasExternas({ now: DENTRO, products, offers: [], ml: [leitura(200, DENTRO)], maxHoras: horasExternas(DENTRO) }).length, 0, '200 h não entra nem na janela');
 });
 
 t('candidatosWhatsApp usa a janela pelo now; SOCIAL_EXTERNAS_HORAS manda mais', () => {

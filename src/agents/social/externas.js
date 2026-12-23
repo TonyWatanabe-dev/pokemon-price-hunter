@@ -30,9 +30,9 @@ const H = 3600e3;
 // volta a subir e a leitura velha engana. Daí o preço de postar 3 dias: o aviso da idade fica mais forte acima de
 // 48 h (`avisoLeitura`), e em período de promoção com fim marcado o certo é apertar a janela por
 // SOCIAL_EXTERNAS_HORAS, não confiar nos 72 h.
-export const JANELA_ML_BARRADO = { de: '2026-11-29T00:00:00-03:00', ate: '2026-12-20T23:59:59-03:00' };
+export const JANELA_ML_BARRADO = { de: '2026-11-29T00:00:00-03:00', ate: '2027-01-31T23:59:59-03:00' };
 export const HORAS_PADRAO = 24;
-export const HORAS_ML_BARRADO = 72;
+export const HORAS_ML_BARRADO = 168;
 // Acima disso o post diz há quantos dias o preço foi lido, não só a data.
 export const HORAS_AVISO_FORTE = 48;
 

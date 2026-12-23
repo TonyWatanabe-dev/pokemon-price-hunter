@@ -58,7 +58,7 @@ function urlDados(arquivo) {
 }
 
 // ---------------------------------------------------------------- buscas feitas (popup: ✓ / pendente)
-const VALIDADE_BUSCA_MS = 48 * 3600 * 1000; // mesma validade das leituras manuais no site
+const VALIDADE_BUSCA_MS = 7 * 24 * 3600 * 1000; // mesma validade das leituras manuais no site
 /** Chave estável de uma busca: ML pelo caminho, Shopee pelo keyword, Amazon pelo k (minúsculo, sem acento de codificação). */
 function chaveBusca(url) {
   let u;
