@@ -1,6 +1,6 @@
 {
  "program": "mercadolivre",
- "updatedAt": "2026-12-22",
+ "updatedAt": "2026-12-23",
  "regras": "Planilha do dono com preço e link de afiliado meli.la de anúncios do Mercado Livre. Só selado casado por src/match.js com um produto do site. Usada só pela fila do WhatsApp (src/agents/social/externas.js): vale 24 h a partir de capturedAt e só entra como promoção (até o sugerido Copag ou o menor preço do site), passando pelo foco em economia. Anúncio que o robô ou a campanha já têm não repete. Nunca lida pelo site, ranking ou Opportunity Score.",
  "origem": "Planilha do dono de 06/11/2026 (lote das 10h, 1.516 linhas). Horário do arquivo em Brasília, gravado em UTC. Leitura de 2026-11-06T13:11:00Z a 2026-11-06T13:21:00Z. Fora: 567 produto não identificado, 116 recusado pelo matcher, 89 produto fora do site, 55 preço ilegível, 10 sem link, 72 acessório. 25/11/2026 (08:13–08:16 BRT): 2 anúncios lidos por Claude no Chrome do dono (página do anúncio: novo, +50 disponíveis, preço igual ao de 23/11), link meli.la do mapa de afiliados; teste com a API do ML barrada em /products/{id}/items. 25/11/2026 (15:40 UTC, pedido do dono com foco em Black Friday): os 460 anúncios do ML com link de afiliado do dono relidos por Claude no Chrome do dono, na página do próprio anúncio (catálogo + pdp_filters=item_id), porque a API do ML segue barrada (403 PolicyAgent). Blisters primeiro. Entraram 440 com preço e compra liberada (290 'Estoque disponível'; 150 confirmados no buybox: 148 'Última em estoque!' e 2 com quantidade); 20 ficaram de fora por não ter preço na página (anúncio sem oferta ativa).",
  "ofertas": [
@@ -14682,7 +14682,7 @@
    "title": "Box Ultra Premium Collection Pokémon Celebração 30 Anos(dia)",
    "url": "https://meli.la/24Tkuba",
    "price": 1250,
-   "capturedAt": "2026-12-22T01:06:02Z"
+   "capturedAt": "2026-12-23T01:24:29Z"
   },
   {
    "item": "MLB5728513941",
@@ -14690,7 +14690,7 @@
    "title": "Box Ultra Premium Collection Pokémon Celebração 30 Anos(dia)",
    "url": "https://meli.la/1T3Xg3E",
    "price": 1280,
-   "capturedAt": "2026-12-21T18:56:09Z"
+   "capturedAt": "2026-12-23T01:24:29Z"
   },
   {
    "item": "MLB8205414806",
@@ -14698,7 +14698,7 @@
    "title": "Box Pokémon Ultra Premium Coleção 30 Anos Espeon",
    "url": "https://meli.la/2pybq43",
    "price": 1349,
-   "capturedAt": "2026-12-22T01:06:02Z"
+   "capturedAt": "2026-12-23T01:24:29Z"
   },
   {
    "item": "MLB8205414816",
@@ -14714,7 +14714,7 @@
    "title": "Ultra Premium Box Coleção Celebração De 30 Anos Espeon Pt",
    "url": "https://meli.la/2mzeENL",
    "price": 1399,
-   "capturedAt": "2026-12-21T18:56:09Z"
+   "capturedAt": "2026-12-23T01:24:29Z"
   },
   {
    "item": "MLB5741389749",

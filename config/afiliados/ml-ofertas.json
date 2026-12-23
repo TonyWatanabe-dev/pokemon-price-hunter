@@ -9872,7 +9872,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-22T01:06:02Z"
+   "capturedAt": "2026-12-23T01:24:29Z"
   },
   {
    "productId": "c30-colecao_premium",
@@ -9882,7 +9882,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-21T18:56:09Z"
+   "capturedAt": "2026-12-23T01:24:29Z"
   },
   {
    "productId": "c30-colecao_premium",
@@ -9892,7 +9892,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-22T01:06:02Z"
+   "capturedAt": "2026-12-23T01:24:29Z"
   },
   {
    "productId": "c30-colecao_premium",
@@ -9912,7 +9912,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-21T18:56:09Z"
+   "capturedAt": "2026-12-23T01:24:29Z"
   },
   {
    "productId": "sv8_5-booster",
@@ -10035,5 +10035,5 @@
    "capturedAt": "2026-12-21T18:56:03Z"
   }
  ],
- "updatedAt": "2026-12-22"
+ "updatedAt": "2026-12-23"
 }
