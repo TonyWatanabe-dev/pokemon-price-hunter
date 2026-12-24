@@ -1,0 +1,21 @@
+[
+  {
+    "t": "2026-12-23T21:00:40.852Z",
+    "productId": "c30-blister2",
+    "offerId": "2410275cb73e",
+    "storeName": "Amazon",
+    "to": 57.26,
+    "msrp": 69.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-23T21:00:40.852Z",
+    "productId": "c30-blister2",
+    "offerId": "2410275cb73e",
+    "storeName": "Amazon",
+    "to": 57.26,
+    "msrp": 69.99,
+    "type": "lowest",
+    "from": 69.99
+  }
+]
