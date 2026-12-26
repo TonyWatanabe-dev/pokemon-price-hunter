@@ -1,6 +1,6 @@
 {
  "program": "shopee",
- "updatedAt": "2026-12-21",
+ "updatedAt": "2026-12-26",
  "regras": "Links de afiliado da Shopee gerados pelo dono no Portal de Afiliados (Link personalizado), um por produto. Chave = loja/item do anúncio (shopee.com.br/product/<loja>/<item>). Lido só por api/_lib/affiliates.mjs. Usado para trocar o destino de pistas (e, depois, ofertas) da Shopee pelo link do dono; sem preço aqui.",
  "links": {
   "524630721/58222223393": "https://s.shopee.com.br/3LSiZ2FtQd",
@@ -879,6 +879,31 @@
   "454657733/22995390183": "https://s.shopee.com.br/8Ks2Hs8mb8",
   "454657733/58270093703": "https://s.shopee.com.br/8VBSUB89GB",
   "474208366/58218652461": "https://s.shopee.com.br/2BHOwXWG6y",
-  "810975905/58212905674": "https://s.shopee.com.br/20xykEWtRx"
+  "810975905/58212905674": "https://s.shopee.com.br/20xykEWtRx",
+  "1061459383/22395379480": "https://s.shopee.com.br/2BHWVe8cqg",
+  "1146638389/58211184935": "https://s.shopee.com.br/20y6JL9GBf",
+  "1896427486/22899871871": "https://s.shopee.com.br/1qeg729tWe",
+  "1898512315/58222233580": "https://s.shopee.com.br/1gLFujAWrd",
+  "1266314985/58273868318": "https://s.shopee.com.br/1W1piQBACc",
+  "340675874/53823289446": "https://s.shopee.com.br/W9IWbadMT",
+  "1614033259/58276265523": "https://s.shopee.com.br/1D1vgcXNO",
+  "431953288/45722998501": "https://s.shopee.com.br/BWS7zbu2R",
+  "1614033259/58276271604": "https://s.shopee.com.br/AUweQyyZ4S",
+  "1749612577/58221220963": "https://s.shopee.com.br/AKdEEfzCPR",
+  "486889027/58225726776": "https://s.shopee.com.br/5frOg73DxH",
+  "893222146/58275128061": "https://s.shopee.com.br/7KzcfAwsZd",
+  "1914534534/58224292565": "https://s.shopee.com.br/7pvtG5uyYk",
+  "319602264/58223074558": "https://s.shopee.com.br/7pvtG6PuYQ",
+  "327192534/58216557717": "https://s.shopee.com.br/7fcT3nQXtP",
+  "394056165/58274984169": "https://s.shopee.com.br/8AYjeiOdsW",
+  "540832122/58273548416": "https://s.shopee.com.br/80FJSPPHDV",
+  "714969484/58272408585": "https://s.shopee.com.br/8VBa3KNNCc",
+  "340675874/45973404920": "https://s.shopee.com.br/5qAosR2Fpj",
+  "431953288/46723266177": "https://s.shopee.com.br/60UF4k1cUm",
+  "445721324/44078796503": "https://s.shopee.com.br/6AnfH30z9p",
+  "714969484/58223203233": "https://s.shopee.com.br/6L75TM0Los",
+  "454657733/58275810836": "https://s.shopee.com.br/6VQVfeziTv",
+  "714969484/58219770495": "https://s.shopee.com.br/2VuMuJjKWn",
+  "714969484/58222384727": "https://s.shopee.com.br/20y6JOlEXi"
  }
 }

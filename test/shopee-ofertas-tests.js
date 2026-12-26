@@ -14,7 +14,8 @@ assert.equal(doc.program, 'shopee');
 assert.ok(Array.isArray(doc.ofertas) && doc.ofertas.length > 0);
 const seen = new Set();
 for (const o of doc.ofertas) {
-  assert.deepEqual(Object.keys(o).sort(), ['capturedAt', 'item', 'price', 'priceCupom', 'productId', 'seller', 'selo', 'stockNote', 'title', 'url'], o.item);
+  assert.ok(o.precoPix === undefined || o.precoPix === true, o.item);   // 26/12/2026: marca opcional, preço lido é o do Pix
+  assert.deepEqual(Object.keys(o).filter((k) => k !== 'precoPix').sort(), ['capturedAt', 'item', 'price', 'priceCupom', 'productId', 'seller', 'selo', 'stockNote', 'title', 'url'], o.item);
   assert.match(o.item, /^\d+\/\d+$/); assert.ok(!seen.has(o.item), `anúncio repetido ${o.item}`); seen.add(o.item);
   assert.equal(o.url, links[o.item], `${o.item}: url tem de ser o link do dono em shopee.json`);
   assert.match(o.url, /^https:\/\/s\.shopee\.com\.br\/[A-Za-z0-9]+$/);

@@ -149,7 +149,9 @@ export function ofertasManuaisParceiras({ now = new Date(), maxHoras = 48, produ
     return {
       id: idDe(storeId, extra.url), productId: e.productId, matchConfidence: 1, storeId, storeName, storeKind: 'marketplace',
       seller: e.seller || null, sellerId: null, sellerKind: 'marketplace_seller', title: e.title, url: extra.url, image: null, sku: extra.sku, ean: null,
-      prices: { base: price }, listPrice: null, price, priceKind: 'base', priceKindLabel: 'preço da loja',
+      ...(e.precoPix === true
+        ? { prices: { pix: price }, listPrice: null, price, priceKind: 'pix', priceKindLabel: 'Pix' }   // 26/12/2026: leitura da Shopee cujo preço é o do Pix
+        : { prices: { base: price }, listPrice: null, price, priceKind: 'base', priceKindLabel: 'preço da loja' }),
       shipping: null, shippingKnown: false, shippingAt: null, shippingError: null, total: price, perBooster: null,
       stock: 'IN_STOCK', availableFrom: null, quantity: extra.quantity ?? null, sourceType: 'manual_afiliado', source_url: extra.url, source_timestamp: at,
       firstSeen: at, stale: false, confirmed: true, manual: true, capturedAt: at, ...(extra.campos || {}),
@@ -223,10 +225,11 @@ export function gravarCaptura(sel, { dir = null, seco = false, hoje = new Date()
       if (!url) { const [sh, item] = it.id.split('/'); semLink.shopee.push(`https://shopee.com.br/product/${sh}/${item}`); continue; }
       // Mesma regra da Amazon (27/11/2026): preço só entra com vendedor conhecido; a captura da busca nem sempre traz o nome,
       // e aí vale o vendedor que já estava na linha. Sem nenhum dos dois, a leitura fica de fora.
-      const vendedorSh = it.vendedor || (shArq.ofertas.find((x) => x.item === it.id) || {}).seller || null;
+      const antesSh = shArq.ofertas.find((x) => x.item === it.id) || {};
+      const vendedorSh = it.vendedor || antesSh.seller || null;
       if (it.preco != null && !vendedorSh) { semVendedor.shopee.push(it.id); continue; }
       // priceCupom zera na releitura: o preço com cupom era do preço antigo e passaria a valer mais que o novo.
-      upsert(shArq.ofertas, 'item', { productId: it.productId, item: it.id, title: it.titulo, url, price: it.preco, priceCupom: null, seller: vendedorSh, stockNote: null, capturedAt: it.capturadoEm });
+      upsert(shArq.ofertas, 'item', { productId: it.productId, item: it.id, title: it.titulo, url, price: it.preco, priceCupom: null, seller: vendedorSh, selo: antesSh.selo ?? null, stockNote: null, capturedAt: it.capturadoEm });
       gravados.shopee++;
     } else if (it.loja === 'amazon') {
       const ex = (am.links || []).find((x) => x.asin === it.id);
