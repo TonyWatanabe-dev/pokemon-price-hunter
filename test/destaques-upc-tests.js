@@ -80,7 +80,8 @@ t('planejador: oferta comum com afiliado continua 1 vez por dia; WhatsApp herda 
 });
 
 t('cupom BDMEL18: R$ 964 sobre o Pix de R$ 1.044,99, só no vendedor Pokémon e a partir de R$ 1.000', () => {
-  const cupons = JSON.parse(fs.readFileSync(new URL('../config/social-cupons.json', import.meta.url), 'utf8')).cupons;
+  // cupom vencido em 18/12 saiu de config/social-cupons.json em 26/12/2026; a regra continua testada com ele fixo aqui
+  const cupons = [{ loja: 'mercadolivre', escopo: 'vendedor', tipo: 'reais', valor: 80.99, minimo: 1000, vendedor: 'Pokémon', codigo: 'BDMEL18', validoAte: '2026-12-18' }];
   const hoje = Date.parse('2026-12-16T20:00:00Z');
   const r = melhorCupom({ loja: 'mercadolivre', preco: 1044.99, seller: 'Pokémon' }, cupons, hoje);
   assert.equal(r.cupom.codigo, 'BDMEL18'); assert.equal(r.final, 964);

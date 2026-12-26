@@ -242,3 +242,11 @@ Pedido do dono: pôr o link de afiliado dele nas três capturas do dia, publicar
 ## 26/12/2026: Telegram também usa as leituras manuais (48 h)
 
 O grupo do Telegram estava sem postar ("Elegíveis agora: 0"): só aceitava oferta com frescor "atual" (30 min), e a captura do dono chega ao robô depois disso. Agora `tools/social-telegram-auto.mjs` recebe `--shopee`, `--amazon` e `--ml` e usa a mesma seleção do WhatsApp (`candidatosWhatsApp`: 48 h, foco em economia, cupom), no ritmo do Telegram (`REGRAS`). O post diz quando o preço foi lido e, na Shopee com `precoPix`, "no Pix". Para voltar atrás: `SOCIAL_EXTERNAS=0` (vale para os dois grupos) ou tirar os três parâmetros do workflow.
+
+## 26/12/2026 (tarde): segundo lote de capturas e cupons vigentes nos grupos
+
+- **Links novos:** 16 do ML (etiqueta `tcgpricehunter`) e 30 da Shopee (Sub ID `tcgpricehunter`, 902 → 932). Vendedor, Pix, estoque e cupom da Shopee conferidos na página de cada anúncio novo. Ficaram sem link: loja joastcg (2) e A Sua Maneira (1), cujo preço da busca só sai com Pix + cupom, e um booster EV sem coleção definida.
+- **Cupons (`config/social-cupons.json`):** os seis anteriores tinham vencido, por isso os posts saíam sem cupom. Entraram só cupons lidos na página da própria loja, com regra e validade (lista no campo `fonte`). Nada de código de site de cupom.
+- **Cupom de vendedor nas leituras manuais:** `ofertasExternas` passou a levar o vendedor; antes o cupom de loja nunca casava. "COPAG por X" vale pelo vendedor X; "COPAG"/"POKÉMON" sozinho é marca e não casa com loja.
+- **Shopee com cupom de loja:** a busca mostra o preço já com o cupom. A linha guarda `price` (cheio) e `priceCupom`; a releitura com o mesmo valor mantém os dois, sem descontar duas vezes.
+- **Importador:** recusa anúncio que mistura formatos ("Quadruplo/Triplo/Unitário"), pôster + blister no mesmo anúncio e "Box 360 cartas".

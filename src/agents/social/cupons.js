@@ -14,6 +14,9 @@ const norm = (s) => String(s ?? '').trim().toLowerCase();
 /** Nome de loja comparável: "Saga Geek", "SAGA_GEEK" e "sagageek" viram a mesma chave (o CSV usa o nome de exibição; o anúncio, o apelido). */
 export const chaveLoja = (s) => norm(s).normalize('NFD').replace(/[^a-z0-9]/g, '');
 
+/** O ML escreve "COPAG por Beltaf" (marca por vendedor): o cupom é do vendedor. */
+export const vendedorReal = (s) => String(s ?? '').replace(/^.+?\s+por\s+/i, '');
+
 /** Validade do CSV ("31/12", "domingo", "amanhã", vazio) → AAAA-MM-DD, relativa à data da exportação (BRT). */
 export function validadeAte(txt, exportadoEm, { semDataDias = 3 } = {}) {
   const base = Date.parse(`${exportadoEm}T12:00:00-03:00`);
@@ -84,7 +87,7 @@ const fmt = (v) => 'R$ ' + v.toLocaleString('pt-BR', { minimumFractionDigits: v 
 /** Melhor cupom para a oferta (ML, válido hoje, preço ≥ mínimo), ou null. Vendedor > categoria > ML geral no empate. */
 export function cupomPara(oferta, cupons, now = Date.now()) {
   if (!oferta || oferta.storeId !== 'mercadolivre' || !(oferta.price > 0) || !Array.isArray(cupons)) return null;
-  const hoje = hojeBrt(now); const vend = chaveLoja(oferta.seller);
+  const hoje = hojeBrt(now); const vend = chaveLoja(vendedorReal(oferta.seller));
   const peso = { vendedor: 3, categoria: 2, ml: 1 };
   const ok = cupons.filter((c) => c && lojaDoCupom(c) === 'mercadolivre' && c.validoAte >= hoje && oferta.price >= (c.minimo || 0)
     && (c.escopo !== 'vendedor' || (vend && chaveLoja(c.vendedor) === vend)));
@@ -117,7 +120,7 @@ const escHtml = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').re
 /** Melhor cupom vigente para { loja, preco, seller } (qualquer loja), ou null. */
 export function melhorCupom({ loja, preco, seller = null } = {}, cupons, now = Date.now()) {
   if (!LOJAS_CUPOM.has(loja) || !(preco > 0) || !Array.isArray(cupons)) return null;
-  const hoje = hojeBrt(now); const vend = chaveLoja(seller);
+  const hoje = hojeBrt(now); const vend = chaveLoja(vendedorReal(seller));
   const peso = { vendedor: 3, categoria: 2, ml: 1, loja: 1 };
   const ok = cupons.filter((c) => c && lojaDoCupom(c) === loja && typeof c.validoAte === 'string' && c.validoAte >= hoje
     && preco >= (c.minimo || 0) && (c.tipo === 'pct' || c.tipo === 'reais') && c.valor > 0

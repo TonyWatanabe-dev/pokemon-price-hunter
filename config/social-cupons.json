@@ -1,63 +1,136 @@
 {
- "fonte": "Cupons do ML lidos na conta do proprietário em 11/11/2026 (página Cupons, 'Mais de R$100'): só cupom geral sem nome de campanha (regra de src/agents/social/cupons.js). Cupom geral sem data ('Está esgotando!') vale 3 dias a partir da leitura. Cupons de loja (Newstation Sorocaba) mantidos da leitura de 02/11/2026, validade 30/11. Não há cupom ativo nas categorias Brinquedos e Hobbies e Antiguidades e Coleções em 11/11/2026. 13/11/2026 (pedido do dono: todo post com cupom e preço final): cupons de código das três lojas divulgados em sites de cupom (pelando, seletronic, melhorescartoes) no 11.11/esquenta Black Friday, não testados no carrinho; validade curta de propósito (somem sozinhos). Shopee: códigos de site todo; Amazon: BRINQU3DOS15 (Brinquedos e Jogos, app). 19/11/2026 (pedido do dono: cupons ativos): cupons do ML relidos na página Cupons da conta do dono (Brinquedos, Hobbies e Bebês, 10 páginas): os únicos de vendedor que vende Pokémon no site seguem sendo os da Newstation Sorocaba (até 30/11); nenhum cupom geral do ML sem campanha. Vencidos saíram. Shopee: códigos do Esquenta Black Friday divulgados em 18/11/2026 (seletronic, cupomdescontoo), não testados no carrinho, validade curta de propósito. Amazon: 10OFFBF e PRIMEIRA20BF aparecem na página do produto mas valem só na primeira compra, por isso não entram nos posts. 20/11/2026 (pedido do dono: cupons ativos): página Cupons da conta do dono, categoria Brinquedos, Hobbies e Bebês (11 páginas, 305 cupons): entra 1 cupom geral do ML sem nome de campanha (10% OFF, mínimo R$ 29, limite R$ 20, 'Está esgotando!', vale 3 dias); de vendedor que vende Pokémon no site seguem só os da Newstation Sorocaba (até 30/11). Os 5 códigos da Shopee de 18/11 venceram e saíram; nenhum código novo da Shopee confirmado. Amazon: BRINQU3DOS15 segue até 30/11. 25/11/2026 (pedido do dono, Black Friday): página Cupons da conta do dono relida no navegador; o cupom geral de 10% do ML venceu em 23/11 e saiu. Entraram os dois cupons de vendedor da RCTCG (loja que vende Pokémon e aparece nas ofertas de hoje): 7% com mínimo R$20 e teto R$100 (vence domingo, 29/11) e 5% com mínimo R$100 e teto R$100 (vence 21/12). Os dois são cupons de seguidor já ativados na conta; nas outras categorias da página não havia cupom geral do ML sem campanha nem cupom de categoria de brinquedos/hobbies. 16/12/2026 (pedido do dono): cupom BDMEL18 da Loja Oficial Pokémon informado pelo dono para as UPC Espeon/Umbreon (pré-venda); valor R$ 80,99 derivado do preço final informado pelo dono (R$ 964 no Pix contra R$ 1.044,99 da página), não testado no carrinho; mínimo R$ 1.000 para não valer nas outras caixas; validade curta de propósito (18/12), o dono confirma ou renova.",
- "exportadoEm": "2026-11-25",
+ "fonte": "26/12/2026 (pedido do dono: cupons válidos nos posts): só cupom lido na própria página da loja, com regra e validade. ML: página Cupons da conta do dono, Brinquedos, Hobbies e Bebês (9 páginas, 245 cupons): cupons de vendedor da Newstation Sorocaba, Saga Geek e Mundo dos Colecionáveis (até 31/12); o 10% geral (campanha 14348853) ficou de fora porque vale só para 'produtos elegíveis' não listados. Shopee: os cupons de todas as lojas estavam esgotados; entram os cupons de loja lidos na página do anúncio (Canal 40, NakamuraTCG, Zoleo Geek, GxT Store). Amazon: não conferida (o navegador do agente não abre a loja). Os seis cupons anteriores venceram e saíram (histórico no git).",
+ "exportadoEm": "2026-12-26",
  "cupons": [
   {
+   "loja": "mercadolivre",
    "escopo": "vendedor",
    "tipo": "pct",
    "valor": 5,
    "minimo": 99,
    "limite": 10,
    "vendedor": "Newstation Sorocaba",
-   "validoAte": "2026-11-30"
+   "validoAte": "2026-12-31"
   },
   {
+   "loja": "mercadolivre",
    "escopo": "vendedor",
    "tipo": "pct",
    "valor": 5,
    "minimo": 60,
    "limite": 3,
    "vendedor": "Newstation Sorocaba",
-   "validoAte": "2026-11-30"
-  },
-  {
-   "loja": "amazon",
-   "escopo": "categoria",
-   "tipo": "pct",
-   "valor": 15,
-   "minimo": 0,
-   "codigo": "BRINQU3DOS15",
-   "campanha": "Brinquedos e Jogos (só no app)",
-   "validoAte": "2026-11-30"
-  },
-  {
-   "escopo": "vendedor",
-   "tipo": "pct",
-   "valor": 7,
-   "minimo": 20,
-   "limite": 100,
-   "vendedor": "RCTCG",
-   "validoAte": "2026-11-29"
-  },
-  {
-   "escopo": "vendedor",
-   "tipo": "pct",
-   "valor": 5,
-   "minimo": 100,
-   "limite": 100,
-   "vendedor": "RCTCG",
-   "validoAte": "2026-12-21"
+   "validoAte": "2026-12-31"
   },
   {
    "loja": "mercadolivre",
    "escopo": "vendedor",
+   "tipo": "pct",
+   "valor": 6,
+   "minimo": 10,
+   "vendedor": "Saga Geek",
+   "validoAte": "2026-12-31"
+  },
+  {
+   "loja": "mercadolivre",
+   "escopo": "vendedor",
+   "tipo": "pct",
+   "valor": 5,
+   "minimo": 10,
+   "vendedor": "Mundodoscolecionaveis",
+   "validoAte": "2026-12-31"
+  },
+  {
+   "loja": "shopee",
+   "escopo": "vendedor",
+   "tipo": "pct",
+   "valor": 1,
+   "minimo": 10,
+   "vendedor": "Canal 40",
+   "validoAte": "2027-02-06"
+  },
+  {
+   "loja": "shopee",
+   "escopo": "vendedor",
    "tipo": "reais",
-   "valor": 80.99,
-   "minimo": 1000,
-   "vendedor": "Pokémon",
-   "codigo": "BDMEL18",
-   "campanha": "UPC Celebração 30 Anos (pré-venda), 12x sem juros",
-   "validoAte": "2026-12-18"
+   "valor": 5,
+   "minimo": 499,
+   "vendedor": "Canal 40",
+   "validoAte": "2027-02-06"
+  },
+  {
+   "loja": "shopee",
+   "escopo": "vendedor",
+   "tipo": "reais",
+   "valor": 10,
+   "minimo": 899.99,
+   "vendedor": "Canal 40",
+   "validoAte": "2027-02-06"
+  },
+  {
+   "loja": "shopee",
+   "escopo": "vendedor",
+   "tipo": "pct",
+   "valor": 10,
+   "minimo": 10,
+   "limite": 1,
+   "vendedor": "NakamuraTCG",
+   "validoAte": "2027-01-31"
+  },
+  {
+   "loja": "shopee",
+   "escopo": "vendedor",
+   "tipo": "reais",
+   "valor": 2,
+   "minimo": 49,
+   "vendedor": "NakamuraTCG",
+   "validoAte": "2027-01-31"
+  },
+  {
+   "loja": "shopee",
+   "escopo": "vendedor",
+   "tipo": "reais",
+   "valor": 3,
+   "minimo": 90.06,
+   "vendedor": "NakamuraTCG",
+   "validoAte": "2027-01-31"
+  },
+  {
+   "loja": "shopee",
+   "escopo": "vendedor",
+   "tipo": "reais",
+   "valor": 1,
+   "minimo": 30,
+   "vendedor": "Zoleo Geek",
+   "validoAte": "2026-12-31"
+  },
+  {
+   "loja": "shopee",
+   "escopo": "vendedor",
+   "tipo": "reais",
+   "valor": 3,
+   "minimo": 60,
+   "vendedor": "Zoleo Geek",
+   "validoAte": "2026-12-31"
+  },
+  {
+   "loja": "shopee",
+   "escopo": "vendedor",
+   "tipo": "reais",
+   "valor": 5,
+   "minimo": 100,
+   "vendedor": "Zoleo Geek",
+   "validoAte": "2026-12-31"
+  },
+  {
+   "loja": "shopee",
+   "escopo": "vendedor",
+   "tipo": "pct",
+   "valor": 3,
+   "minimo": 49.99,
+   "limite": 1.5,
+   "vendedor": "GxT Store",
+   "validoAte": "2027-03-22"
   }
  ]
 }

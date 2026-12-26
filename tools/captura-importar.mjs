@@ -27,6 +27,8 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
 export const MIN_CONF = 0.8;
 export const POR_PRODUTO = 5;
+// 26/12/2026: "Quadruplo/Triplo/Unitário", caixa com pôster + blister no mesmo anúncio e "Box 360 cartas" (provável réplica) não são um produto só.
+const MISTURA = /(unit[áa]rio|duplo|triplo|qu[áa]druplo)\s*\/\s*(unit[áa]rio|duplo|triplo|qu[áa]druplo)|\bbox\b.*\bduplo blister\b|\bbox 360 cartas\b/i;
 const VARIAS_OPCOES = /\s(ou|\/)\s|sortid|escolha|variad|diversos|\blote\b|\b\d+\s*x\s|c\/\s*\d+\s*blister|\b([2-9]|1\d)\s*blisters?\b/i;
 // "Kit" junta vários produtos (2x blister, caixa com 12 blisters…); o Desafio Estratégico é o único produto vendido com esse nome.
 const KIT = (t) => /\bkit\b/i.test(t) && !/desafio estrat/i.test(t);
@@ -80,7 +82,7 @@ export function selecionar(itens, catalog) {
   }
   for (const it of vistos.values()) {
     if (cartaAvulsa(it.titulo)) { conta('carta avulsa'); continue; }
-    if (VARIAS_OPCOES.test(it.titulo) || KIT(it.titulo)) { conta('várias opções/lote/kit'); continue; }
+    if (VARIAS_OPCOES.test(it.titulo) || MISTURA.test(it.titulo) || KIT(it.titulo)) { conta('várias opções/lote/kit'); continue; }
     const m = matchProduct({ title: it.titulo }, catalog);
     if (!m.productId || !(m.confidence >= MIN_CONF)) { conta('sem produto do catálogo'); continue; }
     if (it.preco > tetoDe(m.productId)) { conta('preço acima do teto do formato'); continue; }
