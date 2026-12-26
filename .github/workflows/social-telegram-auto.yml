@@ -61,13 +61,19 @@ jobs:
         env:
           SOCIAL_ENABLED: '1'
           SOCIAL_CUPONS: ${{ vars.SOCIAL_CUPONS }}
+          SOCIAL_EXTERNAS: ${{ vars.SOCIAL_EXTERNAS }}
+          SOCIAL_FOCO: ${{ vars.SOCIAL_FOCO }}
+          SOCIAL_PRECO_MAX: ${{ vars.SOCIAL_PRECO_MAX }}
+          SOCIAL_ECONOMIA_MIN: ${{ vars.SOCIAL_ECONOMIA_MIN }}
+          SOCIAL_DESCONTO_FORTE: ${{ vars.SOCIAL_DESCONTO_FORTE }}
+          SOCIAL_PRECO_MAX_FORTE: ${{ vars.SOCIAL_PRECO_MAX_FORTE }}
           SOCIAL_AUTO: ${{ vars.SOCIAL_AUTO }}
           TITULO: ${{ vars.SOCIAL_TELEGRAM_TITULO || 'TCG Price Hunter | 01' }}
           SOCIAL_TELEGRAM_BOT_TOKEN: ${{ secrets.SOCIAL_TELEGRAM_BOT_TOKEN }}
           SOCIAL_TELEGRAM_CHAT_ID: ${{ secrets.SOCIAL_TELEGRAM_CHAT_ID }}
         run: |
           mkdir -p social
-          node tools/social-telegram-auto.mjs --state dados/data/state.json --diario social/diario.json --titulo "$TITULO" --card-dir "$RUNNER_TEMP" | tee -a "$GITHUB_STEP_SUMMARY"
+          node tools/social-telegram-auto.mjs --state dados/data/state.json --diario social/diario.json --titulo "$TITULO" --card-dir "$RUNNER_TEMP" --shopee config/afiliados/shopee-ofertas.json --amazon config/afiliados/amazon.json --ml config/afiliados/ml-leituras.json | tee -a "$GITHUB_STEP_SUMMARY"
           exit "${PIPESTATUS[0]}"
       - uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         if: always() && hashFiles('social/diario.json') != ''
