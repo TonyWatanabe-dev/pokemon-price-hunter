@@ -1,27 +1,49 @@
 {
   "manifest_version": 3,
   "name": "TCG Price Hunter – Captura",
-  "version": "1.0.0",
-  "description": "Lê as buscas de Pokémon TCG que você abre no Mercado Livre, na Shopee e na Amazon e salva um arquivo em Downloads/tph-capturas. Não navega, não rola, não clica e não faz requisição.",
-  "permissions": ["storage", "downloads"],
+  "version": "2.0.0",
+  "description": "Lê as buscas de Pokémon TCG que você abre no Mercado Livre, na Shopee e na Amazon e salva em Downloads/tph-capturas. Não rola, não clica e não faz requisição.",
+  "permissions": [
+    "storage",
+    "downloads",
+    "alarms"
+  ],
   "host_permissions": [
     "https://lista.mercadolivre.com.br/*",
     "https://www.mercadolivre.com.br/*",
     "https://shopee.com.br/*",
     "https://www.amazon.com.br/*"
   ],
-  "background": { "service_worker": "background.js" },
-  "action": { "default_title": "TCG Price Hunter – Captura", "default_popup": "popup.html" },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "TCG Price Hunter – Captura",
+    "default_popup": "popup.html",
+    "default_icon": "icone.png"
+  },
   "content_scripts": [
     {
       "matches": [
         "https://lista.mercadolivre.com.br/*",
-        "https://shopee.com.br/search*",
+        "https://www.mercadolivre.com.br/gz/account-verification*",
+        "https://shopee.com.br/*",
         "https://www.amazon.com.br/s?*",
-        "https://www.amazon.com.br/s/*"
+        "https://www.amazon.com.br/s/*",
+        "https://www.amazon.com.br/dp/*",
+        "https://www.amazon.com.br/*/dp/*",
+        "https://www.amazon.com.br/gp/product/*"
       ],
-      "js": ["leitor.js", "content.js"],
+      "js": [
+        "leitor.js",
+        "lote.js",
+        "buscas.js",
+        "content.js"
+      ],
       "run_at": "document_idle"
     }
-  ]
+  ],
+  "icons": {
+    "128": "icone.png"
+  }
 }
