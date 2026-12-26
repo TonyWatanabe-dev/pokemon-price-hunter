@@ -112,7 +112,7 @@ assert.equal(man.manifest_version, 3);
 assert.equal(man.name, 'TCG Price Hunter – Captura');
 assert.deepEqual(man.permissions, ['storage', 'downloads', 'alarms']);
 assert.deepEqual(man.host_permissions, ['https://lista.mercadolivre.com.br/*', 'https://www.mercadolivre.com.br/*', 'https://shopee.com.br/*', 'https://www.amazon.com.br/*']);
-for (const f of ['icone.png', 'background.js', 'popup.html', 'popup.js', 'popup.css', 'lote.js', ...man.content_scripts[0].js]) assert.ok(fs.existsSync(path.join(EXT, f)), `falta ${f}`);
+for (const f of ['icone.png', 'links.js', 'background.js', 'popup.html', 'popup.js', 'popup.css', 'lote.js', ...man.content_scripts[0].js]) assert.ok(fs.existsSync(path.join(EXT, f)), `falta ${f}`);
 const { gerarArquivos, buscasDaExtensao } = await import('../tools/captura/build-extensao.mjs');
 for (const [nome, conteudo] of Object.entries(gerarArquivos())) assert.equal(norm(fs.readFileSync(path.join(EXT, nome), 'utf8')), norm(conteudo), `extensao/${nome} desatualizado: rode node tools/captura/build-extensao.mjs`);
 const bs = buscasDaExtensao();
@@ -137,14 +137,19 @@ assert.deepEqual(K.marcarBusca(bus, 'https://www.amazon.com.br/s?k=x', 0, T0), b
 // a extensão não faz requisição nem abre páginas sozinha
 for (const f of ['background.js', 'popup.js', 'content.js', 'leitor.js', 'lote.js']) {
   let src = fs.readFileSync(path.join(EXT, f), 'utf8').replace(/\/\/.*$/gm, '');
-  // Única exceção: o botão do popup abre as buscas pendentes em abas, e só no clique do dono (bt.onclick).
+  // Únicas exceções: abrir as buscas em abas, sempre a partir de um clique do dono no popup (direto ou pela mensagem 'abrir').
   if (f === 'popup.js') {
-    const usos = src.match(/chrome\.tabs\.\w+/g) || [];
-    assert.deepEqual([...new Set(usos)], ['chrome.tabs.create'], 'popup só usa chrome.tabs.create');
-    const linhas = src.split('\n'); const varias = linhas.findIndex((l) => l.includes('varias.onclick = async'));
-    const fimVarias = linhas.findIndex((l, i) => i > varias && /^    };/.test(l));
-    linhas.forEach((l, i) => { if (l.includes('chrome.tabs.create')) assert.ok(l.includes('bt.onclick =') || (i > varias && i < fimVarias), 'abas só abrem dentro do clique do dono'); });
-    src = src.replace(/chrome\.tabs\.create/g, '');
+    assert.deepEqual([...new Set(src.match(/chrome\.tabs\.\w+/g))].sort(), ['chrome.tabs.create', 'chrome.tabs.query']);
+    for (const l of src.split('\n')) {
+      if (l.includes('chrome.tabs.create')) assert.ok(l.includes('prox.onclick ='), 'aba só abre no clique');
+      if (/tipo: 'abrir'/.test(l)) assert.ok(/onclick =|botao\(/.test(l), "mensagem 'abrir' só sai de um clique");
+    }
+    src = src.replace(/chrome\.tabs\.(create|query)/g, '');
+  }
+  if (f === 'background.js') {
+    assert.equal(src.match(/chrome\.tabs\.\w+/g).join(), 'chrome.tabs.create');
+    assert.equal((src.match(/abrirTodas\(/g) || []).length, 2, "abrirTodas só é chamada pela mensagem 'abrir'");
+    src = src.replace('chrome.tabs.create', '');
   }
   assert.ok(!/\bfetch\s*\(|XMLHttpRequest|WebSocket|chrome\.tabs\.|window\.open|\.click\(\)|scrollTo|scrollBy|chrome\.cookies/.test(src), `${f} não pode fazer requisição, navegar, rolar ou clicar`);
 }

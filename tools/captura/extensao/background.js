@@ -83,8 +83,34 @@ async function aoReceber(msg, sender) {
   }
 }
 
+// "Abrir todas": roda aqui e não no popup, que fecha (e pararia no meio) assim que o dono clica fora. Só começa com o clique dele, uma
+// aba por vez a cada 1,5 s. Se a loja pedir verificação no meio, para de abrir páginas dela. `abrindo` mostra o andamento no popup.
+const HOSTS = /^https:\/\/(lista\.mercadolivre|shopee|www\.amazon)\.com\.br\//;
+let parar = false; let emCurso = false;
+async function abrirTodas(paginas) {
+  if (emCurso) return;
+  emCurso = true; parar = false;
+  const lista = (paginas || []).filter((p) => HOSTS.test(p.url));
+  const jaBarradas = (await pegar('avisos')) || {};
+  try {
+    for (const [i, p] of lista.entries()) {
+      if (i) await new Promise((r) => setTimeout(r, 1500));
+      if (parar) break;
+      await chrome.storage.local.set({ abrindo: { feitas: i + 1, total: lista.length, em: Date.now() } });
+      const aviso = ((await pegar('avisos')) || {})[p.loja];
+      if (aviso && aviso !== jaBarradas[p.loja]) continue;
+      await chrome.tabs.create({ url: p.url, active: false });
+    }
+  } finally {
+    emCurso = false;
+    await chrome.storage.local.set({ abrindo: null });
+  }
+}
+
 const TIPOS = ['itens', 'produto', 'verificacao', 'gravar', 'limpar'];
 chrome.runtime.onMessage.addListener((msg, sender, responder) => {
+  if (msg?.tipo === 'abrir') { abrirTodas(msg.paginas).catch(() => {}); responder({ ok: true }); return false; }
+  if (msg?.tipo === 'parar') { parar = true; responder({ ok: true }); return false; }
   if (!msg || !TIPOS.includes(msg.tipo)) return false;
   emFila(() => aoReceber(msg, sender)).then(() => responder({ ok: true }), () => responder({ ok: false }));
   return true;

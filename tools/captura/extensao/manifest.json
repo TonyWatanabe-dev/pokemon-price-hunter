@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "TCG Price Hunter – Captura",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "description": "Lê as buscas de Pokémon TCG que você abre no Mercado Livre, na Shopee e na Amazon e salva em Downloads/tph-capturas. Não rola, não clica e não faz requisição.",
   "permissions": [
     "storage",

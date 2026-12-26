@@ -145,5 +145,39 @@ function completarVendedor(lote, item) {
 /** Produtos do lote que ainda não têm vendedor (o importador os descarta se o site também não souber quem vende). */
 function semVendedor(lote, loja) {
   const l = lote && lote.lojas && lote.lojas[loja];
-  return l && loja !== 'mercadolivre' ? Object.values(l.itens).filter((i) => !i.vendedor && /pok[eé]mon/i.test(i.titulo) && /blister|booster|treinador|\betb\b|\bbox\b|cole[cç]|\blata\b|combo|baralho|deck/i.test(i.titulo)) : [];
+  return l && loja !== 'mercadolivre' ? Object.values(l.itens).filter((i) => !i.vendedor && ehSelado(i)) : [];
+}
+function ehSelado(i) {
+  return /pok[eé]mon/i.test(i.titulo) && /blister|booster|treinador|\betb\b|\bbox\b|cole[cç]|\blata\b|combo|baralho|deck/i.test(i.titulo);
+}
+
+// ---------------------------------------------------------------- links de afiliado do dono (links.js, gerado do config)
+/** Endereço limpo do anúncio: é o que os geradores oficiais aceitam. */
+function urlAnuncio(i) {
+  if (i.loja === 'mercadolivre') return 'https://produto.mercadolivre.com.br/MLB-' + i.id.replace(/^MLB/, '') + '-_JM';
+  if (i.loja === 'shopee') return 'https://shopee.com.br/product/' + i.id;
+  return 'https://www.amazon.com.br/dp/' + i.id;
+}
+/** Selados do lote separados em quem já tem link do dono (`com`, com o campo link) e quem falta gerar (`sem`), do mais barato ao mais caro. */
+function separarLinks(lote, loja, links) {
+  const l = lote && lote.lojas && lote.lojas[loja];
+  const itens = l ? Object.values(l.itens).filter(ehSelado).sort((a, b) => a.preco - b.preco) : [];
+  const mapa = (links && links[loja]) || {};
+  return { com: itens.filter((i) => mapa[i.id]).map((i) => ({ ...i, link: mapa[i.id] })), sem: itens.filter((i) => !mapa[i.id]) };
+}
+function textoLinks(itens) {
+  return itens.map((i) => i.titulo + '\nR$ ' + i.preco.toFixed(2).replace('.', ',') + '\n' + i.link).join('\n\n');
+}
+
+// ---------------------------------------------------------------- abrir todas
+/**
+ * Endereços que o clique em "Abrir todas" abre: as pendentes, menos as que já estão em alguma aba. De loja que pediu verificação ou
+ * login abre só uma página, para o dono resolver; as outras dela voltam depois da primeira leitura.
+ */
+function aAbrir(lista, buscas, avisos, abertas, agoraMs, loja = null) {
+  const jaAbertas = new Set((abertas || []).map(chaveBusca).filter(Boolean));
+  return LOJAS.filter((l) => !loja || l === loja).flatMap((l) => {
+    const p = filaPendentes({ [l]: lista[l] }, buscas, {}, agoraMs).filter((b) => !jaAbertas.has(chaveBusca(b.url)));
+    return (barrada(avisos, l, agoraMs) ? p.slice(0, 1) : p).map((b) => ({ loja: l, url: b.url }));
+  });
 }

@@ -7,6 +7,7 @@
 import fs from 'node:fs';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { listaDeBuscas, urlBusca } from './robo-ml.mjs';
+import { linksDoDono } from '../../api/_lib/affiliates.mjs';
 
 const dir = fileURLToPath(new URL('.', import.meta.url));
 const AVISO = '// GERADO por tools/captura/build-extensao.mjs — não edite aqui; edite a fonte e rode o build.\n';
@@ -52,9 +53,14 @@ export function gerarArquivos() {
   };
 }
 
+// Os links mudam a cada lote gerado: este arquivo não entra na conferência "em dia" do teste, só é refeito a cada build.
+export function gerarLinks(hoje = new Date().toISOString().slice(0, 10)) {
+  return AVISO + 'const LINKS = ' + JSON.stringify({ em: hoje, ...linksDoDono() }) + ';\n';
+}
+
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   fs.mkdirSync(dir + 'extensao', { recursive: true });
-  for (const [nome, conteudo] of Object.entries(gerarArquivos())) {
+  for (const [nome, conteudo] of Object.entries({ ...gerarArquivos(), 'links.js': gerarLinks() })) {
     fs.writeFileSync(dir + 'extensao/' + nome, conteudo);
     console.log('extensao/' + nome);
   }

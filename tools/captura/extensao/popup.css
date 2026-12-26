@@ -13,7 +13,7 @@ button { font: inherit; font-weight: 700; padding: 9px 12px; border: 0; border-r
 button:disabled { background: var(--linha); color: var(--suave); cursor: default; }
 button.leve { background: transparent; color: var(--elo); font-weight: 600; padding: 7px 0; }
 button:focus-visible, a:focus-visible, summary:focus-visible { outline: 2px solid var(--elo); outline-offset: 2px; }
-#abrir, #lote { display: block; width: 100%; }
+#abrir, #proxima { display: block; width: 100%; }
 [hidden] { display: none !important; }
 #avisos p { margin: 0 0 10px; padding: 8px 10px; border-radius: 8px; background: var(--alerta-fundo); color: var(--alerta); }
 #avisos button { display: block; color: inherit; text-decoration: underline; padding: 4px 0 0; }
@@ -30,4 +30,6 @@ summary span { margin-left: auto; font-weight: 400; color: var(--suave); }
 .links a.feita small { color: var(--ok); }
 .links a.parcial small, .links a.vazia small { color: var(--alerta); }
 .linha { display: flex; justify-content: space-between; padding: 5px 0; border-top: 1px solid var(--linha); }
+.grupo { padding: 6px 0 8px; }
+.grupo button { display: block; text-align: left; padding: 4px 0; }
 .acoes { display: flex; justify-content: space-between; }

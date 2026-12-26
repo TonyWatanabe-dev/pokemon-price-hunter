@@ -42,7 +42,7 @@ assert.deepEqual([L.lerProduto(ld(prod), SH, AGORA).vendedor, L.lerProduto(ld(pr
 assert.equal(L.lerProduto(ld({ ...prod, url: 'https://shopee.com.br/z-i.9.9' }), SH, AGORA).vendedor, null, 'dados do produto anterior não valem');
 
 // ---- lote, buscas e fila
-const NOMES_LOTE = 'LOJAS, acumular, loteVazio, marcarBusca, estadoBusca, ehBuscaPokemon, ehVerificacao, filaPendentes, proximaBusca, lembrarVendedor, comVendedor, completarVendedor, semVendedor, marcarGravado, VALIDADE_BUSCA_MS, PAUSA_BARRADA_MS';
+const NOMES_LOTE = 'LOJAS, acumular, loteVazio, marcarBusca, estadoBusca, ehBuscaPokemon, ehVerificacao, filaPendentes, proximaBusca, lembrarVendedor, comVendedor, completarVendedor, semVendedor, separarLinks, textoLinks, urlAnuncio, aAbrir, marcarGravado, VALIDADE_BUSCA_MS, PAUSA_BARRADA_MS';
 const B = vm.runInNewContext(`${fonte(EXT, 'lote.js')}\n;({${NOMES_LOTE}})`, { URL });
 const S1 = 'https://shopee.com.br/search?keyword=pokemon%20tcg%20blister'; const S2 = 'https://shopee.com.br/search?keyword=pokemon%20lata';
 const M1 = 'https://lista.mercadolivre.com.br/pokemon-tcg-blister-duplo'; const M2 = 'https://lista.mercadolivre.com.br/pokemon-tcg-30-anos';
@@ -65,6 +65,25 @@ const parcial = B.marcarBusca({}, S1, 3, T0, { fim: false });
 assert.equal(B.filaPendentes(LISTA, parcial, {}, T0).at(-1).url, S1, 'já tentada vai para o fim da fila');
 assert.equal(B.proximaBusca(LISTA, parcial, {}, S1, T0).url, S2, 'segue na mesma loja');
 assert.equal(B.proximaBusca({ mercadolivre: [{ url: M1 }] }, {}, {}, M1, T0), null, 'nunca aponta para a própria página');
+
+// abrir todas: Shopee incluída, sem repetir aba aberta; loja que pediu verificação abre só uma página
+assert.deepEqual(js(B.aAbrir(LISTA, {}, {}, [], T0).map((x) => x.url)), [M1, M2, S1, S2]);
+assert.deepEqual(js(B.aAbrir(LISTA, {}, {}, [S1, 'https://shopee.com.br/', undefined], T0).map((x) => x.url)), [M1, M2, S2]);
+assert.deepEqual(js(B.aAbrir(LISTA, {}, { shopee: T0 }, [], T0).map((x) => x.url)), [M1, M2, S1]);
+assert.deepEqual(js(B.aAbrir(LISTA, {}, {}, [], T0, 'shopee').map((x) => x.loja)), ['shopee', 'shopee']);
+
+// links do dono: prontos x a gerar
+{
+  const i = (id, preco, titulo = 'Blister Pokémon') => ({ loja: 'shopee', id, titulo, preco });
+  const l = B.acumular(B.loteVazio('d'), 'shopee', [i('1/2', 20), i('3/4', 10), i('5/6', 5, 'Pelúcia Pokémon')], 'd');
+  const r = B.separarLinks(l, 'shopee', { shopee: { '1/2': 'https://s.shopee.com.br/abc' } });
+  assert.deepEqual(js([r.com.map((x) => x.link), r.sem.map((x) => x.id)]), [['https://s.shopee.com.br/abc'], ['3/4']], 'pelúcia fica fora');
+  assert.equal(B.textoLinks(r.com), 'Blister Pokémon\nR$ 20,00\nhttps://s.shopee.com.br/abc');
+  assert.deepEqual([B.urlAnuncio(i('3/4', 1)), B.urlAnuncio({ loja: 'mercadolivre', id: 'MLB123' }), B.urlAnuncio({ loja: 'amazon', id: 'B0A' })], ['https://shopee.com.br/product/3/4', 'https://produto.mercadolivre.com.br/MLB-123-_JM', 'https://www.amazon.com.br/dp/B0A']);
+  const { linksDoDono } = await import('../api/_lib/affiliates.mjs');
+  const d = linksDoDono();
+  assert.ok(Object.keys(d.mercadolivre).length && Object.values(d.shopee).every((u) => u.startsWith('https://s.shopee.com.br/')) && Object.values(d.amazon).every((u) => u.startsWith('https://link.amazon/')));
+}
 
 // ---- vendedor
 const it = { loja: 'amazon', id: 'B0A', titulo: 'Blister Pokémon', preco: 10, vendedor: null };
