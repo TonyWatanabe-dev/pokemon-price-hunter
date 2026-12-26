@@ -54,6 +54,17 @@ export function loadAffiliates({ file = FILE, fresh = false } = {}) {
   return cached;
 }
 
+// Links curtos do dono por loja (id do anúncio → link), para a extensão de captura mostrar o link pronto. Nenhum link é montado aqui.
+export function linksDoDono() {
+  const ler = (n) => { try { return JSON.parse(fs.readFileSync(new URL('../../config/afiliados/' + n, import.meta.url), 'utf8')); } catch { return {}; } };
+  const filtrar = (pares, re) => Object.fromEntries(pares.filter(([, u]) => re.test(u || '')));
+  return {
+    mercadolivre: { ...loadAffiliates().anuncios },
+    shopee: filtrar(Object.entries(ler('shopee.json').links || {}), SHOPEE_LINK),
+    amazon: filtrar((ler('amazon.json').links || []).map((x) => [x.asin, x.shortUrl]), AMAZON_CURTO),
+  };
+}
+
 // Destino do clique para a URL de uma oferta: o link do anúncio, se houver; senão a própria URL, intacta.
 export function resolveOutbound(url, cfg = loadAffiliates()) {
   const id = mlListingId(url);

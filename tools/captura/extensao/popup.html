@@ -6,16 +6,25 @@
 <link rel="stylesheet" href="popup.css">
 </head>
 <body>
-<h1>TCG Price Hunter – Captura</h1>
-<p class="nota">Lê só as buscas que você abre. Salva em Downloads/tph-capturas.</p>
-<section id="contagens"></section>
-<button id="limpar" type="button">Limpar lote de hoje</button>
-<h2>Buscas</h2>
-<p id="resumo" class="nota"></p>
-<button id="abrir" type="button">Abrir as pendentes</button>
-<div id="buscas"></div>
+<header><img src="icone.png" alt="" width="28" height="28"><h1>Captura de ofertas</h1><small id="versao"></small></header>
+<div id="avisos" role="status"></div>
+<section class="fila">
+  <p id="resumo"></p>
+  <button id="abrir" type="button">Abrir todas</button>
+  <button id="proxima" type="button" class="leve"></button>
+</section>
+<section id="buscas" aria-label="Buscas por loja"></section>
+<section id="links" aria-label="Links de afiliado"></section>
+<section id="vendedores" aria-label="Produtos sem vendedor"></section>
+<section>
+  <h2>Lidas hoje</h2>
+  <div id="contagens"></div>
+  <div class="acoes"><button id="gravar" type="button" class="leve">Gravar agora</button><button id="limpar" type="button" class="leve">Limpar o lote de hoje</button></div>
+  <p class="nota">Os arquivos vão para Downloads/tph-capturas.</p>
+</section>
 <script src="lote.js"></script>
 <script src="buscas.js"></script>
+<script src="links.js"></script>
 <script src="popup.js"></script>
 </body>
 </html>

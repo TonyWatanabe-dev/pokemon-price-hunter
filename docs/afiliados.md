@@ -228,3 +228,21 @@ Pedido do dono: pôr as duas UPC no site e nos grupos, com o link de afiliado de
 ## 16/12/2026: Booster Box Fogo Fantasmagórico (DELTATCG), 2 posts por dia
 
 O link do dono (`meli.la/2oFxTND`, código `BA44JQ-8PCK`) abre o perfil social com a página de catálogo `/p/MLB61522974` (vários vendedores), que o repo não aceita. Pedido do dono: enviar o link dele e o valor que está na tela. Na página, o anúncio em destaque era `MLB4738195751` (DELTATCG, R$ 599, "últimas 2 unidades"; outras ofertas a partir de R$ 525,99). O link foi gerado no linkbuilder (`tcgpricehunter`) a partir da URL desse anúncio: `meli.la/1rBMwff`. Oferta `me02-box36` a R$ 599 em `ml-ofertas.json` (vale 48 h) e destaque de 2 posts por dia em `config/social-destaques.json` (folga de 6 h, sem pré-venda). Sem cupom: o preço postado é o da tela. Com 2 unidades em estoque, o anúncio pode esgotar antes da próxima leitura.
+
+## 26/12/2026: extensão de captura v2.1.0
+
+Pedido do dono: melhorar a extensão. Problemas achados no código e o que mudou:
+
+- **Vendedor (Amazon e Shopee):** o importador só aceita preço com vendedor conhecido, e a busca dessas lojas não mostra quem vende, então produto novo nunca entrava. Agora a extensão lê o vendedor na página do produto que o dono abre (`lerProduto` em `leitor.js`), guarda por 30 dias (`chrome.storage.local.vendedores`) e completa as próximas buscas. O popup lista os produtos "Sem vendedor". Na Shopee o nome sai dos dados estruturados da página; **ainda não conferido na loja real**.
+- **Busca "feita" de verdade:** a Shopee só conta como feita depois de rolar até o fim (antes bastava 1 oferta). Estados: feita, parcial, nada lido, pendente.
+- **Painel na página:** ofertas lidas e link para a próxima busca pendente; só abre se o dono clicar.
+- **Abrir todas (v2.1.0, pedido do dono):** um clique abre todas as pendentes, Shopee incluída, uma aba a cada 1,5 s, sem repetir as que já estão abertas. Roda no service worker (fechar o popup não interrompe) e pode ser parado. A Shopee só desenha a lista com a aba à vista: o dono passa por cada aba e rola.
+- **Links de afiliado (v2.1.0):** `links.js`, gerado no build por `linksDoDono` (`api/_lib/affiliates.mjs`), traz os links curtos já existentes. O popup copia título, preço e link do que está pronto e, para o que falta, os endereços no lote do gerador (ML 30, Shopee 5). A extensão não monta link nem abre link de afiliado sozinha: clique automático nos próprios links pode ser tratado como inválido pelos programas. Rodar o build atualiza a lista.
+- **Verificação da loja:** a extensão avisa e tira as buscas daquela loja da fila por 30 min; o "Abrir todas" abre só uma página dela, para o dono resolver. Não resolve nem contorna nada.
+- **Preço:** "R$ 5 OFF", cupom e parcela não são mais lidos como preço.
+- **Gravação:** por `chrome.alarms` (permissão nova `alarms`), que sobrevive ao desligamento do service worker; a virada do dia grava o lote de ontem antes de recomeçar.
+- **Outras buscas do dono** (sem Pokémon no termo) só contribuem com anúncios que dizem Pokémon no título.
+- **Buscas novas:** blister duplo, triplo, quádruplo e booster box na Shopee e na Amazon; blister quíntuplo e mini lata no ML (52 no total).
+- **Layout mudado:** cartões na tela sem oferta legível viram aviso no popup, com "Copiar diagnóstico".
+
+A validade segue 48 h. Depois de atualizar a pasta, clicar em recarregar em `chrome://extensions`. Testes: `test/captura-extensao-tests.js` e `test/captura-extensao-v2-tests.js`.

@@ -2,12 +2,12 @@
 const BUSCAS = {
  "mercadolivre": [
   {
-   "rotulo": "blister unitario",
+   "rotulo": "blister unitário",
    "pagina": 1,
    "url": "https://lista.mercadolivre.com.br/pokemon-tcg-blister-unitario"
   },
   {
-   "rotulo": "blister unitario",
+   "rotulo": "blister unitário",
    "pagina": 2,
    "url": "https://lista.mercadolivre.com.br/pokemon-tcg-blister-unitario_Desde_49_NoIndex_True"
   },
@@ -32,12 +32,12 @@ const BUSCAS = {
    "url": "https://lista.mercadolivre.com.br/pokemon-tcg-blister-triplo_Desde_49_NoIndex_True"
   },
   {
-   "rotulo": "blister quadruplo",
+   "rotulo": "blister quádruplo",
    "pagina": 1,
    "url": "https://lista.mercadolivre.com.br/pokemon-tcg-blister-quadruplo"
   },
   {
-   "rotulo": "blister quadruplo",
+   "rotulo": "blister quádruplo",
    "pagina": 2,
    "url": "https://lista.mercadolivre.com.br/pokemon-tcg-blister-quadruplo_Desde_49_NoIndex_True"
   },
@@ -52,22 +52,22 @@ const BUSCAS = {
    "url": "https://lista.mercadolivre.com.br/pokemon-tcg-booster-copag_Desde_49_NoIndex_True"
   },
   {
-   "rotulo": "treinador avancado",
+   "rotulo": "treinador avançado",
    "pagina": 1,
    "url": "https://lista.mercadolivre.com.br/pokemon-tcg-treinador-avancado"
   },
   {
-   "rotulo": "treinador avancado",
+   "rotulo": "treinador avançado",
    "pagina": 2,
    "url": "https://lista.mercadolivre.com.br/pokemon-tcg-treinador-avancado_Desde_49_NoIndex_True"
   },
   {
-   "rotulo": "box colecao",
+   "rotulo": "box coleção",
    "pagina": 1,
    "url": "https://lista.mercadolivre.com.br/pokemon-tcg-box-colecao"
   },
   {
-   "rotulo": "box colecao",
+   "rotulo": "box coleção",
    "pagina": 2,
    "url": "https://lista.mercadolivre.com.br/pokemon-tcg-box-colecao_Desde_49_NoIndex_True"
   },
@@ -82,12 +82,12 @@ const BUSCAS = {
    "url": "https://lista.mercadolivre.com.br/pokemon-tcg-reinado-delta_Desde_49_NoIndex_True"
   },
   {
-   "rotulo": "escuridao absoluta",
+   "rotulo": "escuridão absoluta",
    "pagina": 1,
    "url": "https://lista.mercadolivre.com.br/pokemon-tcg-escuridao-absoluta"
   },
   {
-   "rotulo": "escuridao absoluta",
+   "rotulo": "escuridão absoluta",
    "pagina": 2,
    "url": "https://lista.mercadolivre.com.br/pokemon-tcg-escuridao-absoluta_Desde_49_NoIndex_True"
   },
@@ -112,6 +112,16 @@ const BUSCAS = {
    "url": "https://lista.mercadolivre.com.br/pokemon-tcg-booster-box_Desde_49_NoIndex_True"
   },
   {
+   "rotulo": "blister quíntuplo",
+   "pagina": 1,
+   "url": "https://lista.mercadolivre.com.br/pokemon-tcg-blister-quintuplo"
+  },
+  {
+   "rotulo": "mini lata",
+   "pagina": 1,
+   "url": "https://lista.mercadolivre.com.br/pokemon-tcg-mini-lata"
+  },
+  {
    "rotulo": "box ultra premium 30 anos espeon",
    "pagina": 1,
    "url": "https://lista.mercadolivre.com.br/pokemon-tcg-box-ultra-premium-30-anos-espeon"
@@ -133,6 +143,26 @@ const BUSCAS = {
   }
  ],
  "shopee": [
+  {
+   "rotulo": "blister duplo",
+   "pagina": 1,
+   "url": "https://shopee.com.br/search?keyword=pokemon%20tcg%20blister%20duplo"
+  },
+  {
+   "rotulo": "blister triplo",
+   "pagina": 1,
+   "url": "https://shopee.com.br/search?keyword=pokemon%20tcg%20blister%20triplo"
+  },
+  {
+   "rotulo": "blister quádruplo",
+   "pagina": 1,
+   "url": "https://shopee.com.br/search?keyword=pokemon%20tcg%20blister%20quadruplo"
+  },
+  {
+   "rotulo": "booster box",
+   "pagina": 1,
+   "url": "https://shopee.com.br/search?keyword=pokemon%20tcg%20booster%20box"
+  },
   {
    "rotulo": "blister",
    "pagina": 1,
@@ -175,6 +205,26 @@ const BUSCAS = {
   }
  ],
  "amazon": [
+  {
+   "rotulo": "blister duplo",
+   "pagina": 1,
+   "url": "https://www.amazon.com.br/s?k=pokemon+tcg+blister+duplo"
+  },
+  {
+   "rotulo": "blister triplo",
+   "pagina": 1,
+   "url": "https://www.amazon.com.br/s?k=pokemon+tcg+blister+triplo"
+  },
+  {
+   "rotulo": "blister quádruplo",
+   "pagina": 1,
+   "url": "https://www.amazon.com.br/s?k=pokemon+tcg+blister+quadruplo"
+  },
+  {
+   "rotulo": "booster box",
+   "pagina": 1,
+   "url": "https://www.amazon.com.br/s?k=pokemon+tcg+booster+box"
+  },
   {
    "rotulo": "blister",
    "pagina": 1,
