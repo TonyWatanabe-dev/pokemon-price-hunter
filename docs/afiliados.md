@@ -228,3 +228,13 @@ Pedido do dono: pôr as duas UPC no site e nos grupos, com o link de afiliado de
 ## 16/12/2026: Booster Box Fogo Fantasmagórico (DELTATCG), 2 posts por dia
 
 O link do dono (`meli.la/2oFxTND`, código `BA44JQ-8PCK`) abre o perfil social com a página de catálogo `/p/MLB61522974` (vários vendedores), que o repo não aceita. Pedido do dono: enviar o link dele e o valor que está na tela. Na página, o anúncio em destaque era `MLB4738195751` (DELTATCG, R$ 599, "últimas 2 unidades"; outras ofertas a partir de R$ 525,99). O link foi gerado no linkbuilder (`tcgpricehunter`) a partir da URL desse anúncio: `meli.la/1rBMwff`. Oferta `me02-box36` a R$ 599 em `ml-ofertas.json` (vale 48 h) e destaque de 2 posts por dia em `config/social-destaques.json` (folga de 6 h, sem pré-venda). Sem cupom: o preço postado é o da tela. Com 2 unidades em estoque, o anúncio pode esgotar antes da próxima leitura.
+
+## 26/12/2026: capturas da extensão, links novos (ML 109, Shopee 25) e preço no Pix da Shopee
+
+Pedido do dono: pôr o link de afiliado dele nas três capturas do dia, publicar e postar nos grupos.
+
+- **Mercado Livre:** 109 links `meli.la` do linkbuilder (etiqueta `tcgpricehunter`, URL do anúncio). `MLB-5643409309` recusado pelo painel (vendedor com reputação vermelha ou laranja).
+- **Shopee:** 25 links do "Link personalizado" com Sub ID `tcgpricehunter` (877 → 902). A captura veio sem vendedor; o nome foi lido na página de cada anúncio, no Chrome do dono, junto com preço e estoque.
+- **Preço no Pix:** a busca da Shopee mostra o preço do Pix. Linha de `shopee-ofertas.json` com `precoPix: true` sai com `priceKind: 'pix'` (site e grupos dizem "no Pix"). A marca é posta à mão após conferir a página; o importador a preserva na releitura.
+- **Fora de propósito:** `1766948313/58225850941` ("Box 360 cartas", R$ 188,96, provável réplica), `1927383025/58268014042` (preço de unitário em anúncio de quádruplo/triplo/unitário), `714969484/58269771250` (esgotado), `464326997/57671170280` (preço só com Pix + cupom).
+- **Amazon:** 15 ASINs sem link curto da SiteStripe, pendentes do dono.
