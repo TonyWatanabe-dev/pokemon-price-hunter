@@ -10,7 +10,7 @@
    "listPrice": 42.99,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:07Z"
+   "capturedAt": "2026-12-26T13:54:09Z"
   },
   {
    "productId": "me06-blister3",
@@ -70,7 +70,7 @@
    "listPrice": 13.99,
    "seller": "COPAG por Pokémon",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:07Z"
+   "capturedAt": "2026-12-26T13:54:09Z"
   },
   {
    "productId": "me04-blister1",
@@ -130,7 +130,7 @@
    "listPrice": 55.99,
    "seller": "COPAG por Pokémon",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:07Z"
+   "capturedAt": "2026-12-26T13:54:09Z"
   },
   {
    "productId": "me04-blister4",
@@ -160,7 +160,7 @@
    "listPrice": 42.99,
    "seller": "COPAG por Pokémon",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:07Z"
+   "capturedAt": "2026-12-26T13:54:09Z"
   },
   {
    "productId": "me05-blister3",
@@ -200,7 +200,7 @@
    "listPrice": 49.9,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-12T02:19:55Z"
+   "capturedAt": "2026-12-26T13:53:24Z"
   },
   {
    "productId": "me06-blister4",
@@ -270,7 +270,7 @@
    "listPrice": 544.98,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:06Z"
+   "capturedAt": "2026-12-26T13:54:06Z"
   },
   {
    "productId": "me04-box36",
@@ -400,7 +400,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:07Z"
+   "capturedAt": "2026-12-26T13:54:09Z"
   },
   {
    "productId": "me02_5-blister3",
@@ -440,7 +440,7 @@
    "listPrice": 55.99,
    "seller": "COPAG por Pokémon",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:07Z"
+   "capturedAt": "2026-12-26T13:54:09Z"
   },
   {
    "productId": "me05-blister4",
@@ -460,7 +460,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:27Z"
+   "capturedAt": "2026-12-26T13:53:20Z"
   },
   {
    "productId": "me05-blister4",
@@ -610,7 +610,7 @@
    "listPrice": null,
    "seller": "LA CONCEPT",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:07Z"
+   "capturedAt": "2026-12-26T13:54:09Z"
   },
   {
    "productId": "me03-blister1",
@@ -650,7 +650,7 @@
    "listPrice": null,
    "seller": "COPAG por BALUBE COMÉRCIO DIGITAL",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:04:47Z"
+   "capturedAt": "2026-12-26T13:51:36Z"
   },
   {
    "productId": "me05-booster",
@@ -670,7 +670,7 @@
    "listPrice": null,
    "seller": "COPAG por Dalo Vendas",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:24Z"
+   "capturedAt": "2026-12-26T13:53:20Z"
   },
   {
    "productId": "me03-blister4",
@@ -796,11 +796,11 @@
    "productId": "me06-blister1",
    "item": "MLB7956576650",
    "title": "Pokémon Blister Unitário Me06 Reinado Delta - Copag",
-   "price": 18.04,
-   "listPrice": 18.99,
+   "price": 18.99,
+   "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-21T18:55:55Z"
+   "capturedAt": "2026-12-26T13:51:32Z"
   },
   {
    "productId": "me06-blister1",
@@ -1000,7 +1000,7 @@
    "listPrice": 149.99,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:04:54Z"
+   "capturedAt": "2026-12-26T13:51:40Z"
   },
   {
    "productId": "c30-blister2",
@@ -1080,7 +1080,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:04:47Z"
+   "capturedAt": "2026-12-26T13:51:36Z"
   },
   {
    "productId": "me05-blister1",
@@ -1090,7 +1090,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:04:47Z"
+   "capturedAt": "2026-12-26T13:51:36Z"
   },
   {
    "productId": "me06-booster",
@@ -1150,7 +1150,7 @@
    "listPrice": null,
    "seller": "COPAG por Dalo Vendas",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:04:47Z"
+   "capturedAt": "2026-12-26T13:51:36Z"
   },
   {
    "productId": "me03-booster",
@@ -1170,7 +1170,7 @@
    "listPrice": null,
    "seller": "Dalo Vendas",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:04:27Z"
+   "capturedAt": "2026-12-26T13:51:32Z"
   },
   {
    "productId": "me03-booster",
@@ -1250,7 +1250,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:04:27Z"
+   "capturedAt": "2026-12-26T13:51:32Z"
   },
   {
    "productId": "me04-blister3",
@@ -1570,7 +1570,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:05:05Z"
+   "capturedAt": "2026-12-26T13:52:15Z"
   },
   {
    "productId": "sv10-blister4",
@@ -1600,7 +1600,7 @@
    "listPrice": null,
    "seller": null,
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:04:58Z"
+   "capturedAt": "2026-12-26T13:52:06Z"
   },
   {
    "productId": "me06-blister3-en",
@@ -1750,7 +1750,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:05:14Z"
+   "capturedAt": "2026-12-26T13:52:19Z"
   },
   {
    "productId": "sv8_5-blister4",
@@ -1760,7 +1760,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:05:14Z"
+   "capturedAt": "2026-12-26T13:52:19Z"
   },
   {
    "productId": "cel25-blister2",
@@ -1770,7 +1770,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:04:54Z"
+   "capturedAt": "2026-12-26T13:51:46Z"
   },
   {
    "productId": "sv10-blister3",
@@ -1800,7 +1800,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:05:01Z"
+   "capturedAt": "2026-12-26T13:52:10Z"
   },
   {
    "productId": "sv10-blister3",
@@ -2156,11 +2156,11 @@
    "productId": "swsh2-blister4",
    "item": "MLB7481077742",
    "title": "Blister Quádruplo Pokemon Rixa Rebelde - Duraludon",
-   "price": 284.99,
+   "price": 282.99,
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-16T15:23:49Z"
+   "capturedAt": "2026-12-26T13:51:46Z"
   },
   {
    "productId": "sv2-blister4",
@@ -2290,7 +2290,7 @@
    "listPrice": 499.99,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:03Z"
+   "capturedAt": "2026-12-26T13:54:01Z"
   },
   {
    "productId": "c30-etb-en",
@@ -2380,7 +2380,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:03Z"
+   "capturedAt": "2026-12-26T13:54:06Z"
   },
   {
    "productId": "me05-etb-en",
@@ -2646,11 +2646,11 @@
    "productId": "me05-desafio",
    "item": "MLB5244561669",
    "title": "Pokémon Desafio Estratégico Escuridão Absoluta Build Battle",
-   "price": 134.99,
-   "listPrice": 179.99,
+   "price": 179.99,
+   "listPrice": null,
    "seller": null,
    "freeShipping": null,
-   "capturedAt": "2026-12-21T18:56:09Z"
+   "capturedAt": "2026-12-26T13:53:24Z"
   },
   {
    "productId": "me05-desafio",
@@ -2845,12 +2845,12 @@
   {
    "productId": "c30-colecao_ilustracao",
    "item": "MLB5605821161",
-   "title": "Box Coleção Ilustração Parceiro Inicial 30anos Série 1 Copag",
-   "price": 289.9,
+   "title": "Box Coleção Ilustração Parceiro Inicial 30 anos Série 1 Copag Português",
+   "price": 309.9,
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-11-27T14:50:17Z"
+   "capturedAt": "2026-12-26T13:52:44Z"
   },
   {
    "productId": "c30-colecao_ilustracao",
@@ -2870,7 +2870,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:24Z"
+   "capturedAt": "2026-12-26T13:53:20Z"
   },
   {
    "productId": "me04-combo",
@@ -3180,7 +3180,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:05:05Z"
+   "capturedAt": "2026-12-26T13:52:15Z"
   },
   {
    "productId": "me03-blister4",
@@ -3200,7 +3200,7 @@
    "listPrice": 19.49,
    "seller": "COPAG por D Divertidus Brinquedos",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:14Z"
+   "capturedAt": "2026-12-26T13:53:08Z"
   },
   {
    "productId": "me06-booster",
@@ -3210,7 +3210,7 @@
    "listPrice": 19.49,
    "seller": "POKÉMON por D Divertidus Brinquedos",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:14Z"
+   "capturedAt": "2026-12-26T13:53:08Z"
   },
   {
    "productId": "me03-booster",
@@ -3240,7 +3240,7 @@
    "listPrice": null,
    "seller": "COPAG por Toys For You",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:04:47Z"
+   "capturedAt": "2026-12-26T13:51:36Z"
   },
   {
    "productId": "me04-blister3",
@@ -3270,7 +3270,7 @@
    "listPrice": null,
    "seller": "COPAG por BOX DA LEITURA",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:05:14Z"
+   "capturedAt": "2026-12-26T13:52:15Z"
   },
   {
    "productId": "me05-colecao",
@@ -3320,7 +3320,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:04:54Z"
+   "capturedAt": "2026-12-26T13:51:46Z"
   },
   {
    "productId": "sv5-blister3",
@@ -3420,7 +3420,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:31Z"
+   "capturedAt": "2026-12-26T13:54:26Z"
   },
   {
    "productId": "me05-box36",
@@ -3440,7 +3440,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:04:27Z"
+   "capturedAt": "2026-12-26T13:51:32Z"
   },
   {
    "productId": "swsh11-booster",
@@ -3560,7 +3560,7 @@
    "listPrice": null,
    "seller": "COPAG por BALUBE COMÉRCIO DIGITAL",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:05:38Z"
+   "capturedAt": "2026-12-26T13:52:26Z"
   },
   {
    "productId": "sv8-box36",
@@ -3670,7 +3670,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:19Z"
+   "capturedAt": "2026-12-26T13:53:12Z"
   },
   {
    "productId": "c30-blister3",
@@ -3700,7 +3700,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:05:14Z"
+   "capturedAt": "2026-12-26T13:52:19Z"
   },
   {
    "productId": "me02-blister3",
@@ -3930,7 +3930,7 @@
    "listPrice": 42.99,
    "seller": "COPAG por Pokémon",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:07Z"
+   "capturedAt": "2026-12-26T13:54:09Z"
   },
   {
    "productId": "me04-blister3",
@@ -4640,7 +4640,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:05:01Z"
+   "capturedAt": "2026-12-26T13:52:10Z"
   },
   {
    "productId": "sv4_5-blister3",
@@ -4920,7 +4920,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:06Z"
+   "capturedAt": "2026-12-26T13:54:06Z"
   },
   {
    "productId": "me03-box36",
@@ -5120,7 +5120,7 @@
    "listPrice": null,
    "seller": "BALUBE COMÉRCIO DIGITAL",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:04:27Z"
+   "capturedAt": "2026-12-26T13:51:32Z"
   },
   {
    "productId": "me03-blister1",
@@ -5140,7 +5140,7 @@
    "listPrice": null,
    "seller": "COPAG por BALUBE COMÉRCIO DIGITAL",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:05:43Z"
+   "capturedAt": "2026-12-26T13:52:39Z"
   },
   {
    "productId": "me04-box36",
@@ -5160,7 +5160,7 @@
    "listPrice": 729.98,
    "seller": "COPAG por Beltaf",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:06Z"
+   "capturedAt": "2026-12-26T13:54:01Z"
   },
   {
    "productId": "me04-blister3",
@@ -5170,7 +5170,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:05:01Z"
+   "capturedAt": "2026-12-26T13:52:10Z"
   },
   {
    "productId": "me04-etb",
@@ -5200,7 +5200,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:05:05Z"
+   "capturedAt": "2026-12-26T13:52:15Z"
   },
   {
    "productId": "me04-blister4",
@@ -5260,7 +5260,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:05:14Z"
+   "capturedAt": "2026-12-26T13:52:19Z"
   },
   {
    "productId": "me05-blister4",
@@ -5280,7 +5280,7 @@
    "listPrice": 18.99,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:04:47Z"
+   "capturedAt": "2026-12-26T13:51:36Z"
   },
   {
    "productId": "me05-etb",
@@ -5310,7 +5310,7 @@
    "listPrice": 59.9,
    "seller": null,
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:24Z"
+   "capturedAt": "2026-12-26T13:53:20Z"
   },
   {
    "productId": "me05-blister3",
@@ -5490,7 +5490,7 @@
    "listPrice": 49,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:05:01Z"
+   "capturedAt": "2026-12-26T13:52:10Z"
   },
   {
    "productId": "me04-desafio",
@@ -5560,7 +5560,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:19Z"
+   "capturedAt": "2026-12-26T13:53:12Z"
   },
   {
    "productId": "me05-booster",
@@ -5570,7 +5570,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:24Z"
+   "capturedAt": "2026-12-26T13:53:20Z"
   },
   {
    "productId": "me05-blister1",
@@ -5710,7 +5710,7 @@
    "listPrice": null,
    "seller": null,
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:05:50Z"
+   "capturedAt": "2026-12-26T13:52:52Z"
   },
   {
    "productId": "me03-blister3",
@@ -5730,7 +5730,7 @@
    "listPrice": null,
    "seller": "COPAG por Pokémon",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:24Z"
+   "capturedAt": "2026-12-26T13:53:20Z"
   },
   {
    "productId": "me02_5-blister4",
@@ -6040,7 +6040,7 @@
    "listPrice": 599.9,
    "seller": "MUNDO TOY",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:14Z"
+   "capturedAt": "2026-12-26T13:53:08Z"
   },
   {
    "productId": "me06-etb",
@@ -6300,7 +6300,7 @@
    "listPrice": 298,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:14Z"
+   "capturedAt": "2026-12-26T13:53:08Z"
   },
   {
    "productId": "c30-combo6",
@@ -6400,7 +6400,7 @@
    "listPrice": null,
    "seller": null,
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:05:05Z"
+   "capturedAt": "2026-12-26T13:52:15Z"
   },
   {
    "productId": "me03-blister1",
@@ -6410,7 +6410,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:04:27Z"
+   "capturedAt": "2026-12-26T13:51:32Z"
   },
   {
    "productId": "me04-blister3",
@@ -6430,7 +6430,7 @@
    "listPrice": 55.9,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:05:14Z"
+   "capturedAt": "2026-12-26T13:52:19Z"
   },
   {
    "productId": "me04-blister1",
@@ -6450,7 +6450,7 @@
    "listPrice": 619.98,
    "seller": "COPAG por Beltaf",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:05:54Z"
+   "capturedAt": "2026-12-26T13:52:57Z"
   },
   {
    "productId": "me05-blister4",
@@ -6490,7 +6490,7 @@
    "listPrice": 629.98,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:05:38Z"
+   "capturedAt": "2026-12-26T13:52:26Z"
   },
   {
    "productId": "me05-blister3",
@@ -6560,7 +6560,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:05:50Z"
+   "capturedAt": "2026-12-26T13:52:52Z"
   },
   {
    "productId": "me04-etb",
@@ -6600,7 +6600,7 @@
    "listPrice": 194.99,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:03Z"
+   "capturedAt": "2026-12-26T13:54:01Z"
   },
   {
    "productId": "c30-blister2",
@@ -6640,7 +6640,7 @@
    "listPrice": 44.9,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:14Z"
+   "capturedAt": "2026-12-26T13:53:08Z"
   },
   {
    "productId": "me06-blister3",
@@ -6670,7 +6670,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:19Z"
+   "capturedAt": "2026-12-26T13:53:12Z"
   },
   {
    "productId": "me06-etb",
@@ -6810,7 +6810,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:07Z"
+   "capturedAt": "2026-12-26T13:54:09Z"
   },
   {
    "productId": "me03-blister3",
@@ -6970,7 +6970,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:35Z"
+   "capturedAt": "2026-12-26T13:53:58Z"
   },
   {
    "productId": "c30-colecao_poster",
@@ -7000,7 +7000,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:14Z"
+   "capturedAt": "2026-12-26T13:53:08Z"
   },
   {
    "productId": "me06-combo",
@@ -7010,7 +7010,7 @@
    "listPrice": 399.9,
    "seller": "MUNDO TOY",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:14Z"
+   "capturedAt": "2026-12-26T13:53:08Z"
   },
   {
    "productId": "me06-etb",
@@ -7060,7 +7060,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:03Z"
+   "capturedAt": "2026-12-26T13:54:01Z"
   },
   {
    "productId": "c30-etb-en",
@@ -7220,7 +7220,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:05:47Z"
+   "capturedAt": "2026-12-26T13:52:44Z"
   },
   {
    "productId": "me04-blister4",
@@ -7250,7 +7250,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:04:27Z"
+   "capturedAt": "2026-12-26T13:51:32Z"
   },
   {
    "productId": "me04-blister1",
@@ -7400,7 +7400,7 @@
    "listPrice": 250.99,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:03Z"
+   "capturedAt": "2026-12-26T13:54:01Z"
   },
   {
    "productId": "me06-box36",
@@ -7460,7 +7460,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:07Z"
+   "capturedAt": "2026-12-26T13:54:09Z"
   },
   {
    "productId": "me03-etb-en",
@@ -7510,7 +7510,7 @@
    "listPrice": 59.9,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:05:14Z"
+   "capturedAt": "2026-12-26T13:52:19Z"
   },
   {
    "productId": "sv8_5-blister4",
@@ -7550,7 +7550,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:07Z"
+   "capturedAt": "2026-12-26T13:54:09Z"
   },
   {
    "productId": "me06-etb",
@@ -7580,7 +7580,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:10Z"
+   "capturedAt": "2026-12-26T13:54:17Z"
   },
   {
    "productId": "c30-deck-espeon",
@@ -7620,7 +7620,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:05:05Z"
+   "capturedAt": "2026-12-26T13:52:15Z"
   },
   {
    "productId": "me06-blister3",
@@ -7680,7 +7680,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:05:05Z"
+   "capturedAt": "2026-12-26T13:52:15Z"
   },
   {
    "productId": "me02_5-colecao_ex-mega-feraligator",
@@ -7870,7 +7870,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:07Z"
+   "capturedAt": "2026-12-26T13:54:09Z"
   },
   {
    "productId": "me05-blister4",
@@ -7920,7 +7920,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:31Z"
+   "capturedAt": "2026-12-26T13:54:26Z"
   },
   {
    "productId": "c30-deck-umbreon",
@@ -7940,7 +7940,7 @@
    "listPrice": 199.9,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:31Z"
+   "capturedAt": "2026-12-26T13:52:26Z"
   },
   {
    "productId": "c30-minilata-en",
@@ -8020,7 +8020,7 @@
    "listPrice": 462.15,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:27Z"
+   "capturedAt": "2026-12-26T13:53:24Z"
   },
   {
    "productId": "me05-etb",
@@ -8140,7 +8140,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-16T15:24:23Z"
+   "capturedAt": "2026-12-26T13:52:52Z"
   },
   {
    "productId": "me04-blister1",
@@ -8160,7 +8160,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:27Z"
+   "capturedAt": "2026-12-26T13:53:20Z"
   },
   {
    "productId": "me05-etb-en",
@@ -8170,17 +8170,17 @@
    "listPrice": 548,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:05:50Z"
+   "capturedAt": "2026-12-26T13:52:52Z"
   },
   {
    "productId": "me05-etb-en",
    "item": "MLB7150328620",
    "title": "Pitch Black Etb - Elite Trainer Box Inglês Original Lacrado",
-   "price": 499.99,
-   "listPrice": 699,
+   "price": 699,
+   "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-16T15:24:23Z"
+   "capturedAt": "2026-12-26T13:52:19Z"
   },
   {
    "productId": "me05-blister3",
@@ -8200,7 +8200,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:04:47Z"
+   "capturedAt": "2026-12-26T13:51:36Z"
   },
   {
    "productId": "me05-combo18",
@@ -8296,11 +8296,11 @@
    "productId": "c30-blister2",
    "item": "MLB5472503127",
    "title": "Pokémontcg Blister Duplo Coleção 30 Anos - Português Copag",
-   "price": 117,
+   "price": 112,
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-21T18:55:57Z"
+   "capturedAt": "2026-12-26T13:51:46Z"
   },
   {
    "productId": "c30-blister2",
@@ -8310,7 +8310,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:04:51Z"
+   "capturedAt": "2026-12-26T13:51:40Z"
   },
   {
    "productId": "c30-blister2",
@@ -8360,7 +8360,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:31Z"
+   "capturedAt": "2026-12-26T13:53:30Z"
   },
   {
    "productId": "c30-etb",
@@ -8400,7 +8400,7 @@
    "listPrice": null,
    "seller": null,
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:05:47Z"
+   "capturedAt": "2026-12-26T13:52:44Z"
   },
   {
    "productId": "c30-etb-en",
@@ -8430,7 +8430,7 @@
    "listPrice": null,
    "seller": null,
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:05:47Z"
+   "capturedAt": "2026-12-26T13:52:44Z"
   },
   {
    "productId": "me06-blister3",
@@ -8440,7 +8440,7 @@
    "listPrice": 78.9,
    "seller": "MUNDO TOY",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:14Z"
+   "capturedAt": "2026-12-26T13:53:08Z"
   },
   {
    "productId": "me06-blister3",
@@ -8450,7 +8450,7 @@
    "listPrice": 64.92,
    "seller": "COPAG por A PAGINA",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:19Z"
+   "capturedAt": "2026-12-26T13:53:12Z"
   },
   {
    "productId": "me06-blister4",
@@ -8470,7 +8470,7 @@
    "listPrice": 78.9,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:07Z"
+   "capturedAt": "2026-12-26T13:52:15Z"
   },
   {
    "productId": "me06-blister4",
@@ -8480,7 +8480,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:05:14Z"
+   "capturedAt": "2026-12-26T13:52:19Z"
   },
   {
    "productId": "c30-combo",
@@ -8560,7 +8560,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:04:47Z"
+   "capturedAt": "2026-12-26T13:51:36Z"
   },
   {
    "productId": "me06-blister1",
@@ -8620,7 +8620,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:19Z"
+   "capturedAt": "2026-12-26T13:53:12Z"
   },
   {
    "productId": "c30-deck-umbreon",
@@ -8670,7 +8670,7 @@
    "listPrice": 239,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:35Z"
+   "capturedAt": "2026-12-26T13:53:58Z"
   },
   {
    "productId": "c30-minilata",
@@ -8740,7 +8740,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:05:05Z"
+   "capturedAt": "2026-12-26T13:52:15Z"
   },
   {
    "productId": "me02-blister4",
@@ -8800,7 +8800,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:03Z"
+   "capturedAt": "2026-12-26T13:54:01Z"
   },
   {
    "productId": "me06-colecao_ex-mega-rayquaza",
@@ -8830,7 +8830,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:05:05Z"
+   "capturedAt": "2026-12-26T13:52:15Z"
   },
   {
    "productId": "me02_5-blister4",
@@ -8840,7 +8840,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:05:14Z"
+   "capturedAt": "2026-12-26T13:52:19Z"
   },
   {
    "productId": "me02_5-blister3",
@@ -8850,7 +8850,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:07Z"
+   "capturedAt": "2026-12-26T13:54:09Z"
   },
   {
    "productId": "me02_5-blister3",
@@ -8880,7 +8880,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:06Z"
+   "capturedAt": "2026-12-26T13:54:06Z"
   },
   {
    "productId": "me04-box36",
@@ -8890,7 +8890,7 @@
    "listPrice": null,
    "seller": null,
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:06Z"
+   "capturedAt": "2026-12-26T13:54:06Z"
   },
   {
    "productId": "sv8_5-combo",
@@ -8940,7 +8940,7 @@
    "listPrice": 640,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:31Z"
+   "capturedAt": "2026-12-26T13:54:37Z"
   },
   {
    "productId": "me02_5-colecao_ex-mega-feraligator",
@@ -9020,7 +9020,7 @@
    "listPrice": 300,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:03Z"
+   "capturedAt": "2026-12-26T13:54:01Z"
   },
   {
    "productId": "me06-blister1-en",
@@ -9082,7 +9082,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:04:27Z"
+   "capturedAt": "2026-12-26T13:51:32Z"
   },
   {
    "productId": "me04-blister1",
@@ -9102,7 +9102,7 @@
    "listPrice": 42.9,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:27Z"
+   "capturedAt": "2026-12-26T13:53:24Z"
   },
   {
    "productId": "me03-blister4",
@@ -9112,7 +9112,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:07Z"
+   "capturedAt": "2026-12-26T13:54:09Z"
   },
   {
    "productId": "me04-box36",
@@ -9152,7 +9152,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:05:47Z"
+   "capturedAt": "2026-12-26T13:52:44Z"
   },
   {
    "productId": "me04-etb",
@@ -9202,7 +9202,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-21T18:55:56Z"
+   "capturedAt": "2026-12-26T13:51:36Z"
   },
   {
    "productId": "me05-etb",
@@ -9272,7 +9272,7 @@
    "listPrice": null,
    "seller": "COPAG por BOX DA LEITURA",
    "freeShipping": null,
-   "capturedAt": "2026-12-21T18:56:09Z"
+   "capturedAt": "2026-12-26T13:53:24Z"
   },
   {
    "productId": "c30-blister3",
@@ -9282,7 +9282,7 @@
    "listPrice": 99.99,
    "seller": "COPAG por Pokémon",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:07Z"
+   "capturedAt": "2026-12-26T13:54:09Z"
   },
   {
    "productId": "c30-blister3",
@@ -9332,7 +9332,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:04:54Z"
+   "capturedAt": "2026-12-26T13:51:46Z"
   },
   {
    "productId": "c30-colecao_ex-sylveon",
@@ -9402,7 +9402,7 @@
    "listPrice": 299.9,
    "seller": null,
    "freeShipping": null,
-   "capturedAt": "2026-12-21T18:56:09Z"
+   "capturedAt": "2026-12-26T13:52:39Z"
   },
   {
    "productId": "me06-blister4",
@@ -9412,7 +9412,7 @@
    "listPrice": 55.99,
    "seller": "COPAG por Pokémon",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:07Z"
+   "capturedAt": "2026-12-26T13:54:09Z"
   },
   {
    "productId": "c30-box20-zh",
@@ -9452,7 +9452,7 @@
    "listPrice": null,
    "seller": null,
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:05:47Z"
+   "capturedAt": "2026-12-26T13:52:44Z"
   },
   {
    "productId": "me06-etb",
@@ -9462,7 +9462,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:05:47Z"
+   "capturedAt": "2026-12-26T13:52:44Z"
   },
   {
    "productId": "me06-etb",
@@ -9542,7 +9542,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:14Z"
+   "capturedAt": "2026-12-26T13:53:08Z"
   },
   {
    "productId": "me06-combo",
@@ -9572,7 +9572,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:35Z"
+   "capturedAt": "2026-12-26T13:53:58Z"
   },
   {
    "productId": "c30-colecao_poster",
@@ -9682,7 +9682,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:14Z"
+   "capturedAt": "2026-12-26T13:53:08Z"
   },
   {
    "productId": "me06-desafio",
@@ -9702,7 +9702,7 @@
    "listPrice": null,
    "seller": "COPAG por BOX DA LEITURA",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:19Z"
+   "capturedAt": "2026-12-26T13:53:12Z"
   },
   {
    "productId": "me06-desafio",
@@ -9722,7 +9722,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:34Z"
+   "capturedAt": "2026-12-26T13:54:37Z"
   },
   {
    "productId": "c30-colecao_premium-umbreon",
@@ -9752,7 +9752,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:31Z"
+   "capturedAt": "2026-12-26T13:54:26Z"
   },
   {
    "productId": "c30-colecao_premium-umbreon",
@@ -9782,7 +9782,7 @@
    "listPrice": null,
    "seller": null,
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:05:54Z"
+   "capturedAt": "2026-12-26T13:52:57Z"
   },
   {
    "productId": "me06-etb-en",
@@ -9802,7 +9802,7 @@
    "listPrice": null,
    "seller": null,
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:31Z"
+   "capturedAt": "2026-12-26T13:53:30Z"
   },
   {
    "productId": "me06-colecao_ex-mega-rayquaza",
@@ -9922,7 +9922,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:05:43Z"
+   "capturedAt": "2026-12-26T13:52:39Z"
   },
   {
    "productId": "c30-colecao_premium-espeon",
@@ -9952,7 +9952,7 @@
    "listPrice": 78.98,
    "seller": "COPAG por Beltaf",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:07Z"
+   "capturedAt": "2026-12-26T13:54:09Z"
   },
   {
    "productId": "sv8-box36",
@@ -9962,7 +9962,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-21T18:56:09Z"
+   "capturedAt": "2026-12-26T13:54:06Z"
   },
   {
    "productId": "c30-colecao_miniatura",
@@ -9992,7 +9992,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:06Z"
+   "capturedAt": "2026-12-26T13:54:06Z"
   },
   {
    "productId": "c30-deck-umbreon",
@@ -10022,7 +10022,7 @@
    "listPrice": null,
    "seller": null,
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:05:47Z"
+   "capturedAt": "2026-12-26T13:52:44Z"
   },
   {
    "productId": "me02-combo",
@@ -10032,7 +10032,7 @@
    "listPrice": null,
    "seller": null,
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:05:43Z"
+   "capturedAt": "2026-12-26T13:52:39Z"
   },
   {
    "productId": "me05-desafio",
@@ -10042,7 +10042,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:24Z"
+   "capturedAt": "2026-12-26T13:53:20Z"
   },
   {
    "productId": "me05-blister3",
@@ -10062,7 +10062,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:31Z"
+   "capturedAt": "2026-12-26T13:53:30Z"
   },
   {
    "productId": "me03-etb",
@@ -10082,7 +10082,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:05:50Z"
+   "capturedAt": "2026-12-26T13:52:52Z"
   },
   {
    "productId": "me02-box36",
@@ -10092,7 +10092,7 @@
    "listPrice": 799.98,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:03Z"
+   "capturedAt": "2026-12-26T13:54:01Z"
   },
   {
    "productId": "me06-box36",
@@ -10102,7 +10102,7 @@
    "listPrice": null,
    "seller": "POKÉMON por Toysnet",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:06Z"
+   "capturedAt": "2026-12-26T13:54:06Z"
   },
   {
    "productId": "c30-etb",
@@ -10112,7 +10112,7 @@
    "listPrice": null,
    "seller": "COPAG por MERCANTIL DO CELULAR",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:05:47Z"
+   "capturedAt": "2026-12-26T13:52:44Z"
   },
   {
    "productId": "me02_5-blister4",
@@ -10122,7 +10122,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:05:14Z"
+   "capturedAt": "2026-12-26T13:52:19Z"
   },
   {
    "productId": "me02-blister4",
@@ -10132,7 +10132,7 @@
    "listPrice": 130.98,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:05:14Z"
+   "capturedAt": "2026-12-26T13:52:15Z"
   },
   {
    "productId": "sv8_5-combo",
@@ -10142,7 +10142,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:05:38Z"
+   "capturedAt": "2026-12-26T13:52:26Z"
   },
   {
    "productId": "me03-blister4",
@@ -10152,7 +10152,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:07Z"
+   "capturedAt": "2026-12-26T13:54:09Z"
   },
   {
    "productId": "me03-blister4",
@@ -10162,7 +10162,7 @@
    "listPrice": 74.98,
    "seller": null,
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:05:14Z"
+   "capturedAt": "2026-12-26T13:52:19Z"
   },
   {
    "productId": "me02_5-lata-en",
@@ -10172,7 +10172,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:08Z"
+   "capturedAt": "2026-12-26T13:54:13Z"
   },
   {
    "productId": "me02_5-lata-en",
@@ -10182,7 +10182,7 @@
    "listPrice": null,
    "seller": null,
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:08Z"
+   "capturedAt": "2026-12-26T13:54:13Z"
   },
   {
    "productId": "me03-etb",
@@ -10192,7 +10192,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:05:50Z"
+   "capturedAt": "2026-12-26T13:52:52Z"
   },
   {
    "productId": "me03-etb",
@@ -10212,7 +10212,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:05:14Z"
+   "capturedAt": "2026-12-26T13:52:19Z"
   },
   {
    "productId": "me04-booster",
@@ -10222,7 +10222,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:05:43Z"
+   "capturedAt": "2026-12-26T13:52:39Z"
   },
   {
    "productId": "me04-blister1",
@@ -10232,7 +10232,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:04:47Z"
+   "capturedAt": "2026-12-26T13:51:36Z"
   },
   {
    "productId": "me04-blister1",
@@ -10242,7 +10242,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:04:27Z"
+   "capturedAt": "2026-12-26T13:51:32Z"
   },
   {
    "productId": "me05-etb",
@@ -10252,7 +10252,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:27Z"
+   "capturedAt": "2026-12-26T13:53:20Z"
   },
   {
    "productId": "me05-etb",
@@ -10262,7 +10262,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:07Z"
+   "capturedAt": "2026-12-26T13:53:03Z"
   },
   {
    "productId": "me05-etb",
@@ -10272,7 +10272,7 @@
    "listPrice": 599,
    "seller": "COPAG por SUPPLY STORE",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:27Z"
+   "capturedAt": "2026-12-26T13:53:20Z"
   },
   {
    "productId": "me05-box36",
@@ -10282,7 +10282,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:27Z"
+   "capturedAt": "2026-12-26T13:53:24Z"
   },
   {
    "productId": "me05-combo18",
@@ -10292,7 +10292,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:03Z"
+   "capturedAt": "2026-12-26T13:54:09Z"
   },
   {
    "productId": "me05-blister3",
@@ -10302,7 +10302,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:27Z"
+   "capturedAt": "2026-12-26T13:53:24Z"
   },
   {
    "productId": "me02-blister1",
@@ -10322,7 +10322,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:04:27Z"
+   "capturedAt": "2026-12-26T13:51:32Z"
   },
   {
    "productId": "c30-blister3",
@@ -10332,7 +10332,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:07Z"
+   "capturedAt": "2026-12-26T13:54:09Z"
   },
   {
    "productId": "c30-blister3",
@@ -10342,7 +10342,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:31Z"
+   "capturedAt": "2026-12-26T13:53:30Z"
   },
   {
    "productId": "c30-blister3",
@@ -10352,7 +10352,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:31Z"
+   "capturedAt": "2026-12-26T13:53:58Z"
   },
   {
    "productId": "c30-blister3",
@@ -10362,7 +10362,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:05:01Z"
+   "capturedAt": "2026-12-26T13:52:10Z"
   },
   {
    "productId": "c30-blister2",
@@ -10372,7 +10372,7 @@
    "listPrice": 169.9,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:35Z"
+   "capturedAt": "2026-12-26T13:54:09Z"
   },
   {
    "productId": "c30-blister2",
@@ -10392,7 +10392,7 @@
    "listPrice": null,
    "seller": "COPAG por WEE TOYS",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:05:43Z"
+   "capturedAt": "2026-12-26T13:52:39Z"
   },
   {
    "productId": "c30-combo",
@@ -10402,7 +10402,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:31Z"
+   "capturedAt": "2026-12-26T13:53:30Z"
   },
   {
    "productId": "c30-combo",
@@ -10412,7 +10412,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:03Z"
+   "capturedAt": "2026-12-26T13:54:01Z"
   },
   {
    "productId": "c30-combo",
@@ -10422,7 +10422,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:35Z"
+   "capturedAt": "2026-12-26T13:53:58Z"
   },
   {
    "productId": "c30-combo",
@@ -10442,7 +10442,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:07Z"
+   "capturedAt": "2026-12-26T13:54:09Z"
   },
   {
    "productId": "c30-etb-en",
@@ -10452,7 +10452,7 @@
    "listPrice": 1587,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:31Z"
+   "capturedAt": "2026-12-26T13:54:26Z"
   },
   {
    "productId": "me06-etb",
@@ -10462,7 +10462,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:05:50Z"
+   "capturedAt": "2026-12-26T13:52:52Z"
   },
   {
    "productId": "me06-etb",
@@ -10472,7 +10472,7 @@
    "listPrice": 449.9,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:05:50Z"
+   "capturedAt": "2026-12-26T13:52:52Z"
   },
   {
    "productId": "me06-etb",
@@ -10482,7 +10482,7 @@
    "listPrice": 449.99,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:05:47Z"
+   "capturedAt": "2026-12-26T13:52:44Z"
   },
   {
    "productId": "me06-box36",
@@ -10492,7 +10492,7 @@
    "listPrice": 449.9,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:06Z"
+   "capturedAt": "2026-12-26T13:54:06Z"
   },
   {
    "productId": "me06-box36",
@@ -10502,7 +10502,7 @@
    "listPrice": 443.2,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:03Z"
+   "capturedAt": "2026-12-26T13:54:01Z"
   },
   {
    "productId": "me06-box36",
@@ -10512,7 +10512,7 @@
    "listPrice": 589.99,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:06Z"
+   "capturedAt": "2026-12-26T13:54:06Z"
   },
   {
    "productId": "me06-combo",
@@ -10522,7 +10522,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:19Z"
+   "capturedAt": "2026-12-26T13:53:12Z"
   },
   {
    "productId": "me06-blister1",
@@ -10532,7 +10532,7 @@
    "listPrice": null,
    "seller": null,
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:04:47Z"
+   "capturedAt": "2026-12-26T13:51:36Z"
   },
   {
    "productId": "me06-blister1",
@@ -10542,7 +10542,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:04:27Z"
+   "capturedAt": "2026-12-26T13:51:32Z"
   },
   {
    "productId": "me02_5-blister3",
@@ -10562,7 +10562,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:14Z"
+   "capturedAt": "2026-12-26T13:53:08Z"
   },
   {
    "productId": "me06-desafio",
@@ -10572,7 +10572,7 @@
    "listPrice": 159.9,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:06Z"
+   "capturedAt": "2026-12-26T13:53:08Z"
   },
   {
    "productId": "me06-desafio",
@@ -10582,7 +10582,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:14Z"
+   "capturedAt": "2026-12-26T13:53:08Z"
   },
   {
    "productId": "me06-combo18",
@@ -10592,7 +10592,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:19Z"
+   "capturedAt": "2026-12-26T13:53:12Z"
   },
   {
    "productId": "me02-blister3",
@@ -10602,7 +10602,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:05:01Z"
+   "capturedAt": "2026-12-26T13:52:10Z"
   },
   {
    "productId": "c30-deck-umbreon",
@@ -10612,7 +10612,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:31Z"
+   "capturedAt": "2026-12-26T13:54:26Z"
   },
   {
    "productId": "c30-deck-umbreon",
@@ -10622,7 +10622,7 @@
    "listPrice": 139.99,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:35Z"
+   "capturedAt": "2026-12-26T13:53:58Z"
   },
   {
    "productId": "c30-deck-umbreon",
@@ -10632,7 +10632,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:31Z"
+   "capturedAt": "2026-12-26T13:54:26Z"
   },
   {
    "productId": "me06-etb-en",
@@ -10642,7 +10642,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:05:47Z"
+   "capturedAt": "2026-12-26T13:52:44Z"
   },
   {
    "productId": "c30-colecao_poster",
@@ -10652,7 +10652,7 @@
    "listPrice": null,
    "seller": null,
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:03Z"
+   "capturedAt": "2026-12-26T13:54:01Z"
   },
   {
    "productId": "c30-colecao_poster",
@@ -10662,7 +10662,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:05:57Z"
+   "capturedAt": "2026-12-26T13:53:58Z"
   },
   {
    "productId": "c30-colecao_poster",
@@ -10682,7 +10682,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:31Z"
+   "capturedAt": "2026-12-26T13:53:30Z"
   },
   {
    "productId": "c30-minilata",
@@ -10692,7 +10692,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:31Z"
+   "capturedAt": "2026-12-26T13:53:30Z"
   },
   {
    "productId": "c30-minilata",
@@ -10702,7 +10702,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:31Z"
+   "capturedAt": "2026-12-26T13:53:30Z"
   },
   {
    "productId": "c30-minilata",
@@ -10712,7 +10712,7 @@
    "listPrice": null,
    "seller": "COPAG por Pokémon",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:10Z"
+   "capturedAt": "2026-12-26T13:54:13Z"
   },
   {
    "productId": "c30-minilata",
@@ -10742,7 +10742,7 @@
    "listPrice": 159.99,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:10Z"
+   "capturedAt": "2026-12-26T13:54:17Z"
   },
   {
    "productId": "c30-deck-espeon",
@@ -10762,7 +10762,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:05:01Z"
+   "capturedAt": "2026-12-26T13:52:10Z"
   },
   {
    "productId": "me06-booster",
@@ -10772,7 +10772,7 @@
    "listPrice": null,
    "seller": "POKÉMON por MF Brinquedos Infláveis",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:19Z"
+   "capturedAt": "2026-12-26T13:53:12Z"
   },
   {
    "productId": "me06-booster",
@@ -10782,7 +10782,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:19Z"
+   "capturedAt": "2026-12-26T13:53:12Z"
   },
   {
    "productId": "me06-booster",
@@ -10792,7 +10792,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:19Z"
+   "capturedAt": "2026-12-26T13:53:12Z"
   },
   {
    "productId": "c30-colecao_fichario",
@@ -10802,7 +10802,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:06Z"
+   "capturedAt": "2026-12-26T13:53:58Z"
   },
   {
    "productId": "c30-colecao_fichario",
@@ -10812,7 +10812,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:05:54Z"
+   "capturedAt": "2026-12-26T13:53:58Z"
   },
   {
    "productId": "c30-colecao_fichario",
@@ -10822,7 +10822,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:06Z"
+   "capturedAt": "2026-12-26T13:54:26Z"
   },
   {
    "productId": "c30-etb",
@@ -10842,7 +10842,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:19Z"
+   "capturedAt": "2026-12-26T13:53:12Z"
   },
   {
    "productId": "me06-colecao_ex-mega-rayquaza",
@@ -10852,7 +10852,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:14Z"
+   "capturedAt": "2026-12-26T13:53:08Z"
   },
   {
    "productId": "me06-colecao_ex-mega-rayquaza",
@@ -10862,7 +10862,7 @@
    "listPrice": 249.9,
    "seller": null,
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:19Z"
+   "capturedAt": "2026-12-26T13:53:12Z"
   },
   {
    "productId": "c30-colecao_premium",
@@ -10872,7 +10872,7 @@
    "listPrice": 699.9,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:31Z"
+   "capturedAt": "2026-12-26T13:54:37Z"
   },
   {
    "productId": "c30-colecao_premium",
@@ -10882,7 +10882,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:35Z"
+   "capturedAt": "2026-12-26T13:53:58Z"
   },
   {
    "productId": "c30-colecao_premium",
@@ -10892,7 +10892,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:31Z"
+   "capturedAt": "2026-12-26T13:54:26Z"
   },
   {
    "productId": "c30-colecao_premium",
@@ -10902,7 +10902,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:31Z"
+   "capturedAt": "2026-12-26T13:54:26Z"
   },
   {
    "productId": "c30-colecao_premium",
@@ -10912,7 +10912,7 @@
    "listPrice": null,
    "seller": null,
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:31Z"
+   "capturedAt": "2026-12-26T13:54:26Z"
   },
   {
    "productId": "c30-colecao_premium-umbreon",
@@ -10922,7 +10922,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:34Z"
+   "capturedAt": "2026-12-26T13:54:37Z"
   },
   {
    "productId": "c30-colecao_premium-umbreon",
@@ -10932,7 +10932,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:31Z"
+   "capturedAt": "2026-12-26T13:54:26Z"
   },
   {
    "productId": "c30-colecao_premium-umbreon",
@@ -10942,7 +10942,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:34Z"
+   "capturedAt": "2026-12-26T13:54:37Z"
   },
   {
    "productId": "c30-colecao_premium-umbreon",
@@ -10952,7 +10952,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:31Z"
+   "capturedAt": "2026-12-26T13:54:26Z"
   },
   {
    "productId": "c30-lata",
@@ -10962,7 +10962,7 @@
    "listPrice": 77.99,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:31Z"
+   "capturedAt": "2026-12-26T13:54:13Z"
   },
   {
    "productId": "c30-lata",
@@ -10972,7 +10972,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:31Z"
+   "capturedAt": "2026-12-26T13:53:30Z"
   },
   {
    "productId": "c30-lata",
@@ -10982,7 +10982,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:08Z"
+   "capturedAt": "2026-12-26T13:54:13Z"
   },
   {
    "productId": "c30-lata",
@@ -10992,7 +10992,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:31Z"
+   "capturedAt": "2026-12-26T13:53:30Z"
   },
   {
    "productId": "c30-lata",
@@ -11012,7 +11012,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:35Z"
+   "capturedAt": "2026-12-26T13:53:58Z"
   },
   {
    "productId": "c30-deck",
@@ -11032,7 +11032,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:05:57Z"
+   "capturedAt": "2026-12-26T13:53:03Z"
   },
   {
    "productId": "me06-box36-en",
@@ -11042,7 +11042,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:03Z"
+   "capturedAt": "2026-12-26T13:54:01Z"
   },
   {
    "productId": "c30-colecao_premium-espeon",
@@ -11052,7 +11052,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:34Z"
+   "capturedAt": "2026-12-26T13:54:37Z"
   },
   {
    "productId": "c30-colecao_premium-espeon",
@@ -11062,7 +11062,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:34Z"
+   "capturedAt": "2026-12-26T13:54:37Z"
   },
   {
    "productId": "c30-colecao_premium-espeon",
@@ -11072,7 +11072,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:10Z"
+   "capturedAt": "2026-12-26T13:54:17Z"
   },
   {
    "productId": "c30-colecao_premium-espeon",
@@ -11082,7 +11082,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:30Z"
+   "capturedAt": "2026-12-26T13:54:22Z"
   },
   {
    "productId": "c30-colecao_premium-espeon",
@@ -11092,17 +11092,17 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:31Z"
+   "capturedAt": "2026-12-26T13:54:26Z"
   },
   {
    "productId": "cn11-box18-zh",
    "item": "MLB5761810773",
    "title": "Pokémon Gem Pack Vol 4 Cbb4c Booster Box 18 Packs Chinês",
-   "price": 339.99,
+   "price": 359.99,
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:03Z"
+   "capturedAt": "2026-12-26T13:54:01Z"
   },
   {
    "productId": "c30-colecao_miniatura",
@@ -11112,7 +11112,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:35Z"
+   "capturedAt": "2026-12-26T13:53:58Z"
   },
   {
    "productId": "c30-colecao_miniatura",
@@ -11122,7 +11122,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:06Z"
+   "capturedAt": "2026-12-26T13:53:30Z"
   },
   {
    "productId": "me02-blister4",
@@ -11132,7 +11132,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:05:14Z"
+   "capturedAt": "2026-12-26T13:52:19Z"
   },
   {
    "productId": "me03-etb-en",
@@ -11142,7 +11142,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:05:54Z"
+   "capturedAt": "2026-12-26T13:52:52Z"
   },
   {
    "productId": "c30-colecao_ilustracao",
@@ -11162,7 +11162,7 @@
    "listPrice": null,
    "seller": null,
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:35Z"
+   "capturedAt": "2026-12-26T13:53:58Z"
   },
   {
    "productId": "c30-minilata-en",
@@ -11172,7 +11172,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:07:08Z"
+   "capturedAt": "2026-12-26T13:54:13Z"
   },
   {
    "productId": "swsh3-booster",
@@ -11192,7 +11192,7 @@
    "listPrice": 399,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:05:38Z"
+   "capturedAt": "2026-12-26T13:52:26Z"
   },
   {
    "productId": "c30-combo6",
@@ -11202,7 +11202,7 @@
    "listPrice": 349.99,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:06:35Z"
+   "capturedAt": "2026-12-26T13:54:26Z"
   },
   {
    "productId": "me03-blister3",
@@ -11212,7 +11212,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:05:01Z"
+   "capturedAt": "2026-12-26T13:52:10Z"
   },
   {
    "productId": "c30-colecao_ex-sylveon",
@@ -11222,7 +11222,37 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:05:57Z"
+   "capturedAt": "2026-12-26T13:52:52Z"
+  },
+  {
+   "productId": "me05-blister4",
+   "item": "MLB7921075208",
+   "title": "Blister Quádruplo Escuridão Absoluta Cartas Pokemon Copag",
+   "price": 49.99,
+   "listPrice": null,
+   "seller": "POKÉMON",
+   "freeShipping": null,
+   "capturedAt": "2026-12-26T13:53:24Z"
+  },
+  {
+   "productId": "me05-box36",
+   "item": "MLB7744220944",
+   "title": "Display Box Pokémon Tcg Escuridão Absoluta 36 Boosters Copag",
+   "price": 580,
+   "listPrice": null,
+   "seller": "COPAG",
+   "freeShipping": null,
+   "capturedAt": "2026-12-26T13:53:24Z"
+  },
+  {
+   "productId": "me05-combo2",
+   "item": "MLB5271014527",
+   "title": "Combo 2 Boosters Pokémon Me05 Escuridão Absoluta",
+   "price": 49.99,
+   "listPrice": null,
+   "seller": "COPAG",
+   "freeShipping": null,
+   "capturedAt": "2026-12-26T13:53:24Z"
   }
  ],
  "updatedAt": "2026-12-26"
