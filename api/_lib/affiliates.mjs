@@ -229,7 +229,9 @@ export function gravarCaptura(sel, { dir = null, seco = false, hoje = new Date()
       const vendedorSh = it.vendedor || antesSh.seller || null;
       if (it.preco != null && !vendedorSh) { semVendedor.shopee.push(it.id); continue; }
       // priceCupom zera na releitura: o preço com cupom era do preço antigo e passaria a valer mais que o novo.
-      upsert(shArq.ofertas, 'item', { productId: it.productId, item: it.id, title: it.titulo, url, price: it.preco, priceCupom: null, seller: vendedorSh, selo: antesSh.selo ?? null, stockNote: null, capturedAt: it.capturadoEm });
+      // Exceção (26/12/2026): a busca mostra o preço JÁ com o cupom da loja; se ele é o mesmo priceCupom de antes, o preço cheio e o com cupom continuam.
+      const mesmoCupom = antesSh.priceCupom != null && it.preco === antesSh.priceCupom;
+      upsert(shArq.ofertas, 'item', { productId: it.productId, item: it.id, title: it.titulo, url, price: mesmoCupom ? antesSh.price : it.preco, priceCupom: mesmoCupom ? antesSh.priceCupom : null, seller: vendedorSh, selo: antesSh.selo ?? null, stockNote: null, capturedAt: it.capturadoEm });
       gravados.shopee++;
     } else if (it.loja === 'amazon') {
       const ex = (am.links || []).find((x) => x.asin === it.id);

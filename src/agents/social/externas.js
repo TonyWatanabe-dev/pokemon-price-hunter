@@ -66,10 +66,10 @@ export function ofertasExternas({ shopee = [], amazon = [], ml = [], products = 
   const prod = new Map((Array.isArray(products) ? products : []).map((p) => [p.id, p]));
   const site = melhoresDoSite(offers);
   const brutas = [
-    ...(Array.isArray(shopee) ? shopee : []).map((x) => ({ loja: 'shopee', ofertaId: `shopee:${x.item}`, titulo: x.title, preco: pos(x.price), precoCupom: pos(x.priceCupom), pix: x.precoPix === true, link: x.url, productId: x.productId, capturedAt: x.capturedAt })),
+    ...(Array.isArray(shopee) ? shopee : []).map((x) => ({ loja: 'shopee', ofertaId: `shopee:${x.item}`, titulo: x.title, preco: pos(x.price), precoCupom: pos(x.priceCupom), pix: x.precoPix === true, link: x.url, productId: x.productId, seller: x.seller ?? null, capturedAt: x.capturedAt })),
     ...(Array.isArray(amazon) ? amazon : []).filter((x) => x?.stockNote !== 'Não disponível')
-      .map((x) => ({ loja: 'amazon', ofertaId: `amazon:${x.asin}`, titulo: x.title, preco: pos(x.price), precoCupom: null, link: x.shortUrl, productId: x.productId, capturedAt: x.capturedAt })),
-    ...(Array.isArray(ml) ? ml : []).map((x) => ({ loja: 'mercadolivre', ofertaId: `mercadolivre:${x.item}`, itemMl: x.item, titulo: x.title, preco: pos(x.price), precoCupom: null, link: x.url, productId: x.productId, capturedAt: x.capturedAt })),
+      .map((x) => ({ loja: 'amazon', ofertaId: `amazon:${x.asin}`, titulo: x.title, preco: pos(x.price), precoCupom: null, link: x.shortUrl, productId: x.productId, seller: x.seller ?? null, capturedAt: x.capturedAt })),
+    ...(Array.isArray(ml) ? ml : []).map((x) => ({ loja: 'mercadolivre', ofertaId: `mercadolivre:${x.item}`, itemMl: x.item, titulo: x.title, preco: pos(x.price), precoCupom: null, link: x.url, productId: x.productId, seller: x.seller ?? null, capturedAt: x.capturedAt })),
   ];
   const melhor = new Map();
   for (const o of brutas) {
@@ -119,7 +119,7 @@ export function candidatoExterno(o, { now = Date.now() } = {}) {
     avisoLeitura(o.capturedAt, now),
   ].filter(Boolean).join('\n');
   const t = `${texto}\n\n${extra}`;
-  return { item: { ofertaId: o.ofertaId, texto: t, canal: 'whatsapp' }, oferta: { id: o.ofertaId, productId: o.productId, storeId: o.loja, firstSeen: null }, foto: o.image, parseMode, afiliado: true, loja: o.loja, preco: o.preco, ...(o.itemMl ? { itemMl: o.itemMl } : {}) };
+  return { item: { ofertaId: o.ofertaId, texto: t, canal: 'whatsapp' }, oferta: { id: o.ofertaId, productId: o.productId, storeId: o.loja, seller: o.seller ?? null, firstSeen: null }, foto: o.image, parseMode, afiliado: true, loja: o.loja, preco: o.preco, ...(o.itemMl ? { itemMl: o.itemMl } : {}) };
 }
 
 /** Intercala as listas na ordem dada (ML, Shopee, Amazon, ML, ...). Lista que acaba sai da roda. */
