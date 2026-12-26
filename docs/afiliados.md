@@ -238,3 +238,7 @@ Pedido do dono: pôr o link de afiliado dele nas três capturas do dia, publicar
 - **Preço no Pix:** a busca da Shopee mostra o preço do Pix. Linha de `shopee-ofertas.json` com `precoPix: true` sai com `priceKind: 'pix'` (site e grupos dizem "no Pix"). A marca é posta à mão após conferir a página; o importador a preserva na releitura.
 - **Fora de propósito:** `1766948313/58225850941` ("Box 360 cartas", R$ 188,96, provável réplica), `1927383025/58268014042` (preço de unitário em anúncio de quádruplo/triplo/unitário), `714969484/58269771250` (esgotado), `464326997/57671170280` (preço só com Pix + cupom).
 - **Amazon:** 15 ASINs sem link curto da SiteStripe, pendentes do dono.
+
+## 26/12/2026: Telegram também usa as leituras manuais (48 h)
+
+O grupo do Telegram estava sem postar ("Elegíveis agora: 0"): só aceitava oferta com frescor "atual" (30 min), e a captura do dono chega ao robô depois disso. Agora `tools/social-telegram-auto.mjs` recebe `--shopee`, `--amazon` e `--ml` e usa a mesma seleção do WhatsApp (`candidatosWhatsApp`: 48 h, foco em economia, cupom), no ritmo do Telegram (`REGRAS`). O post diz quando o preço foi lido e, na Shopee com `precoPix`, "no Pix". Para voltar atrás: `SOCIAL_EXTERNAS=0` (vale para os dois grupos) ou tirar os três parâmetros do workflow.

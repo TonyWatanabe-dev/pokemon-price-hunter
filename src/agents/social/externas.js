@@ -66,7 +66,7 @@ export function ofertasExternas({ shopee = [], amazon = [], ml = [], products = 
   const prod = new Map((Array.isArray(products) ? products : []).map((p) => [p.id, p]));
   const site = melhoresDoSite(offers);
   const brutas = [
-    ...(Array.isArray(shopee) ? shopee : []).map((x) => ({ loja: 'shopee', ofertaId: `shopee:${x.item}`, titulo: x.title, preco: pos(x.price), precoCupom: pos(x.priceCupom), link: x.url, productId: x.productId, capturedAt: x.capturedAt })),
+    ...(Array.isArray(shopee) ? shopee : []).map((x) => ({ loja: 'shopee', ofertaId: `shopee:${x.item}`, titulo: x.title, preco: pos(x.price), precoCupom: pos(x.priceCupom), pix: x.precoPix === true, link: x.url, productId: x.productId, capturedAt: x.capturedAt })),
     ...(Array.isArray(amazon) ? amazon : []).filter((x) => x?.stockNote !== 'Não disponível')
       .map((x) => ({ loja: 'amazon', ofertaId: `amazon:${x.asin}`, titulo: x.title, preco: pos(x.price), precoCupom: null, link: x.shortUrl, productId: x.productId, capturedAt: x.capturedAt })),
     ...(Array.isArray(ml) ? ml : []).map((x) => ({ loja: 'mercadolivre', ofertaId: `mercadolivre:${x.item}`, itemMl: x.item, titulo: x.title, preco: pos(x.price), precoCupom: null, link: x.url, productId: x.productId, capturedAt: x.capturedAt })),
@@ -113,7 +113,7 @@ export function avisoLeitura(capturedAt, now = Date.now()) {
 
 /** Oferta externa → candidato no formato de candidatos() (item.texto em HTML do Telegram; o WhatsApp converte). */
 export function candidatoExterno(o, { now = Date.now() } = {}) {
-  const { texto, parseMode } = montarLegenda({ titulo: o.titulo, atual: o.preco, loja: NOME[o.loja], link: o.link, afiliado: true, produtoId: o.productId });
+  const { texto, parseMode } = montarLegenda({ titulo: o.titulo, atual: o.preco, loja: NOME[o.loja], link: o.link, afiliado: true, produtoId: o.productId, pix: o.pix === true });
   const extra = [
     o.precoCupom && o.precoCupom < o.preco ? `🎟️ Com cupom da Shopee: <b>${esc(reais(o.precoCupom))}</b> (o cupom aparece na página)` : null,
     avisoLeitura(o.capturedAt, now),
