@@ -1,0 +1,763 @@
+[
+  {
+    "t": "2026-12-26T13:00:41.259Z",
+    "productId": "me06-blister3",
+    "offerId": "0a693bde8f3a",
+    "storeName": "Mercado Livre",
+    "to": 29.99,
+    "msrp": 42.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T13:00:41.259Z",
+    "productId": "me06-blister3",
+    "offerId": "13c4df4a263b",
+    "storeName": "Mercado Livre",
+    "to": 39.45,
+    "msrp": 42.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T13:00:41.259Z",
+    "productId": "me05-blister3",
+    "offerId": "1a14cd5ba4e3",
+    "storeName": "Mercado Livre",
+    "to": 41.9,
+    "msrp": 42.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T13:00:41.259Z",
+    "productId": "me06-blister4",
+    "offerId": "22c43d3dab0b",
+    "storeName": "Mercado Livre",
+    "to": 37.9,
+    "msrp": 55.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T13:00:41.259Z",
+    "productId": "c30-blister2",
+    "offerId": "2410275cb73e",
+    "storeName": "Amazon",
+    "to": 57.26,
+    "msrp": 69.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T13:00:41.259Z",
+    "productId": "me05-blister4",
+    "offerId": "3bdc35285dd1",
+    "storeName": "Mercado Livre",
+    "to": 55.19,
+    "msrp": 55.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T13:00:41.259Z",
+    "productId": "me06-blister3",
+    "offerId": "3e21ed356660",
+    "storeName": "Mercado Livre",
+    "to": 37.9,
+    "msrp": 42.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T13:00:41.259Z",
+    "productId": "me05-blister4",
+    "offerId": "3ed3892da7dd",
+    "storeName": "Mercado Livre",
+    "to": 38.9,
+    "msrp": 55.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T13:00:41.259Z",
+    "productId": "me05-blister3",
+    "offerId": "46cce5f3a0e1",
+    "storeName": "Mercado Livre",
+    "to": 29.9,
+    "msrp": 42.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T13:00:41.259Z",
+    "productId": "c30-blister3",
+    "offerId": "671723988365",
+    "storeName": "Mercado Livre",
+    "to": 96.99,
+    "msrp": 99.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T13:00:41.259Z",
+    "productId": "c30-blister3",
+    "offerId": "671723988365",
+    "storeName": "Mercado Livre",
+    "to": 96.99,
+    "msrp": 99.99,
+    "type": "lowest",
+    "from": 99.99
+  },
+  {
+    "t": "2026-12-26T13:00:41.259Z",
+    "productId": "me06-blister4",
+    "offerId": "69287fcb9837",
+    "storeName": "Mercado Livre",
+    "to": 50.27,
+    "msrp": 55.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T13:00:41.259Z",
+    "productId": "me04-blister1",
+    "offerId": "829f237ab6a0",
+    "storeName": "Mercado Livre",
+    "to": 9.9,
+    "msrp": 13.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T13:00:41.259Z",
+    "productId": "me06-blister3",
+    "offerId": "8a9a517f91f5",
+    "storeName": "Mercado Livre",
+    "to": 38.16,
+    "msrp": 42.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T13:00:41.259Z",
+    "productId": "c30-deck-espeon",
+    "offerId": "a2c97946e6e3",
+    "storeName": "Amazon",
+    "to": 109.99,
+    "msrp": 115.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T13:00:41.259Z",
+    "productId": "me04-blister4",
+    "offerId": "c3ee883d7a36",
+    "storeName": "Mercado Livre",
+    "to": 38.9,
+    "msrp": 55.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T13:00:41.259Z",
+    "productId": "me05-blister3",
+    "offerId": "d5d939141292",
+    "storeName": "Mercado Livre",
+    "to": 39.03,
+    "msrp": 42.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T13:00:41.259Z",
+    "productId": "me04-blister3",
+    "offerId": "daeb60b3dfac",
+    "storeName": "Mercado Livre",
+    "to": 29.9,
+    "msrp": 42.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T13:00:41.259Z",
+    "productId": "me05-blister4",
+    "offerId": "ec320c4b84ca",
+    "storeName": "Mercado Livre",
+    "to": 45.33,
+    "msrp": 55.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T13:00:41.259Z",
+    "productId": "c30-deck-umbreon",
+    "offerId": "ecde225aee9b",
+    "storeName": "Amazon",
+    "to": 114.9,
+    "msrp": 115.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T13:30:34.620Z",
+    "productId": "me06-blister4",
+    "offerId": "09694417ee6f",
+    "storeName": "Mercado Livre",
+    "to": 47.86,
+    "msrp": 55.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T13:30:34.620Z",
+    "productId": "me04-blister4",
+    "offerId": "0b6ec88d41c7",
+    "storeName": "Mercado Livre",
+    "to": 54.5,
+    "msrp": 55.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T13:30:34.620Z",
+    "productId": "me06-blister4",
+    "offerId": "0e45d2509068",
+    "storeName": "Mercado Livre",
+    "to": 49.9,
+    "msrp": 55.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T13:30:34.620Z",
+    "productId": "me03-blister4",
+    "offerId": "0ff16cde61ed",
+    "storeName": "Mercado Livre",
+    "to": 51,
+    "msrp": 55.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T13:30:34.620Z",
+    "productId": "me04-box36",
+    "offerId": "113f69623a71",
+    "storeName": "Mercado Livre",
+    "to": 399,
+    "msrp": 449.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T13:30:34.620Z",
+    "productId": "me04-blister4",
+    "offerId": "124aceeb55fd",
+    "storeName": "Mercado Livre",
+    "to": 48.07,
+    "msrp": 55.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T13:30:34.620Z",
+    "productId": "me05-blister4",
+    "offerId": "15f625e11bb7",
+    "storeName": "Mercado Livre",
+    "to": 51.42,
+    "msrp": 55.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T13:30:34.620Z",
+    "productId": "me06-combo18",
+    "offerId": "32a137265ef0",
+    "storeName": "Mercado Livre",
+    "to": 189.99,
+    "msrp": null,
+    "type": "lowest",
+    "from": 199
+  },
+  {
+    "t": "2026-12-26T13:30:34.620Z",
+    "productId": "me06-box36",
+    "offerId": "3a2a6a19f2d6",
+    "storeName": "Mercado Livre",
+    "to": 428.99,
+    "msrp": 449.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T13:30:34.620Z",
+    "productId": "me04-box36",
+    "offerId": "3b012e8a3317",
+    "storeName": "Mercado Livre",
+    "to": 435.98,
+    "msrp": 449.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T13:30:34.620Z",
+    "productId": "sv4-blister4",
+    "offerId": "5882f2c09581",
+    "storeName": "Shopee",
+    "to": 183.35,
+    "msrp": null,
+    "type": "lowest",
+    "from": 190.99
+  },
+  {
+    "t": "2026-12-26T13:30:34.620Z",
+    "productId": "me04-box36",
+    "offerId": "5f08814e6a76",
+    "storeName": "Mercado Livre",
+    "to": 447.99,
+    "msrp": 449.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T13:30:34.620Z",
+    "productId": "me06-blister3",
+    "offerId": "60aa26582b9d",
+    "storeName": "Mercado Livre",
+    "to": 39,
+    "msrp": 42.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T13:30:34.620Z",
+    "productId": "me06-box36",
+    "offerId": "725ad43660bc",
+    "storeName": "Mercado Livre",
+    "to": 379.9,
+    "msrp": 449.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T13:30:34.620Z",
+    "productId": "me05-blister4",
+    "offerId": "7665ea4d138b",
+    "storeName": "Mercado Livre",
+    "to": 49.9,
+    "msrp": 55.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T13:30:34.620Z",
+    "productId": "me05-blister4",
+    "offerId": "a3143caed013",
+    "storeName": "Mercado Livre",
+    "to": 45.13,
+    "msrp": 55.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T13:30:34.620Z",
+    "productId": "me06-combo",
+    "offerId": "a39f1458fed7",
+    "storeName": "Mercado Livre",
+    "to": 244,
+    "msrp": 250.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T13:30:34.620Z",
+    "productId": "me03-blister4",
+    "offerId": "add4eba41d8e",
+    "storeName": "Mercado Livre",
+    "to": 54.37,
+    "msrp": 55.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T13:30:34.620Z",
+    "productId": "me06-etb",
+    "offerId": "b865ef23b3ac",
+    "storeName": "Mercado Livre",
+    "to": 399.9,
+    "msrp": 399.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T13:30:34.620Z",
+    "productId": "me06-etb",
+    "offerId": "be46b572a03c",
+    "storeName": "Mercado Livre",
+    "to": 386.03,
+    "msrp": 399.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T13:30:34.620Z",
+    "productId": "me06-blister4",
+    "offerId": "ca73a7eccc95",
+    "storeName": "Mercado Livre",
+    "to": 49.5,
+    "msrp": 55.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T13:30:34.620Z",
+    "productId": "me06-combo",
+    "offerId": "cb11fefc2ca4",
+    "storeName": "Mercado Livre",
+    "to": 242.4,
+    "msrp": 250.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T13:30:34.620Z",
+    "productId": "me04-blister4",
+    "offerId": "cf92e60255f1",
+    "storeName": "Mercado Livre",
+    "to": 54.9,
+    "msrp": 55.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T13:30:34.620Z",
+    "productId": "me04-box36",
+    "offerId": "d5278d64e636",
+    "storeName": "Mercado Livre",
+    "to": 415,
+    "msrp": 449.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T13:56:55.311Z",
+    "productId": "me05-box36",
+    "offerId": "0dd1a9ffddf7",
+    "storeName": "Mercado Livre",
+    "to": 399,
+    "msrp": 449.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T13:56:55.311Z",
+    "productId": "me06-box36",
+    "offerId": "1927cae9bb69",
+    "storeName": "Mercado Livre",
+    "to": 428.99,
+    "msrp": 449.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T13:56:55.311Z",
+    "productId": "me06-etb",
+    "offerId": "19d8841471b0",
+    "storeName": "Mercado Livre",
+    "to": 390,
+    "msrp": 399.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T13:56:55.311Z",
+    "productId": "me05-blister3",
+    "offerId": "20e5f345061d",
+    "storeName": "Mercado Livre",
+    "to": 32.9,
+    "msrp": 42.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T13:56:55.311Z",
+    "productId": "me06-box36-en",
+    "offerId": "364ad3a6ef50",
+    "storeName": "Mercado Livre",
+    "to": 1499,
+    "msrp": null,
+    "type": "lowest",
+    "from": 1559
+  },
+  {
+    "t": "2026-12-26T13:56:55.311Z",
+    "productId": "c30-colecao_fichario",
+    "offerId": "39a831c120f9",
+    "storeName": "Mercado Livre",
+    "to": 320,
+    "msrp": 230.99,
+    "type": "lowest",
+    "from": 331.2
+  },
+  {
+    "t": "2026-12-26T13:56:55.311Z",
+    "productId": "me05-etb",
+    "offerId": "420b8a16a71e",
+    "storeName": "Mercado Livre",
+    "to": 399.9,
+    "msrp": 399.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T13:56:55.311Z",
+    "productId": "c30-minilata",
+    "offerId": "42a7c63060cb",
+    "storeName": "Mercado Livre",
+    "to": 77.99,
+    "msrp": 77.99,
+    "type": "lowest",
+    "from": 104.4
+  },
+  {
+    "t": "2026-12-26T13:56:55.311Z",
+    "productId": "me06-blister3",
+    "offerId": "55d9d96ae976",
+    "storeName": "Shopee",
+    "to": 40,
+    "msrp": 42.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T13:56:55.311Z",
+    "productId": "me06-colecao_ex-mega-rayquaza",
+    "offerId": "599fff2fa0f1",
+    "storeName": "Mercado Livre",
+    "to": 189.9,
+    "msrp": null,
+    "type": "lowest",
+    "from": 194
+  },
+  {
+    "t": "2026-12-26T13:56:55.311Z",
+    "productId": "me06-blister4",
+    "offerId": "59f1485b58e1",
+    "storeName": "Shopee",
+    "to": 48.93,
+    "msrp": 55.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T13:56:55.311Z",
+    "productId": "c30-combo",
+    "offerId": "7650689dc494",
+    "storeName": "Mercado Livre",
+    "to": 235,
+    "msrp": 199.99,
+    "type": "lowest",
+    "from": 267.9
+  },
+  {
+    "t": "2026-12-26T13:56:55.311Z",
+    "productId": "me06-blister3",
+    "offerId": "ac2c35a78efd",
+    "storeName": "Shopee",
+    "to": 42.9,
+    "msrp": 42.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T13:56:55.311Z",
+    "productId": "me04-blister4",
+    "offerId": "acdd8c68a1cc",
+    "storeName": "Mercado Livre",
+    "to": 49.5,
+    "msrp": 55.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T13:56:55.311Z",
+    "productId": "c30-colecao_miniatura",
+    "offerId": "aef5e49f7195",
+    "storeName": "Mercado Livre",
+    "to": 342,
+    "msrp": 245.99,
+    "type": "lowest",
+    "from": 342.9
+  },
+  {
+    "t": "2026-12-26T13:56:55.311Z",
+    "productId": "me06-box36",
+    "offerId": "b4c5d54ea0a3",
+    "storeName": "Mercado Livre",
+    "to": 382.41,
+    "msrp": 449.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T13:56:55.311Z",
+    "productId": "c30-colecao_premium-espeon",
+    "offerId": "b60dd2ed296e",
+    "storeName": "Mercado Livre",
+    "to": 1269,
+    "msrp": null,
+    "type": "lowest",
+    "from": 1493
+  },
+  {
+    "t": "2026-12-26T13:56:55.311Z",
+    "productId": "me03-blister4",
+    "offerId": "ce8c4fc03e6c",
+    "storeName": "Mercado Livre",
+    "to": 51.99,
+    "msrp": 55.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T13:56:55.311Z",
+    "productId": "me06-box36",
+    "offerId": "d0ffc3d063f7",
+    "storeName": "Mercado Livre",
+    "to": 398.88,
+    "msrp": 449.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T13:56:55.311Z",
+    "productId": "c30-deck-espeon",
+    "offerId": "dd4593d09053",
+    "storeName": "Mercado Livre",
+    "to": 92.9,
+    "msrp": 115.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T13:56:55.311Z",
+    "productId": "c30-colecao_fichario-en",
+    "offerId": "e6a77a677208",
+    "storeName": "Mercado Livre",
+    "to": 459.9,
+    "msrp": null,
+    "type": "lowest",
+    "from": 480.9
+  },
+  {
+    "t": "2026-12-26T13:56:55.311Z",
+    "productId": "me06-combo",
+    "offerId": "efcc7f1a821f",
+    "storeName": "Mercado Livre",
+    "to": 209.9,
+    "msrp": 250.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T13:56:55.311Z",
+    "productId": "c30-colecao_premium",
+    "offerId": "fce3e846c77d",
+    "storeName": "Mercado Livre",
+    "to": 395,
+    "msrp": null,
+    "type": "lowest",
+    "from": 434.68
+  },
+  {
+    "t": "2026-12-26T13:56:55.311Z",
+    "productId": "c30-deck-umbreon",
+    "offerId": "fea07ce134dd",
+    "storeName": "Mercado Livre",
+    "to": 109.9,
+    "msrp": 115.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T14:30:35.075Z",
+    "productId": "me05-blister3",
+    "offerId": "01a6cf6fd8f8",
+    "storeName": "Shopee",
+    "to": 39.02,
+    "msrp": 42.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T14:30:35.075Z",
+    "productId": "me05-blister4",
+    "offerId": "101d017d995c",
+    "storeName": "Mercado Livre",
+    "to": 49.99,
+    "msrp": 55.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T14:30:35.075Z",
+    "productId": "me05-blister3",
+    "offerId": "2ed5c12a139a",
+    "storeName": "Mercado Livre",
+    "to": 39,
+    "msrp": 42.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T14:30:35.075Z",
+    "productId": "me04-blister3",
+    "offerId": "42dfd2c3625a",
+    "storeName": "Shopee",
+    "to": 39.99,
+    "msrp": 42.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T14:30:35.075Z",
+    "productId": "me05-blister3",
+    "offerId": "43b9c6fc0a0a",
+    "storeName": "Shopee",
+    "to": 42.8,
+    "msrp": 42.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T14:30:35.075Z",
+    "productId": "me01-blister4",
+    "offerId": "920f6662a2da",
+    "storeName": "Shopee",
+    "to": 52.46,
+    "msrp": null,
+    "type": "drop",
+    "from": 52.99
+  },
+  {
+    "t": "2026-12-26T14:30:35.075Z",
+    "productId": "me04-blister4",
+    "offerId": "c11f93ea9edf",
+    "storeName": "Shopee",
+    "to": 49.9,
+    "msrp": 55.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T14:30:35.075Z",
+    "productId": "me05-blister4",
+    "offerId": "cf8f0694392c",
+    "storeName": "Shopee",
+    "to": 54.9,
+    "msrp": 55.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T14:41:49.349Z",
+    "productId": "me05-blister3",
+    "offerId": "320ba168336c",
+    "storeName": "Shopee",
+    "to": 42.9,
+    "msrp": 42.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T14:41:49.349Z",
+    "productId": "me06-blister3",
+    "offerId": "38e719d5bac8",
+    "storeName": "Shopee",
+    "to": 39.9,
+    "msrp": 42.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T14:41:49.349Z",
+    "productId": "c30-colecao_porta_retrato",
+    "offerId": "a0e4b8ca55ce",
+    "storeName": "Mercado Livre",
+    "to": 419.9,
+    "msrp": null,
+    "type": "lowest",
+    "from": 429.99
+  },
+  {
+    "t": "2026-12-26T14:41:49.349Z",
+    "productId": "me05-blister3",
+    "offerId": "c27c7b95c440",
+    "storeName": "Shopee",
+    "to": 42.9,
+    "msrp": 42.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T14:41:49.349Z",
+    "productId": "me05-blister3",
+    "offerId": "caf3b26de9d9",
+    "storeName": "Shopee",
+    "to": 38.99,
+    "msrp": 42.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T14:41:49.349Z",
+    "productId": "me06-combo",
+    "offerId": "cb5e072e7554",
+    "storeName": "Shopee",
+    "to": 227.89,
+    "msrp": 250.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-26T14:41:49.349Z",
+    "productId": "me04-box36",
+    "offerId": "e172ea837360",
+    "storeName": "Mercado Livre",
+    "to": 399,
+    "msrp": 449.99,
+    "type": "new"
+  }
+]
