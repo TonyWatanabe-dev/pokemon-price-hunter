@@ -1,6 +1,6 @@
 {
  "program": "shopee",
- "updatedAt": "2026-12-26",
+ "updatedAt": "2026-12-30",
  "regras": "Links de afiliado da Shopee gerados pelo dono no Portal de Afiliados (Link personalizado), um por produto. Chave = loja/item do anúncio (shopee.com.br/product/<loja>/<item>). Lido só por api/_lib/affiliates.mjs. Usado para trocar o destino de pistas (e, depois, ofertas) da Shopee pelo link do dono; sem preço aqui.",
  "links": {
   "524630721/58222223393": "https://s.shopee.com.br/3LSiZ2FtQd",
@@ -934,6 +934,18 @@
   "1462007488/46672730204": "https://s.shopee.com.br/60UF8LQ09F",
   "570530015/58224225100": "https://s.shopee.com.br/4qIHkCyl8P",
   "406053427/58272210944": "https://s.shopee.com.br/50bhwVy7nS",
-  "371678536/41786580297": "https://s.shopee.com.br/5Av88oxUSV"
+  "371678536/41786580297": "https://s.shopee.com.br/5Av88oxUSV",
+  "479251059/58264675104": "https://s.shopee.com.br/9ARNgJFVOq",
+  "1157810999/48620345008": "https://s.shopee.com.br/907xU0G8jp",
+  "1182269567/58219316478": "https://s.shopee.com.br/8poXHhGm4o",
+  "289833923/58224952026": "https://s.shopee.com.br/8fV75OHPPn",
+  "953557631/45673522533": "https://s.shopee.com.br/8VBgt5I2km",
+  "1776253370/58270201478": "https://s.shopee.com.br/7AgJIevuf7",
+  "1934107676/58269644998": "https://s.shopee.com.br/6fk2hjxog2",
+  "395233850/20998882513": "https://s.shopee.com.br/6q3Su2xBL5",
+  "352698882/58276388686": "https://s.shopee.com.br/907xU1ovwW",
+  "454657733/58225782601": "https://s.shopee.com.br/9ARNgKoIbZ",
+  "479251059/58264675115": "https://s.shopee.com.br/5frVVuW4sB",
+  "925688954/58222826109": "https://s.shopee.com.br/AAJusBEwk4"
  }
 }

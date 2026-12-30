@@ -250,3 +250,12 @@ O grupo do Telegram estava sem postar ("Elegíveis agora: 0"): só aceitava ofer
 - **Cupom de vendedor nas leituras manuais:** `ofertasExternas` passou a levar o vendedor; antes o cupom de loja nunca casava. "COPAG por X" vale pelo vendedor X; "COPAG"/"POKÉMON" sozinho é marca e não casa com loja.
 - **Shopee com cupom de loja:** a busca mostra o preço já com o cupom. A linha guarda `price` (cheio) e `priceCupom`; a releitura com o mesmo valor mantém os dois, sem descontar duas vezes.
 - **Importador:** recusa anúncio que mistura formatos ("Quadruplo/Triplo/Unitário"), pôster + blister no mesmo anúncio e "Box 360 cartas".
+
+## 30/12/2026: capturas da extensão e links novos (ML 64, Shopee 12)
+
+Pedido do dono: pôr o link de afiliado dele nas três capturas do dia, publicar e postar nos grupos.
+
+- **Mercado Livre:** 64 links `meli.la` do linkbuilder (etiqueta `tcgpricehunter`, URL do anúncio). O painel recusou 4 por anúncio pausado: `MLB-5176096757`, `MLB-5788590965`, `MLB-8263073216`, `MLB-8256428082`. `MLB-8033731972` ("Umbreon E Espeon", R$ 242,10) tem link, mas ficou sem oferta: o título junta dois baralhos.
+- **Shopee:** 12 links com Sub ID `tcgpricehunter` (932 → 944). Vendedor, preço, Pix e estoque lidos na página de cada anúncio novo, no Chrome do dono; 9 ofertas novas ou de volta.
+- **Shopee, link gerado e preço fora:** `1182269567/58219316478` e `1776253370/58270201478` (preço só com Pix + cupom) e `479251059/58264675104` e `479251059/58264675115` (oferta relâmpago que acaba no mesmo dia; a leitura vale 48 h). `1182269567/58269219697` (R$ 738,93 só com Pix + cupom; R$ 811,30 sem) tinha entrado pela captura automática #1269 sem esse aviso e foi retirado.
+- **Amazon:** 15 ASINs sem link curto da SiteStripe, pendentes do dono; 3 com link e sem vendedor conhecido.
