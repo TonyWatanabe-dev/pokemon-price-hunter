@@ -4445,7 +4445,7 @@
    "seller": "CTRL ALT",
    "selo": null,
    "stockNote": null,
-   "capturedAt": "2026-12-30T20:04:48Z",
+   "capturedAt": "2026-12-30T20:04:50Z",
    "precoPix": true
   },
   {
@@ -4496,7 +4496,7 @@
    "seller": "Império Magico",
    "selo": null,
    "stockNote": null,
-   "capturedAt": "2026-12-30T20:04:48Z",
+   "capturedAt": "2026-12-30T20:04:50Z",
    "precoPix": true
   },
   {
@@ -4978,19 +4978,6 @@
    "capturedAt": "2026-12-30T20:04:25Z"
   },
   {
-   "productId": "c30-combo",
-   "item": "1157810999/48620345008",
-   "title": "Box Pokémon TCG Coleção 30 Anos Combo de Pacotes Booster 36 Cartas - Copag 37076",
-   "url": "https://s.shopee.com.br/907xU0G8jp",
-   "price": 237.5,
-   "priceCupom": null,
-   "seller": "Toysnet Brinquedos",
-   "selo": null,
-   "stockNote": null,
-   "capturedAt": "2026-12-30T20:04:26Z",
-   "precoPix": true
-  },
-  {
    "productId": "c30-etb",
    "item": "714969484/58269771250",
    "title": "Pokémon TCG Coleção Treinador Avançado Celebração de 30 Anos",
@@ -5001,6 +4988,19 @@
    "selo": null,
    "stockNote": null,
    "capturedAt": "2026-12-30T20:04:33Z",
+   "precoPix": true
+  },
+  {
+   "productId": "c30-combo",
+   "item": "1157810999/48620345008",
+   "title": "Box Pokémon TCG Coleção 30 Anos Combo de Pacotes Booster 36 Cartas - Copag 37076",
+   "url": "https://s.shopee.com.br/907xU0G8jp",
+   "price": 237.5,
+   "priceCupom": null,
+   "seller": "Toysnet Brinquedos",
+   "selo": null,
+   "stockNote": null,
+   "capturedAt": "2026-12-30T20:04:26Z",
    "precoPix": true
   },
   {
