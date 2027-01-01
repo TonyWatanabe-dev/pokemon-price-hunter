@@ -1,6 +1,6 @@
 {
  "program": "shopee",
- "updatedAt": "2026-12-30",
+ "updatedAt": "2027-01-01",
  "regras": "Anúncios da Shopee com link de afiliado do dono (config/afiliados/shopee.json), lidos pelo dono no Chrome. Entram só produtos selados, casados por src/match.js com confiança de 0,8 ou mais, sem anúncio de várias opções e sem vendedor de fora de TCG. price = preço sem cupom (o \"ou R$\" da página); priceCupom = o valor em destaque, que a Shopee mostra com cupom. Não é atualizado automaticamente; o site mostra a data e a hora da leitura. Nunca lido pelo cálculo de preço, ranking ou Opportunity Score.",
  "origem": "Leitura do dono no Chrome em 01/11/2026 (22:01–22:20), 45 anúncios. Relida no Chrome do dono em 02/11/2026 (22:33–22:40), 18 anúncios; 1 esgotado saiu. Lote de 03/11/2026 (23:05, busca \"pokémon blister\" no Portal de Afiliados, páginas 1–5, links com Sub ID tcgpricehunter): 35 anúncios novos e 11 relidos (preço e hora; estoque não relido). Relida no Chrome do dono em 06/11/2026 (07:45–08:03, UTC 10:45–11:03; o arquivo trazia o horário em UTC+8, conferido pela hora do envio): 46 com preço novo, 6 esgotados. Lote do dono de 06/11/2026 10:11–10:22 (BRT): 11 anúncios da lista relidos. Lote do dono de 07/11/2026 (11:00–11:16 BRT, com vendedor): 13 anúncios novos, 52 relidos. Lote de 13/11/2026 (busca do dono no Chrome, Shopee ordenada por mais vendidos, links do Portal de Afiliados com Sub ID tcgpricehunter): 8 anúncios relidos (preço e link); preço exibido na busca (sem cupom), título normalizado com coleção e formato, horário aproximado da leitura. Lote de 18/11/2026 (23:19–23:21 BRT, UTC 19/11 02:19–02:21; busca do Portal de Afiliados por 'pokemon blister', 'blister triplo/quadruplo/duplo pokemon', 'pokemon booster copag' e 'pokemon box copag lacrado', 50 por busca; preço da oferta sem cupom e loja lidos do Portal; anúncios de várias opções e sem estoque ficaram fora): 27 relidos e 82 anúncios novos, 63 links novos do Link personalizado com Sub ID tcgpricehunter. Lote de 20/11/2026 (13:50–13:58 UTC, Portal de Afiliados, busca por packs, blisters unitário a quíntuplo, boosters, combos, ETB, display, 30 anos e coleções; anúncio de uma opção só, com estoque, casado por src/match.js com confiança ≥ 0,8; até 3 mais baratos por produto): 34 relidos e 165 novos; links com Sub ID tcgpricehunter. Lote de 26/11/2026 (20:56 UTC, Portal de Afiliados, buscas por blister unitário/duplo/triplo/quádruplo, booster, box, ETB e coleções; geração em massa com Sub ID tcgpricehunter; casados por src/match.js com confiança ≥ 0,8, anúncio de uma opção só e com estoque na leitura da busca): 27 relidos (preço e hora) e 33 novos; sem vendedor de fora de TCG; 3 anúncios com preço muito acima do padrão do formato ficaram de fora. Lote de 26/11/2026 (20:50–20:59 UTC, horário de cada planilha convertido de Brasília): 4 planilhas do \"Obter Link em Massa\" do Portal de Afiliados exportadas pelo dono (Sub ID tcgpricehunter; os termos de busca não constam nas planilhas), 101 linhas e 96 anúncios únicos (repetido entre planilhas: vale a mais recente); casados por src/match.js com confiança ≥ 0,8, anúncio de uma opção só (filtro pelo título), até 3 mais baratos por produto: 65 relidos (preço, título e hora; preços iguais aos da leitura anterior, links existentes mantidos), 0 novos em ofertas e 0 links novos em shopee.json; 31 ficaram de fora (12 já recusados em 03/11, 7 com confiança do matcher abaixo de 0,8, 5 sem produto no catálogo, 2 de quantidade/várias opções (kit de 2 blisters, 10 blisters, \"Diversos\"), 2 com preço fora do padrão para blister quádruplo, 1 box de 36 cartas confundido com booster e 1 acima do limite de 3 por produto). A planilha não traz estoque nem número de opções (o filtro de várias opções é pelo título) e o anúncio estava listado no Portal no momento da exportação.",
  "ofertas": [
@@ -9,12 +9,12 @@
    "item": "464326997/22794443745",
    "title": "BLISTER QUÁDRUPLO MEGA EVOLUÇÃO ME01 COPAG POKÉMON TCG BOOSTER CARTAS LUCARIO GARDEVOIR EX QUAD PACK",
    "url": "https://s.shopee.com.br/7KxpDppJZI",
-   "price": 52.99,
-   "priceCupom": 52.46,
+   "price": 51.99,
+   "priceCupom": 51.47,
    "seller": "Canal 40",
    "selo": "Loja Oficial",
    "stockNote": null,
-   "capturedAt": "2026-12-26T13:54:53Z"
+   "capturedAt": "2027-01-01T11:49:43Z"
   },
   {
    "productId": "me05-blister3",
@@ -26,7 +26,7 @@
    "seller": "Rodobanca",
    "selo": "Indicado",
    "stockNote": null,
-   "capturedAt": "2026-12-21T18:57:03Z"
+   "capturedAt": "2027-01-01T11:49:14Z"
   },
   {
    "productId": "me05-combo",
@@ -50,7 +50,7 @@
    "seller": "KoisaseTrekosUtilidades",
    "selo": "Indicado",
    "stockNote": null,
-   "capturedAt": "2026-11-07T14:02:26Z"
+   "capturedAt": "2027-01-01T11:47:53Z"
   },
   {
    "productId": "me05-blister3",
@@ -62,7 +62,7 @@
    "seller": "Alexandre Miniaturas",
    "selo": null,
    "stockNote": null,
-   "capturedAt": "2026-12-12T02:20:29Z"
+   "capturedAt": "2027-01-01T11:49:43Z"
   },
   {
    "productId": "me05-blister1",
@@ -122,7 +122,7 @@
    "seller": "GxT Store",
    "selo": "Indicado",
    "stockNote": null,
-   "capturedAt": "2026-12-30T20:04:25Z"
+   "capturedAt": "2027-01-01T11:48:50Z"
   },
   {
    "productId": "me04-blister4",
@@ -485,7 +485,7 @@
    "seller": "FN Games",
    "selo": null,
    "stockNote": null,
-   "capturedAt": "2026-12-30T20:04:19Z",
+   "capturedAt": "2027-01-01T11:49:23Z",
    "precoPix": true
   },
   {
@@ -889,12 +889,12 @@
    "item": "450761307/58221980057",
    "title": "Blister Triplo Pokémon Reinado Delta 3 Boosters Copag Pt-br",
    "url": "https://s.shopee.com.br/9pgCIyr9ER",
-   "price": 27.93,
+   "price": 39.9,
    "priceCupom": null,
    "seller": "Alexandre Miniaturas",
    "selo": null,
    "stockNote": null,
-   "capturedAt": "2026-12-21T18:57:03Z"
+   "capturedAt": "2027-01-01T11:49:48Z"
   },
   {
    "productId": "me06-blister3",
@@ -942,7 +942,7 @@
    "seller": "Rodobanca",
    "selo": null,
    "stockNote": null,
-   "capturedAt": "2026-12-21T18:57:03Z"
+   "capturedAt": "2027-01-01T11:49:43Z"
   },
   {
    "productId": "me04-blister3",
@@ -1206,7 +1206,7 @@
    "seller": "Alexandre Miniaturas",
    "selo": null,
    "stockNote": null,
-   "capturedAt": "2026-12-21T18:56:06Z"
+   "capturedAt": "2027-01-01T11:49:48Z"
   },
   {
    "productId": "me05-blister4",
@@ -1302,7 +1302,7 @@
    "seller": "Scoropad Toys",
    "selo": null,
    "stockNote": null,
-   "capturedAt": "2026-12-30T20:04:19Z",
+   "capturedAt": "2027-01-01T11:48:27Z",
    "precoPix": true
   },
   {
@@ -1315,7 +1315,7 @@
    "seller": "Wjimports",
    "selo": null,
    "stockNote": null,
-   "capturedAt": "2026-12-30T20:04:19Z",
+   "capturedAt": "2027-01-01T11:49:23Z",
    "precoPix": true
   },
   {
@@ -1503,12 +1503,13 @@
    "item": "324620096/58269654897",
    "title": "Pokémon TCG Blister Duplo Celebração 30 Anos com Moeda | Copag",
    "url": "https://s.shopee.com.br/5VX0kF8Ihs",
-   "price": 148.77,
+   "price": 138.4,
    "priceCupom": null,
    "seller": "Shiratori-Poke-Loja",
    "selo": null,
    "stockNote": null,
-   "capturedAt": "2026-11-19T02:21:00Z"
+   "capturedAt": "2027-01-01T11:49:51Z",
+   "precoPix": true
   },
   {
    "productId": "c30-blister2",
@@ -2097,7 +2098,7 @@
    "seller": "Rodobanca",
    "selo": null,
    "stockNote": null,
-   "capturedAt": "2026-12-21T18:57:03Z"
+   "capturedAt": "2027-01-01T11:49:14Z"
   },
   {
    "productId": "me06-blister4",
@@ -2788,14 +2789,15 @@
   {
    "productId": "c30-colecao_ex-sylveon",
    "item": "324620096/58219648365",
-   "title": "Pokémon TCG Box Pokémon ex Sylveon Coleção Celebração 30 Anos",
+   "title": "Pokémon TCG Box Pokémon ex Sylveon | Coleção Celebração 30 Anos",
    "url": "https://s.shopee.com.br/9V3BrY2iW5",
-   "price": 318.06,
+   "price": 295.88,
    "priceCupom": null,
    "seller": "Shiratori-Poke-Loja",
    "selo": null,
    "stockNote": null,
-   "capturedAt": "2026-11-20T13:55:00Z"
+   "capturedAt": "2027-01-01T11:49:09Z",
+   "precoPix": true
   },
   {
    "productId": "c30-colecao_poster",
@@ -3400,14 +3402,15 @@
   {
    "productId": "c30-colecao_ex-greninja",
    "item": "324620096/58269658860",
-   "title": "Pokémon TCG Box Pokémon ex Greninja Celebração 30 Anos",
+   "title": "Pokémon TCG Box Pokémon ex Greninja | Celebração 30 Anos",
    "url": "https://s.shopee.com.br/9V3BrcDt6T",
-   "price": 318.06,
+   "price": 295.88,
    "priceCupom": null,
    "seller": "Shiratori-Poke-Loja",
    "selo": null,
    "stockNote": null,
-   "capturedAt": "2026-11-20T13:55:00Z"
+   "capturedAt": "2027-01-01T11:48:02Z",
+   "precoPix": true
   },
   {
    "productId": "c30-booster",
@@ -4177,7 +4180,7 @@
    "seller": "Safe Zone Card Shop",
    "selo": null,
    "stockNote": null,
-   "capturedAt": "2026-12-30T20:04:30Z"
+   "capturedAt": "2027-01-01T11:49:44Z"
   },
   {
    "productId": "c30-blister2",
@@ -4189,7 +4192,7 @@
    "seller": "Verto TCG",
    "selo": null,
    "stockNote": null,
-   "capturedAt": "2026-12-30T20:04:19Z",
+   "capturedAt": "2027-01-01T11:49:23Z",
    "precoPix": true
   },
   {
@@ -4274,12 +4277,12 @@
    "item": "1614033259/58276271604",
    "title": "Pokémon Blister Triplo Celebração de 30 anos Copag",
    "url": "https://s.shopee.com.br/AUweQyyZ4S",
-   "price": 218.41,
+   "price": 246.91,
    "priceCupom": null,
    "seller": "Prolar_Casa",
    "selo": null,
    "stockNote": null,
-   "capturedAt": "2026-12-30T20:04:47Z",
+   "capturedAt": "2027-01-01T11:49:43Z",
    "precoPix": true
   },
   {
@@ -4318,7 +4321,7 @@
    "seller": "Cusco coleções",
    "selo": null,
    "stockNote": null,
-   "capturedAt": "2026-12-30T20:04:33Z",
+   "capturedAt": "2027-01-01T11:49:07Z",
    "precoPix": true
   },
   {
@@ -4445,7 +4448,7 @@
    "seller": "CTRL ALT",
    "selo": null,
    "stockNote": null,
-   "capturedAt": "2026-12-30T20:04:50Z",
+   "capturedAt": "2027-01-01T11:49:48Z",
    "precoPix": true
   },
   {
@@ -4458,7 +4461,7 @@
    "seller": "Main Deck Games",
    "selo": null,
    "stockNote": null,
-   "capturedAt": "2026-12-26T13:54:53Z"
+   "capturedAt": "2027-01-01T11:49:44Z"
   },
   {
    "productId": "c30-colecao_premium",
@@ -4491,13 +4494,12 @@
    "item": "454657733/58275810836",
    "title": "Box Ultra Premium Celebração de 30 Anos Umbreon (UPC) - Pokémon TCG",
    "url": "https://s.shopee.com.br/6VQVfeziTv",
-   "price": 1195.91,
+   "price": 1299.9,
    "priceCupom": null,
    "seller": "Império Magico",
    "selo": null,
    "stockNote": null,
-   "capturedAt": "2026-12-30T20:04:50Z",
-   "precoPix": true
+   "capturedAt": "2027-01-01T11:49:52Z"
   },
   {
    "productId": "c30-colecao_miniatura",
@@ -4596,7 +4598,7 @@
    "seller": "KoisaseTrekosUtilidades",
    "selo": null,
    "stockNote": null,
-   "capturedAt": "2026-12-30T20:04:30Z"
+   "capturedAt": "2027-01-01T11:49:44Z"
   },
   {
    "productId": "me05-blister4",
@@ -4632,7 +4634,7 @@
    "seller": "Safe Zone Card Shop",
    "selo": null,
    "stockNote": null,
-   "capturedAt": "2026-12-30T20:04:27Z"
+   "capturedAt": "2027-01-01T11:48:50Z"
   },
   {
    "productId": "me06-blister4",
@@ -4651,13 +4653,12 @@
    "item": "371678536/41786580297",
    "title": "Blister Quadruplo Pokémon Reinado Delta Seel Tcg Jogo Copag",
    "url": "https://s.shopee.com.br/5Av88oxUSV",
-   "price": 113.17,
+   "price": 79.98,
    "priceCupom": null,
    "seller": "Beltaf",
    "selo": null,
    "stockNote": null,
-   "capturedAt": "2026-12-30T20:04:25Z",
-   "precoPix": true
+   "capturedAt": "2027-01-01T11:48:50Z"
   },
   {
    "productId": "me03-blister4",
@@ -4669,7 +4670,7 @@
    "seller": "Happy Kids Shop",
    "selo": null,
    "stockNote": null,
-   "capturedAt": "2026-12-30T20:04:25Z"
+   "capturedAt": "2027-01-01T11:48:50Z"
   },
   {
    "productId": "me03-blister4",
@@ -4681,7 +4682,7 @@
    "seller": "FN Games",
    "selo": null,
    "stockNote": null,
-   "capturedAt": "2026-12-30T20:04:25Z"
+   "capturedAt": "2027-01-01T11:47:49Z"
   },
   {
    "productId": "me05-blister3",
@@ -4925,7 +4926,7 @@
    "seller": "Império Magico",
    "selo": null,
    "stockNote": null,
-   "capturedAt": "2026-12-30T20:04:46Z",
+   "capturedAt": "2027-01-01T11:49:48Z",
    "precoPix": true
   },
   {
@@ -4970,12 +4971,12 @@
    "item": "940418971/23094696126",
    "title": "Blister Quádruplo Pokémon Fogo Fantasmagórico Sneasel COPAG",
    "url": "https://s.shopee.com.br/8AYjiInI3d",
-   "price": 59.42,
+   "price": 69.9,
    "priceCupom": null,
    "seller": "Orion Colecionáveis e Brinquedos",
    "selo": null,
    "stockNote": null,
-   "capturedAt": "2026-12-30T20:04:25Z"
+   "capturedAt": "2027-01-01T11:47:49Z"
   },
   {
    "productId": "c30-etb",
@@ -4987,7 +4988,7 @@
    "seller": "LM Cards TCG e 3D",
    "selo": null,
    "stockNote": null,
-   "capturedAt": "2026-12-30T20:04:33Z",
+   "capturedAt": "2027-01-01T11:47:57Z",
    "precoPix": true
   },
   {
@@ -5000,7 +5001,7 @@
    "seller": "Toysnet Brinquedos",
    "selo": null,
    "stockNote": null,
-   "capturedAt": "2026-12-30T20:04:26Z",
+   "capturedAt": "2027-01-01T11:49:44Z",
    "precoPix": true
   },
   {
@@ -5025,7 +5026,7 @@
    "seller": "FASTÍGIO",
    "selo": null,
    "stockNote": null,
-   "capturedAt": "2026-12-30T20:04:47Z",
+   "capturedAt": "2027-01-01T11:48:02Z",
    "precoPix": true
   },
   {
@@ -5038,7 +5039,7 @@
    "seller": "Sekai Toys",
    "selo": null,
    "stockNote": null,
-   "capturedAt": "2026-12-30T20:04:33Z",
+   "capturedAt": "2027-01-01T11:49:07Z",
    "precoPix": true
   },
   {
@@ -5058,12 +5059,12 @@
    "item": "352698882/58276388686",
    "title": "Blister Quádruplo Pokémon Megaevolução Reinado Delta ME06 - pacotes de booster - 25 cartas - TCG",
    "url": "https://s.shopee.com.br/907xU1ovwW",
-   "price": 90.16,
+   "price": 93.96,
    "priceCupom": null,
    "seller": "Ilha dos Brinquedos Fazendinha",
    "selo": null,
    "stockNote": null,
-   "capturedAt": "2026-12-30T20:04:46Z",
+   "capturedAt": "2027-01-01T11:49:48Z",
    "precoPix": true
   },
   {
@@ -5091,6 +5092,221 @@
    "stockNote": null,
    "capturedAt": "2026-12-30T20:04:33Z",
    "precoPix": true
+  },
+  {
+   "productId": "c30-etb",
+   "item": "1182269567/58219211795",
+   "title": "Treinador Avançado Coleção Pokémon 30 Anos Box ETB Copag Original Português",
+   "url": "https://s.shopee.com.br/8VBjWtFkJn",
+   "price": 629.9,
+   "priceCupom": null,
+   "seller": "Fun GC",
+   "selo": null,
+   "stockNote": null,
+   "capturedAt": "2027-01-01T11:49:07Z"
+  },
+  {
+   "productId": "c30-etb",
+   "item": "1182269567/58219316478",
+   "title": "Box Coleção Pokémon 30 Anos Treinador Avançado ETB Copag Produto Original Lacrado Português",
+   "url": "https://s.shopee.com.br/8poXHhGm4o",
+   "price": 659.9,
+   "priceCupom": null,
+   "seller": "Fun GC",
+   "selo": null,
+   "stockNote": null,
+   "capturedAt": "2027-01-01T11:49:52Z"
+  },
+  {
+   "productId": "c30-etb",
+   "item": "421628821/58219420885",
+   "title": "Etb Pokémon Celebração 30 Anos Treinador Avançado Tcg - 55 Cartas",
+   "url": "https://s.shopee.com.br/8fV9jCF6yq",
+   "price": 899.5,
+   "priceCupom": null,
+   "seller": "A Sua Maneira",
+   "selo": null,
+   "stockNote": null,
+   "capturedAt": "2027-01-01T11:49:07Z"
+  },
+  {
+   "productId": "c30-minilata",
+   "item": "953557631/43387640382",
+   "title": "Mini Lata Pokémon TCG Celebração 30 Anos Toxtricity E Pikachu Copag Original Lacrada Português",
+   "url": "https://s.shopee.com.br/8poZvVETdt",
+   "price": 114,
+   "priceCupom": null,
+   "seller": "FASTÍGIO",
+   "selo": null,
+   "stockNote": null,
+   "capturedAt": "2027-01-01T11:49:51Z",
+   "precoPix": true
+  },
+  {
+   "productId": "c30-minilata",
+   "item": "953557631/51773481547",
+   "title": "Mini Lata Pokémon TCG Celebração 30 Anos Moltres Copag Original Lacrada Português",
+   "url": "https://s.shopee.com.br/90807oDqIw",
+   "price": 114,
+   "priceCupom": null,
+   "seller": "FASTÍGIO",
+   "selo": null,
+   "stockNote": null,
+   "capturedAt": "2027-01-01T11:49:51Z",
+   "precoPix": true
+  },
+  {
+   "productId": "c30-minilata",
+   "item": "953557631/52623411542",
+   "title": "Mini Lata Pokémon TCG Celebração 30 Anos Greninja Copag Original Lacrada Português",
+   "url": "https://s.shopee.com.br/9ARQK7DCxz",
+   "price": 114,
+   "priceCupom": null,
+   "seller": "FASTÍGIO",
+   "selo": null,
+   "stockNote": null,
+   "capturedAt": "2027-01-01T11:49:52Z",
+   "precoPix": true
+  },
+  {
+   "productId": "c30-minilata",
+   "item": "953557631/54973448338",
+   "title": "Mini Lata Pokémon TCG Celebração 30 Anos Mew E Exeggutor Copag Original Lacrada Português",
+   "url": "https://s.shopee.com.br/5frY9gzjKd",
+   "price": 114,
+   "priceCupom": null,
+   "seller": "FASTÍGIO",
+   "selo": null,
+   "stockNote": null,
+   "capturedAt": "2027-01-01T11:49:52Z",
+   "precoPix": true
+  },
+  {
+   "productId": "me05-etb",
+   "item": "889516633/58225997177",
+   "title": "BOX TREINADOR AVANÇADO POKÉMON TCG MEGAEVOLUÇÃO ESCURIDÃO ABSOLUTA 121 CARTAS COPAG",
+   "url": "https://s.shopee.com.br/6AnokbxpJk",
+   "price": 462.65,
+   "priceCupom": null,
+   "seller": "Beleza na Web - TBS",
+   "selo": null,
+   "stockNote": null,
+   "capturedAt": "2027-01-01T11:49:09Z",
+   "precoPix": true
+  },
+  {
+   "productId": "c30-colecao_ex-sylveon-zh",
+   "item": "324620096/22599905907",
+   "title": "Pokémon TCG Celebração 30 Anos Box Sylveon ex Edição Chinesa CN",
+   "url": "https://s.shopee.com.br/60UOYIySej",
+   "price": 530.2,
+   "priceCupom": null,
+   "seller": "Shiratori-Poke-Loja",
+   "selo": null,
+   "stockNote": null,
+   "capturedAt": "2027-01-01T11:49:52Z",
+   "precoPix": true
+  },
+  {
+   "productId": "c30-etb-en",
+   "item": "324620096/58221841326",
+   "title": "Pokémon TCG Elite Trainer Box Celebração 30 Anos Inglês",
+   "url": "https://s.shopee.com.br/6VQf9DwYdq",
+   "price": 828,
+   "priceCupom": null,
+   "seller": "Shiratori-Poke-Loja",
+   "selo": null,
+   "stockNote": null,
+   "capturedAt": "2027-01-01T11:49:52Z",
+   "precoPix": true
+  },
+  {
+   "productId": "c30-colecao_miniatura",
+   "item": "324620096/58224216845",
+   "title": "Pokémon TCG Box Coleção com Miniatura Mew Celebração 30 Anos Copag",
+   "url": "https://s.shopee.com.br/6L7EwuxByp",
+   "price": 398.15,
+   "priceCupom": null,
+   "seller": "Shiratori-Poke-Loja",
+   "selo": null,
+   "stockNote": null,
+   "capturedAt": "2027-01-01T11:48:02Z",
+   "precoPix": true
+  },
+  {
+   "productId": "c30-colecao_porta_retrato",
+   "item": "324620096/58224230561",
+   "title": "Pokemon Box Coleção 30 Anos Tcg Premium Porta Retrato Ditto",
+   "url": "https://s.shopee.com.br/1gLPOLkAWl",
+   "price": 492.66,
+   "priceCupom": null,
+   "seller": "Shiratori-Poke-Loja",
+   "selo": null,
+   "stockNote": null,
+   "capturedAt": "2027-01-01T11:49:52Z",
+   "precoPix": true
+  },
+  {
+   "productId": "me02-booster",
+   "item": "324620096/58226205884",
+   "title": "Booster Fogo Fantasmagórico Pokémon TCG Copag (1 Unidade)",
+   "url": "https://s.shopee.com.br/qmIOonLDc",
+   "price": 32,
+   "priceCupom": null,
+   "seller": "Shiratori-Poke-Loja",
+   "selo": null,
+   "stockNote": null,
+   "capturedAt": "2027-01-01T11:49:44Z"
+  },
+  {
+   "productId": "me02-box36",
+   "item": "324620096/58273357687",
+   "title": "Pokémon TCG Box 36 Booster Fogo Fantasmagórico Mega Charizard X",
+   "url": "https://s.shopee.com.br/gSsCVnyYb",
+   "price": 540.52,
+   "priceCupom": null,
+   "seller": "Shiratori-Poke-Loja",
+   "selo": null,
+   "stockNote": null,
+   "capturedAt": "2027-01-01T11:49:42Z",
+   "precoPix": true
+  },
+  {
+   "productId": "me05-blister4",
+   "item": "324620096/58273683241",
+   "title": "Pokémon TCG Blister Quádruplo ME05 Escuridão Absoluta Binacle Copag",
+   "url": "https://s.shopee.com.br/1BP8nQm4Xi",
+   "price": 66.59,
+   "priceCupom": null,
+   "seller": "Shiratori-Poke-Loja",
+   "selo": null,
+   "stockNote": null,
+   "capturedAt": "2027-01-01T11:49:43Z"
+  },
+  {
+   "productId": "c30-booster-ja",
+   "item": "324620096/58275660058",
+   "title": "Pokémon TCG Celebração 30 Anos Booster Avulso Japonês 30th M6a",
+   "url": "https://s.shopee.com.br/115ib7mhsh",
+   "price": 112.41,
+   "priceCupom": null,
+   "seller": "Shiratori-Poke-Loja",
+   "selo": null,
+   "stockNote": null,
+   "capturedAt": "2027-01-01T11:49:52Z",
+   "precoPix": true
+  },
+  {
+   "productId": "me04-etb",
+   "item": "818244241/12097743564",
+   "title": "Treinador Avançado Pokémon ME04 Caos Ascendente",
+   "url": "https://s.shopee.com.br/40jKAe65Ew",
+   "price": 434,
+   "priceCupom": null,
+   "seller": "Montreshop",
+   "selo": null,
+   "stockNote": null,
+   "capturedAt": "2027-01-01T11:49:07Z"
   }
  ],
  "foraDaLista": [

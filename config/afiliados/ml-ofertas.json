@@ -1080,7 +1080,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-30T19:34:09Z"
+   "capturedAt": "2027-01-01T11:47:40Z"
   },
   {
    "productId": "me05-blister1",
@@ -1090,7 +1090,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-30T19:34:09Z"
+   "capturedAt": "2027-01-01T11:47:40Z"
   },
   {
    "productId": "me06-booster",
@@ -1150,7 +1150,7 @@
    "listPrice": null,
    "seller": "COPAG por Dalo Vendas",
    "freeShipping": null,
-   "capturedAt": "2026-12-30T19:33:36Z"
+   "capturedAt": "2027-01-01T11:47:40Z"
   },
   {
    "productId": "me03-booster",
@@ -1186,11 +1186,11 @@
    "productId": "me01-blister1",
    "item": "MLB5979846788",
    "title": "Pokémon Blister Unitário Me01 Nintendo Mega Evolução",
-   "price": 26.9,
-   "listPrice": null,
+   "price": 18.49,
+   "listPrice": 26.9,
    "seller": "COPAG por Cutim",
    "freeShipping": null,
-   "capturedAt": "2026-12-03T01:05:35Z"
+   "capturedAt": "2027-01-01T11:47:40Z"
   },
   {
    "productId": "sv9-blister1",
@@ -2380,7 +2380,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-30T19:34:23Z"
+   "capturedAt": "2027-01-01T11:47:40Z"
   },
   {
    "productId": "me05-etb-en",
@@ -3796,11 +3796,11 @@
    "productId": "me05-blister1",
    "item": "MLB7168632290",
    "title": "Blister Unitário Pokémon Me05 Escuridão Absoluta - Copag",
-   "price": 17.39,
+   "price": 17.9,
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-11-27T14:50:12Z"
+   "capturedAt": "2027-01-01T11:47:40Z"
   },
   {
    "productId": "me06-booster",
@@ -6410,7 +6410,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-30T19:34:02Z"
+   "capturedAt": "2027-01-01T11:47:40Z"
   },
   {
    "productId": "me04-blister3",
@@ -7500,7 +7500,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-07T22:14:20Z"
+   "capturedAt": "2027-01-01T11:47:40Z"
   },
   {
    "productId": "me04-blister4",
@@ -8130,7 +8130,7 @@
    "listPrice": 499.9,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-30T19:34:06Z"
+   "capturedAt": "2027-01-01T11:47:40Z"
   },
   {
    "productId": "me03-etb",
@@ -8560,7 +8560,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:51:36Z"
+   "capturedAt": "2027-01-01T11:47:40Z"
   },
   {
    "productId": "me06-blister1",
@@ -8570,7 +8570,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:04:47Z"
+   "capturedAt": "2027-01-01T11:47:40Z"
   },
   {
    "productId": "c30-colecao_poster-en",
@@ -9082,7 +9082,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-30T19:33:36Z"
+   "capturedAt": "2027-01-01T11:47:40Z"
   },
   {
    "productId": "me04-blister1",
@@ -9202,7 +9202,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:51:36Z"
+   "capturedAt": "2027-01-01T11:47:40Z"
   },
   {
    "productId": "me05-etb",
@@ -9312,7 +9312,7 @@
    "listPrice": 153,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-30T19:34:24Z"
+   "capturedAt": "2027-01-01T11:47:40Z"
   },
   {
    "productId": "c30-blister2",
@@ -10312,7 +10312,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:04:47Z"
+   "capturedAt": "2027-01-01T11:47:40Z"
   },
   {
    "productId": "me02-blister1",
@@ -10322,7 +10322,7 @@
    "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:51:32Z"
+   "capturedAt": "2027-01-01T11:47:40Z"
   },
   {
    "productId": "c30-blister3",
@@ -10532,7 +10532,7 @@
    "listPrice": null,
    "seller": null,
    "freeShipping": null,
-   "capturedAt": "2026-12-26T13:51:36Z"
+   "capturedAt": "2027-01-01T11:47:40Z"
   },
   {
    "productId": "me06-blister1",
@@ -11262,7 +11262,7 @@
    "listPrice": null,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-30T19:34:22Z"
+   "capturedAt": "2027-01-01T11:47:40Z"
   },
   {
    "productId": "me04-etb",
@@ -11762,7 +11762,7 @@
    "listPrice": 153,
    "seller": "COPAG",
    "freeShipping": null,
-   "capturedAt": "2026-12-30T19:34:02Z"
+   "capturedAt": "2027-01-01T11:47:40Z"
   },
   {
    "productId": "c30-blister3",
@@ -11938,11 +11938,11 @@
    "productId": "me03-etb-en",
    "item": "MLB5516258885",
    "title": "Pokémon TCG: Elite Trainer Box Perfect Order em Inglês",
-   "price": 409,
-   "listPrice": 464,
+   "price": 464,
+   "listPrice": null,
    "seller": "POKÉMON",
    "freeShipping": null,
-   "capturedAt": "2026-12-30T19:33:36Z"
+   "capturedAt": "2027-01-01T11:47:40Z"
   },
   {
    "productId": "c30-etb-en",
@@ -12193,7 +12193,117 @@
    "seller": "COPAG",
    "freeShipping": null,
    "capturedAt": "2026-12-30T19:34:08Z"
+  },
+  {
+   "productId": "me04-blister4",
+   "item": "MLB4726349855",
+   "title": "Blister Quádruplo Toxel Pokémon Caos Ascendente Tcg Copag",
+   "price": 69.9,
+   "listPrice": null,
+   "seller": "COPAG por Dalo Vendas",
+   "freeShipping": null,
+   "capturedAt": "2027-01-01T11:47:40Z"
+  },
+  {
+   "productId": "me05-blister1",
+   "item": "MLB5675053379",
+   "title": "Blister Unitário Pokémon Me05 Escuridão Absoluta 6 Cartas",
+   "price": 19,
+   "listPrice": null,
+   "seller": "COPAG",
+   "freeShipping": null,
+   "capturedAt": "2027-01-01T11:47:40Z"
+  },
+  {
+   "productId": "me06-blister3",
+   "item": "MLB5478334389",
+   "title": "Pokémon Blister Triplo Reinado Delta Me06 Tcg Copag Cartas",
+   "price": 49.9,
+   "listPrice": null,
+   "seller": "COPAG",
+   "freeShipping": null,
+   "capturedAt": "2027-01-01T11:47:40Z"
+  },
+  {
+   "productId": "me06-blister3",
+   "item": "MLB7980703428",
+   "title": "Blister Triplo Pokémon Reinado Delta - 19 Cartas",
+   "price": 54.9,
+   "listPrice": null,
+   "seller": "COPAG",
+   "freeShipping": null,
+   "capturedAt": "2027-01-01T11:47:40Z"
+  },
+  {
+   "productId": "c30-combo",
+   "item": "MLB5634211045",
+   "title": "Pokémon Combo De Pacotes De Booster De Celebração De 30 Anos",
+   "price": 349.9,
+   "listPrice": 389.9,
+   "seller": "COPAG",
+   "freeShipping": null,
+   "capturedAt": "2027-01-01T11:47:40Z"
+  },
+  {
+   "productId": "me06-blister1",
+   "item": "MLB8257547592",
+   "title": "Blister Unitário Pokémon Me06 Reinado Delta - Copag",
+   "price": 15.21,
+   "listPrice": null,
+   "seller": "COPAG",
+   "freeShipping": null,
+   "capturedAt": "2027-01-01T11:47:40Z"
+  },
+  {
+   "productId": "me06-blister1",
+   "item": "MLB8090681922",
+   "title": "Blister Pokémon Reinado Delta Tcg Pokemon Com 6 Cartas",
+   "price": 19.69,
+   "listPrice": 23.98,
+   "seller": "POKÉMON",
+   "freeShipping": null,
+   "capturedAt": "2027-01-01T11:47:40Z"
+  },
+  {
+   "productId": "me04-blister1",
+   "item": "MLB7968783962",
+   "title": "Pokémon Tcg Caos Ascendente Me04 Blister Unitário Pt-br",
+   "price": 24.9,
+   "listPrice": null,
+   "seller": null,
+   "freeShipping": null,
+   "capturedAt": "2027-01-01T11:47:40Z"
+  },
+  {
+   "productId": "me06-blister4",
+   "item": "MLB8076358678",
+   "title": "Blister Quádruplo Reinado Delta - Original Copag Pokemon Tcg",
+   "price": 55.92,
+   "listPrice": 69.9,
+   "seller": "COPAG",
+   "freeShipping": null,
+   "capturedAt": "2027-01-01T11:47:40Z"
+  },
+  {
+   "productId": "me05-blister4",
+   "item": "MLB8124153116",
+   "title": "Blister Quádruplo Escuridão Absoluta Pokémon Copag",
+   "price": 64.99,
+   "listPrice": null,
+   "seller": "POKÉMON",
+   "freeShipping": null,
+   "capturedAt": "2027-01-01T11:47:40Z"
+  },
+  {
+   "productId": "c30-blister3",
+   "item": "MLB8192674532",
+   "title": "Pokémon Celebração de 30 anos – Blister Triplo com Adesivo Lucario",
+   "price": 120,
+   "listPrice": 139.8,
+   "seller": "POKÉMON",
+   "freeShipping": null,
+   "capturedAt": "2027-01-01T11:47:40Z"
   }
  ],
- "updatedAt": "2026-12-30"
+ "updatedAt": "2027-01-01"
 }

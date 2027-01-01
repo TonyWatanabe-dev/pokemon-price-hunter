@@ -259,3 +259,12 @@ Pedido do dono: pôr o link de afiliado dele nas três capturas do dia, publicar
 - **Shopee:** 12 links com Sub ID `tcgpricehunter` (932 → 944). Vendedor, preço, Pix e estoque lidos na página de cada anúncio novo, no Chrome do dono; 9 ofertas novas ou de volta.
 - **Shopee, link gerado e preço fora:** `1182269567/58219316478` e `1776253370/58270201478` (preço só com Pix + cupom) e `479251059/58264675104` e `479251059/58264675115` (oferta relâmpago que acaba no mesmo dia; a leitura vale 48 h). `1182269567/58269219697` (R$ 738,93 só com Pix + cupom; R$ 811,30 sem) tinha entrado pela captura automática #1269 sem esse aviso e foi retirado.
 - **Amazon:** 15 ASINs sem link curto da SiteStripe, pendentes do dono; 3 com link e sem vendedor conhecido.
+
+## 01/01/2027: capturas da extensão e links novos (ML 7, Shopee 16)
+
+Pedido do dono: pôr o link de afiliado dele nas capturas do dia (ML e Shopee) e publicar no site.
+
+- **Mercado Livre:** 7 links `meli.la` do linkbuilder (etiqueta `tcgpricehunter`, URL do anúncio), nenhum recusado.
+- **Shopee:** 16 links com Sub ID `tcgpricehunter` (944 → 960). Vendedor, preço, Pix e estoque lidos na página de cada anúncio novo ou com preço alterado, no Chrome do dono.
+- **Preço só com Pix + cupom:** entrou o preço cheio da página, válido em qualquer pagamento: `1182269567/58219211795` (R$ 629,90), `1182269567/58219316478` (R$ 659,90), `421628821/58219420885` (R$ 899,50), `818244241/12097743564` (R$ 434,00) e `454657733/58275810836` (R$ 1.299,90). Uma captura automática posterior pode regravar o preço da busca.
+- **Fora:** `1776253370/58270201478` e `464326997/57671170280` (oferta relâmpago com prazo e preço só com Pix + cupom; a leitura vale 48 h).
