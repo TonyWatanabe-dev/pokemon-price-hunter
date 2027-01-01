@@ -1,6 +1,6 @@
 {
  "program": "mercadolivre",
- "updatedAt": "2026-12-30",
+ "updatedAt": "2027-01-01",
  "regras": "Planilha do dono com preço e link de afiliado meli.la de anúncios do Mercado Livre. Só selado casado por src/match.js com um produto do site. Usada só pela fila do WhatsApp (src/agents/social/externas.js): vale 24 h a partir de capturedAt e só entra como promoção (até o sugerido Copag ou o menor preço do site), passando pelo foco em economia. Anúncio que o robô ou a campanha já têm não repete. Nunca lida pelo site, ranking ou Opportunity Score.",
  "origem": "Planilha do dono de 06/11/2026 (lote das 10h, 1.516 linhas). Horário do arquivo em Brasília, gravado em UTC. Leitura de 2026-11-06T13:11:00Z a 2026-11-06T13:21:00Z. Fora: 567 produto não identificado, 116 recusado pelo matcher, 89 produto fora do site, 55 preço ilegível, 10 sem link, 72 acessório. 25/11/2026 (08:13–08:16 BRT): 2 anúncios lidos por Claude no Chrome do dono (página do anúncio: novo, +50 disponíveis, preço igual ao de 23/11), link meli.la do mapa de afiliados; teste com a API do ML barrada em /products/{id}/items. 25/11/2026 (15:40 UTC, pedido do dono com foco em Black Friday): os 460 anúncios do ML com link de afiliado do dono relidos por Claude no Chrome do dono, na página do próprio anúncio (catálogo + pdp_filters=item_id), porque a API do ML segue barrada (403 PolicyAgent). Blisters primeiro. Entraram 440 com preço e compra liberada (290 'Estoque disponível'; 150 confirmados no buybox: 148 'Última em estoque!' e 2 com quantidade); 20 ficaram de fora por não ter preço na página (anúncio sem oferta ativa).",
  "ofertas": [
@@ -537,8 +537,8 @@
    "productId": "me04-blister4",
    "title": "Blister Quádruplo Toxel Pokémon Caos Ascendente Tcg Copag",
    "url": "https://meli.la/23GvrsS",
-   "price": 66.4,
-   "capturedAt": "2026-11-06T13:11:00Z"
+   "price": 69.9,
+   "capturedAt": "2027-01-01T11:47:40Z"
   },
   {
    "item": "MLB5408980595",
@@ -1618,7 +1618,7 @@
    "title": "Pokémon Escuridão Absoluta Me05 Blister Unitário",
    "url": "https://meli.la/2QLagyK",
    "price": 16.9,
-   "capturedAt": "2026-12-30T19:34:09Z"
+   "capturedAt": "2027-01-01T11:47:40Z"
   },
   {
    "item": "MLB4307258645",
@@ -1882,7 +1882,7 @@
    "title": "Pokémon Blister Unitario Tcg Me03 Equilibrio Perfeito Copag",
    "url": "https://meli.la/2rdvSKE",
    "price": 27.9,
-   "capturedAt": "2026-12-07T22:14:20Z"
+   "capturedAt": "2027-01-01T11:47:40Z"
   },
   {
    "item": "MLB7173614936",
@@ -8674,7 +8674,7 @@
    "title": "Pokémon Tcg Me05 Escuridão Absoluta Blister Unitário Com 6",
    "url": "https://meli.la/1D7VmG4",
    "price": 18.9,
-   "capturedAt": "2026-12-30T19:34:09Z"
+   "capturedAt": "2027-01-01T11:47:40Z"
   },
   {
    "item": "MLB8017980612",
@@ -8714,15 +8714,15 @@
    "title": "Booster - Caos Ascendente - Pokémon Tcg - 6 Cartas",
    "url": "https://meli.la/1Hru9eu",
    "price": 21.9,
-   "capturedAt": "2026-12-30T19:33:36Z"
+   "capturedAt": "2027-01-01T11:47:40Z"
   },
   {
    "item": "MLB5979846788",
    "productId": "me01-blister1",
    "title": "Pokémon Blister Unitário Me01 Nintendo Mega Evolução",
    "url": "https://meli.la/1ci83L3",
-   "price": 26.9,
-   "capturedAt": "2026-12-03T01:05:35Z"
+   "price": 18.49,
+   "capturedAt": "2027-01-01T11:47:40Z"
   },
   {
    "item": "MLB5458414373",
@@ -9554,7 +9554,7 @@
    "title": "Mega Evolution - Pitch Black - Elite Trainer Box - Ingles",
    "url": "https://meli.la/1i93wgu",
    "price": 499,
-   "capturedAt": "2026-12-30T19:34:23Z"
+   "capturedAt": "2027-01-01T11:47:40Z"
   },
   {
    "item": "MLB7995872702",
@@ -10385,8 +10385,8 @@
    "productId": "me05-blister1",
    "title": "Blister Unitário Pokémon Me05 Escuridão Absoluta - Copag",
    "url": "https://meli.la/2p5hUmX",
-   "price": 17.39,
-   "capturedAt": "2026-11-27T14:50:12Z"
+   "price": 17.9,
+   "capturedAt": "2027-01-01T11:47:40Z"
   },
   {
    "item": "MLB7983725118",
@@ -12298,7 +12298,7 @@
    "title": "Pokémon Blister Unitário Megaevoluçãome01 Tcg Português Equilíbrio Perfeito - Blister Unitário Português",
    "url": "https://meli.la/22DznR5",
    "price": 21.9,
-   "capturedAt": "2026-12-30T19:34:02Z"
+   "capturedAt": "2027-01-01T11:47:40Z"
   },
   {
    "item": "MLB6767827242",
@@ -13290,7 +13290,7 @@
    "title": "Etb Equilíbrio Perfeito Pokemon Copag",
    "url": "https://meli.la/2efjfun",
    "price": 399.9,
-   "capturedAt": "2026-12-30T19:34:06Z"
+   "capturedAt": "2027-01-01T11:47:40Z"
   },
   {
    "item": "MLB4604796901",
@@ -13634,7 +13634,7 @@
    "title": "Pokémon Blister Unitário Reinado Delta Me06 Copag Tcg",
    "url": "https://meli.la/1LSm2YF",
    "price": 18.9,
-   "capturedAt": "2026-12-26T13:51:36Z"
+   "capturedAt": "2027-01-01T11:47:40Z"
   },
   {
    "item": "MLB5662568257",
@@ -13642,7 +13642,7 @@
    "title": "Blister Unitário Pokémon Tcg Reinado Delta 2026 Português",
    "url": "https://meli.la/2Jj4cnQ",
    "price": 18.98,
-   "capturedAt": "2026-12-26T13:04:47Z"
+   "capturedAt": "2027-01-01T11:47:40Z"
   },
   {
    "item": "MLB8090173572",
@@ -14050,7 +14050,7 @@
    "title": "Blister Unitário Pokémon Tcg Equilibrio Perfeito Copag",
    "url": "https://meli.la/1sEoaKY",
    "price": 24.9,
-   "capturedAt": "2026-12-30T19:33:36Z"
+   "capturedAt": "2027-01-01T11:47:40Z"
   },
   {
    "item": "MLB8016133474",
@@ -14146,7 +14146,7 @@
    "title": "Pokémon Tcg - Me05 Escuridão Absoluta - Blister Unitário",
    "url": "https://meli.la/2q7niV4",
    "price": 18.99,
-   "capturedAt": "2026-12-26T13:51:36Z"
+   "capturedAt": "2027-01-01T11:47:40Z"
   },
   {
    "item": "MLB8117808174",
@@ -14234,7 +14234,7 @@
    "title": "Pokémon 30 Anos Blister Triplo Colecionável 3 Boosters Copag",
    "url": "https://meli.la/1GCy96q",
    "price": 137,
-   "capturedAt": "2026-12-30T19:34:24Z"
+   "capturedAt": "2027-01-01T11:47:40Z"
   },
   {
    "item": "MLB5644895045",
@@ -15002,7 +15002,7 @@
    "title": "Pokemon Tcg Blister Unitário Fogo Fantasmagórico 6 Cartas",
    "url": "https://meli.la/1QYgCYg",
    "price": 27,
-   "capturedAt": "2026-12-26T13:04:47Z"
+   "capturedAt": "2027-01-01T11:47:40Z"
   },
   {
    "item": "MLB5754361571",
@@ -15010,7 +15010,7 @@
    "title": "Pokémon Blister Unitário Fogo Fantasmagórico Português",
    "url": "https://meli.la/1kFxm7w",
    "price": 27.9,
-   "capturedAt": "2026-12-26T13:51:32Z"
+   "capturedAt": "2027-01-01T11:47:40Z"
   },
   {
    "item": "MLB5244237057",
@@ -15170,7 +15170,7 @@
    "title": "Blister Unitário Megaevolução 6 Reinado Delta Pokémon",
    "url": "https://meli.la/1TKnyAt",
    "price": 18,
-   "capturedAt": "2026-12-26T13:51:36Z"
+   "capturedAt": "2027-01-01T11:47:40Z"
   },
   {
    "item": "MLB8203519036",
@@ -15754,7 +15754,7 @@
    "title": "Booster Box 36 pacotes - Display 216 Cartas Pokémon Caos Ascendente Copag Português",
    "url": "https://meli.la/1kwwxiF",
    "price": 399,
-   "capturedAt": "2026-12-30T19:34:22Z"
+   "capturedAt": "2027-01-01T11:47:40Z"
   },
   {
    "item": "MLB4888798945",
@@ -16114,7 +16114,7 @@
    "title": "Blister Triplo Pokémon 30 Anos 3 Booster Com Adesivo Copag",
    "url": "https://meli.la/2fMoMnL",
    "price": 137,
-   "capturedAt": "2026-12-30T19:34:02Z"
+   "capturedAt": "2027-01-01T11:47:40Z"
   },
   {
    "item": "MLB5713927311",
@@ -16257,8 +16257,8 @@
    "productId": "me03-etb-en",
    "title": "Pokémon TCG: Elite Trainer Box Perfect Order em Inglês",
    "url": "https://meli.la/2xL65b4",
-   "price": 409,
-   "capturedAt": "2026-12-30T19:33:36Z"
+   "price": 464,
+   "capturedAt": "2027-01-01T11:47:40Z"
   },
   {
    "item": "MLB5521576833",
@@ -16459,6 +16459,86 @@
    "url": "https://meli.la/1UHDxas",
    "price": 122.9,
    "capturedAt": "2026-12-30T19:34:08Z"
+  },
+  {
+   "item": "MLB5675053379",
+   "productId": "me05-blister1",
+   "title": "Blister Unitário Pokémon Me05 Escuridão Absoluta 6 Cartas",
+   "url": "https://meli.la/2KXUKQy",
+   "price": 19,
+   "capturedAt": "2027-01-01T11:47:40Z"
+  },
+  {
+   "item": "MLB5478334389",
+   "productId": "me06-blister3",
+   "title": "Pokémon Blister Triplo Reinado Delta Me06 Tcg Copag Cartas",
+   "url": "https://meli.la/147CDPV",
+   "price": 49.9,
+   "capturedAt": "2027-01-01T11:47:40Z"
+  },
+  {
+   "item": "MLB7980703428",
+   "productId": "me06-blister3",
+   "title": "Blister Triplo Pokémon Reinado Delta - 19 Cartas",
+   "url": "https://meli.la/17WdJuE",
+   "price": 54.9,
+   "capturedAt": "2027-01-01T11:47:40Z"
+  },
+  {
+   "item": "MLB5634211045",
+   "productId": "c30-combo",
+   "title": "Pokémon Combo De Pacotes De Booster De Celebração De 30 Anos",
+   "url": "https://meli.la/2tqdQcZ",
+   "price": 349.9,
+   "capturedAt": "2027-01-01T11:47:40Z"
+  },
+  {
+   "item": "MLB8257547592",
+   "productId": "me06-blister1",
+   "title": "Blister Unitário Pokémon Me06 Reinado Delta - Copag",
+   "url": "https://meli.la/1XMLvbG",
+   "price": 15.21,
+   "capturedAt": "2027-01-01T11:47:40Z"
+  },
+  {
+   "item": "MLB8090681922",
+   "productId": "me06-blister1",
+   "title": "Blister Pokémon Reinado Delta Tcg Pokemon Com 6 Cartas",
+   "url": "https://meli.la/1neK1Cp",
+   "price": 19.69,
+   "capturedAt": "2027-01-01T11:47:40Z"
+  },
+  {
+   "item": "MLB7968783962",
+   "productId": "me04-blister1",
+   "title": "Pokémon Tcg Caos Ascendente Me04 Blister Unitário Pt-br",
+   "url": "https://meli.la/2977whM",
+   "price": 24.9,
+   "capturedAt": "2027-01-01T11:47:40Z"
+  },
+  {
+   "item": "MLB8076358678",
+   "productId": "me06-blister4",
+   "title": "Blister Quádruplo Reinado Delta - Original Copag Pokemon Tcg",
+   "url": "https://meli.la/1UHzmEq",
+   "price": 55.92,
+   "capturedAt": "2027-01-01T11:47:40Z"
+  },
+  {
+   "item": "MLB8124153116",
+   "productId": "me05-blister4",
+   "title": "Blister Quádruplo Escuridão Absoluta Pokémon Copag",
+   "url": "https://meli.la/32qBmPn",
+   "price": 64.99,
+   "capturedAt": "2027-01-01T11:47:40Z"
+  },
+  {
+   "item": "MLB8192674532",
+   "productId": "c30-blister3",
+   "title": "Pokémon Celebração de 30 anos – Blister Triplo com Adesivo Lucario",
+   "url": "https://meli.la/2hTPMdd",
+   "price": 120,
+   "capturedAt": "2027-01-01T11:47:40Z"
   }
  ]
 }
