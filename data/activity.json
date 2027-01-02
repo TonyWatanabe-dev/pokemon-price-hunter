@@ -1,0 +1,191 @@
+[
+  {
+    "t": "2026-12-30T20:00:40.147Z",
+    "productId": "me04-box36",
+    "offerId": "e172ea837360",
+    "storeName": "Mercado Livre",
+    "to": 399,
+    "msrp": 449.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-30T20:26:37.489Z",
+    "productId": "me06-combo",
+    "offerId": "cb5e072e7554",
+    "storeName": "Shopee",
+    "to": 227.89,
+    "msrp": 250.99,
+    "type": "new"
+  },
+  {
+    "t": "2026-12-30T20:37:51.621Z",
+    "productId": "me05-etb",
+    "offerId": "9fe3a5e1ab41",
+    "storeName": "Shopee",
+    "to": 398.05,
+    "msrp": 399.99,
+    "type": "new"
+  },
+  {
+    "t": "2027-01-01T12:11:35.295Z",
+    "productId": "me06-blister3",
+    "offerId": "14c209ef2b2d",
+    "storeName": "Shopee",
+    "to": 39.9,
+    "msrp": 42.99,
+    "type": "new"
+  },
+  {
+    "t": "2027-01-01T12:11:35.295Z",
+    "productId": "me01-blister1",
+    "offerId": "4aa2a0dfe562",
+    "storeName": "Mercado Livre",
+    "to": 18.49,
+    "msrp": null,
+    "type": "lowest",
+    "from": 18.99
+  },
+  {
+    "t": "2027-01-01T12:11:35.295Z",
+    "productId": "me06-blister4",
+    "offerId": "8276a7cb47b8",
+    "storeName": "Mercado Livre",
+    "to": 55.92,
+    "msrp": 55.99,
+    "type": "new"
+  },
+  {
+    "t": "2027-01-01T12:11:35.295Z",
+    "productId": "me06-blister3",
+    "offerId": "8d02b8da7d60",
+    "storeName": "Shopee",
+    "to": 39.9,
+    "msrp": 42.99,
+    "type": "new"
+  },
+  {
+    "t": "2027-01-01T12:11:35.295Z",
+    "productId": "me05-blister3",
+    "offerId": "94e3e60ed973",
+    "storeName": "Shopee",
+    "to": 42.9,
+    "msrp": 42.99,
+    "type": "new"
+  },
+  {
+    "t": "2027-01-01T12:11:35.295Z",
+    "productId": "me06-blister4",
+    "offerId": "cecac08bf20c",
+    "storeName": "Shopee",
+    "to": 49.9,
+    "msrp": 55.99,
+    "type": "new"
+  },
+  {
+    "t": "2027-01-01T12:11:35.295Z",
+    "productId": "me06-blister4",
+    "offerId": "d8502d17b262",
+    "storeName": "Shopee",
+    "to": 49.9,
+    "msrp": 55.99,
+    "type": "new"
+  },
+  {
+    "t": "2027-01-01T12:11:35.295Z",
+    "productId": "me05-blister3",
+    "offerId": "eee11544e8ca",
+    "storeName": "Shopee",
+    "to": 39.9,
+    "msrp": 42.99,
+    "type": "new"
+  },
+  {
+    "t": "2027-01-01T12:32:45.155Z",
+    "productId": "c30-etb",
+    "offerId": "16992492b02b",
+    "storeName": "Shopee",
+    "to": 573.72,
+    "msrp": null,
+    "type": "drop",
+    "from": 629.9
+  },
+  {
+    "t": "2027-01-01T12:32:45.155Z",
+    "productId": "c30-etb",
+    "offerId": "16992492b02b",
+    "storeName": "Shopee",
+    "to": 573.72,
+    "msrp": null,
+    "type": "lowest",
+    "from": 624
+  },
+  {
+    "t": "2027-01-01T12:32:45.155Z",
+    "productId": "c30-etb",
+    "offerId": "1a81af9d9733",
+    "storeName": "Shopee",
+    "to": 826.16,
+    "msrp": null,
+    "type": "drop",
+    "from": 899.5
+  },
+  {
+    "t": "2027-01-01T12:32:45.155Z",
+    "productId": "c30-etb",
+    "offerId": "2e8eb4c4caaf",
+    "storeName": "Shopee",
+    "to": 601.04,
+    "msrp": null,
+    "type": "drop",
+    "from": 659.9
+  },
+  {
+    "t": "2027-01-01T12:32:45.155Z",
+    "productId": "c30-colecao_premium-umbreon",
+    "offerId": "436f24ea3bc1",
+    "storeName": "Shopee",
+    "to": 1136.11,
+    "msrp": null,
+    "type": "drop",
+    "from": 1299.9
+  },
+  {
+    "t": "2027-01-01T12:32:45.155Z",
+    "productId": "c30-colecao_premium-umbreon",
+    "offerId": "436f24ea3bc1",
+    "storeName": "Shopee",
+    "to": 1136.11,
+    "msrp": null,
+    "type": "lowest",
+    "from": 1185
+  },
+  {
+    "t": "2027-01-01T12:32:45.155Z",
+    "productId": "me06-combo",
+    "offerId": "652509bd2468",
+    "storeName": "Shopee",
+    "to": 243.58,
+    "msrp": 250.99,
+    "type": "new"
+  },
+  {
+    "t": "2027-01-01T12:32:45.155Z",
+    "productId": "me04-etb",
+    "offerId": "b43c2232f8fa",
+    "storeName": "Shopee",
+    "to": 402.8,
+    "msrp": 399.99,
+    "type": "drop",
+    "from": 434
+  },
+  {
+    "t": "2027-01-01T12:32:45.155Z",
+    "productId": "c30-colecao_poster",
+    "offerId": "cb58542e3f10",
+    "storeName": "Shopee",
+    "to": 140.98,
+    "msrp": 115.99,
+    "type": "lowest",
+    "from": 149.99
+  }
+]
